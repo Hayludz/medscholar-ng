@@ -1,22 +1,22 @@
 {
  "meta": {
-  "generatedAt": "2026-11-28T07:52:54.214Z",
-  "total": 261,
+  "generatedAt": "2026-11-28T20:06:41.221Z",
+  "total": 263,
   "curated": 40,
   "sources": [
    {
     "name": "Opportunities for Africans",
     "ok": true,
     "scanned": 480,
-    "matched": 153,
+    "matched": 155,
     "failed": 0
    },
    {
     "name": "Opportunity Desk",
     "ok": true,
-    "scanned": 460,
-    "matched": 31,
-    "failed": 2
+    "scanned": 470,
+    "matched": 32,
+    "failed": 1
    },
    {
     "name": "Opportunities for Youth",
@@ -59,7 +59,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-28T07:50:28.524Z"
+   "checkedAt": "2026-11-28T20:03:58.243Z"
   },
   {
    "id": "commonwealth-masters",
@@ -84,7 +84,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-28T07:50:28.524Z"
+   "checkedAt": "2026-11-28T20:03:58.243Z"
   },
   {
    "id": "commonwealth-phd",
@@ -109,7 +109,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-28T07:50:28.524Z"
+   "checkedAt": "2026-11-28T20:03:58.243Z"
   },
   {
    "id": "mastercard-foundation-scholars",
@@ -135,7 +135,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-28T07:50:28.524Z"
+   "checkedAt": "2026-11-28T20:03:58.243Z"
   },
   {
    "id": "daad-epos",
@@ -161,7 +161,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-28T07:50:28.524Z"
+   "checkedAt": "2026-11-28T20:03:58.243Z"
   },
   {
    "id": "fulbright-foreign-student",
@@ -187,7 +187,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-28T07:50:28.524Z"
+   "checkedAt": "2026-11-28T20:03:58.243Z"
   },
   {
    "id": "gates-cambridge",
@@ -213,7 +213,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-28T07:50:28.524Z"
+   "checkedAt": "2026-11-28T20:03:58.243Z"
   },
   {
    "id": "clarendon-oxford",
@@ -239,7 +239,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-11-28T07:50:28.524Z"
+   "checkedAt": "2026-11-28T20:03:58.243Z"
   },
   {
    "id": "rotary-peace",
@@ -265,7 +265,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-11-28T07:50:28.524Z"
+   "checkedAt": "2026-11-28T20:03:58.243Z"
   },
   {
    "id": "jjwbgsp",
@@ -290,7 +290,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-28T07:50:28.524Z"
+   "checkedAt": "2026-11-28T20:03:58.243Z"
   },
   {
    "id": "si-global-professionals",
@@ -316,7 +316,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-28T07:50:28.524Z"
+   "checkedAt": "2026-11-28T20:03:58.243Z"
   },
   {
    "id": "australia-awards-africa",
@@ -341,7 +341,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-11-28T07:50:28.524Z"
+   "checkedAt": "2026-11-28T20:03:58.243Z"
   },
   {
    "id": "erasmus-mundus",
@@ -366,7 +366,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-28T07:50:28.524Z"
+   "checkedAt": "2026-11-28T20:03:58.243Z"
   },
   {
    "id": "turkiye-burslari",
@@ -392,7 +392,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-28T07:50:28.524Z"
+   "checkedAt": "2026-11-28T20:03:58.243Z"
   },
   {
    "id": "csc-china",
@@ -418,7 +418,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-11-28T07:50:28.524Z"
+   "checkedAt": "2026-11-28T20:03:58.243Z"
   },
   {
    "id": "mandela-rhodes",
@@ -444,7 +444,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-28T07:50:28.524Z"
+   "checkedAt": "2026-11-28T20:03:58.243Z"
   },
   {
    "id": "lstm-nigeria",
@@ -470,7 +470,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-28T07:50:28.524Z"
+   "checkedAt": "2026-11-28T20:03:58.243Z"
   },
   {
    "id": "edctp-fellowships",
@@ -497,7 +497,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-28T07:50:28.524Z"
+   "checkedAt": "2026-11-28T20:03:58.243Z"
   },
   {
    "id": "fleming-fellowship",
@@ -523,7 +523,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-11-28T07:50:28.524Z"
+   "checkedAt": "2026-11-28T20:03:58.243Z"
   },
   {
    "id": "tdr-training",
@@ -550,7 +550,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-28T07:50:28.524Z"
+   "checkedAt": "2026-11-28T20:03:58.243Z"
   },
   {
    "id": "nlng-postgrad",
@@ -575,7 +575,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-11-28T07:50:28.524Z"
+   "checkedAt": "2026-11-28T20:03:58.243Z"
   },
   {
    "id": "tetfund-postgrad",
@@ -601,7 +601,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-28T07:50:28.524Z"
+   "checkedAt": "2026-11-28T20:03:58.243Z"
   },
   {
    "deadline": null,
@@ -625,7 +625,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-11-28T07:50:28.524Z"
+   "checkedAt": "2026-11-28T20:03:58.243Z"
   },
   {
    "deadline": null,
@@ -649,7 +649,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-28T07:50:28.524Z"
+   "checkedAt": "2026-11-28T20:03:58.243Z"
   },
   {
    "deadline": null,
@@ -673,7 +673,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-28T07:50:28.524Z"
+   "checkedAt": "2026-11-28T20:03:58.243Z"
   },
   {
    "deadline": null,
@@ -697,7 +697,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-28T07:50:28.524Z"
+   "checkedAt": "2026-11-28T20:03:58.243Z"
   },
   {
    "deadline": null,
@@ -721,7 +721,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-11-28T07:50:28.524Z"
+   "checkedAt": "2026-11-28T20:03:58.243Z"
   },
   {
    "deadline": null,
@@ -745,7 +745,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-28T07:50:28.524Z"
+   "checkedAt": "2026-11-28T20:03:58.243Z"
   },
   {
    "deadline": null,
@@ -771,7 +771,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-28T07:50:28.524Z"
+   "checkedAt": "2026-11-28T20:03:58.243Z"
   },
   {
    "deadline": null,
@@ -794,7 +794,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-11-28T07:50:28.524Z"
+   "checkedAt": "2026-11-28T20:03:58.243Z"
   },
   {
    "deadline": null,
@@ -818,7 +818,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-28T07:50:28.524Z"
+   "checkedAt": "2026-11-28T20:03:58.243Z"
   },
   {
    "deadline": null,
@@ -841,7 +841,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-11-28T07:50:28.524Z"
+   "checkedAt": "2026-11-28T20:03:58.243Z"
   },
   {
    "deadline": null,
@@ -865,7 +865,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-28T07:50:28.524Z"
+   "checkedAt": "2026-11-28T20:03:58.243Z"
   },
   {
    "deadline": null,
@@ -889,7 +889,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-28T07:50:28.524Z"
+   "checkedAt": "2026-11-28T20:03:58.243Z"
   },
   {
    "deadline": null,
@@ -913,7 +913,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-28T07:50:28.524Z"
+   "checkedAt": "2026-11-28T20:03:58.243Z"
   },
   {
    "deadline": null,
@@ -937,7 +937,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-28T07:50:28.524Z"
+   "checkedAt": "2026-11-28T20:03:58.243Z"
   },
   {
    "deadline": null,
@@ -961,7 +961,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-28T07:50:28.524Z"
+   "checkedAt": "2026-11-28T20:03:58.243Z"
   },
   {
    "deadline": null,
@@ -985,7 +985,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-28T07:50:28.524Z"
+   "checkedAt": "2026-11-28T20:03:58.243Z"
   },
   {
    "deadline": null,
@@ -1009,7 +1009,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-28T07:50:28.524Z"
+   "checkedAt": "2026-11-28T20:03:58.243Z"
   },
   {
    "deadline": null,
@@ -1033,7 +1033,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-28T07:50:28.524Z"
+   "checkedAt": "2026-11-28T20:03:58.243Z"
   },
   {
    "category": "funding",
@@ -4168,6 +4168,54 @@
    "addedAt": "2026-10-21"
   },
   {
+   "category": "funding",
+   "remote": false,
+   "id": "f-384c7b3c2328",
+   "title": "The MTN Global Graduate Development Programme 2027 for young Nigerian graduates.",
+   "provider": "Listed on Opportunities for Africans",
+   "url": "https://www.opportunitiesforafricans.com/the-mtn-global-graduate-development-programme-2027/",
+   "level": [
+    "masters"
+   ],
+   "funding": "unknown",
+   "destination": "Varies",
+   "medical": "open",
+   "deadline": "2026-11-06",
+   "window": "Deadline 2026-11-06",
+   "summary": "Application Deadline: November 6, 2026 Applications are now open for the 2027 MTN Global Graduate Development Programme. MTN’s Global Graduate Development Programme seeks to source, develop, and accelerate top graduates The post...",
+   "tags": [
+    "Open to Africans"
+   ],
+   "kind": "feed",
+   "score": 5,
+   "source": "Opportunities for Africans",
+   "addedAt": "2026-10-27"
+  },
+  {
+   "id": "f-753a74951eea",
+   "title": "Harry Frank Guggenheim African Fellow Awards 2027-2028 ($10,000 grant)",
+   "provider": "Listed on Opportunity Desk",
+   "url": "https://opportunitydesk.org/2026/11/28/harry-frank-guggenheim-african-fellow-awards-2027-2028/",
+   "category": "funding",
+   "level": [
+    "phd"
+   ],
+   "funding": "unknown",
+   "destination": "Varies",
+   "remote": false,
+   "medical": "open",
+   "deadline": "2027-01-15",
+   "window": "Deadline 2027-01-15",
+   "summary": "Deadline: January 15, 2027 Applications are open for the Harry Frank Guggenheim African Fellow Awards 2027-2028. The Harry Frank Guggenheim African Fellow Awards (formerly the Harry Frank Guggenheim Young African Scholars)...",
+   "tags": [
+    "Open to Africans"
+   ],
+   "kind": "feed",
+   "score": 2,
+   "source": "Opportunity Desk",
+   "addedAt": "2026-11-28"
+  },
+  {
    "id": "f-a03f851f19ef",
    "title": "The SAP Young Professionals Program 2027 for young African graduates.",
    "provider": "Listed on Opportunities for Africans",
@@ -4310,30 +4358,6 @@
    "score": 2,
    "source": "Opportunities for Africans",
    "addedAt": "2026-10-29"
-  },
-  {
-   "id": "f-384c7b3c2328",
-   "title": "The MTN Global Graduate Development Programme 2027 for young Nigerian graduates.",
-   "provider": "Listed on Opportunities for Africans",
-   "url": "https://www.opportunitiesforafricans.com/the-mtn-global-graduate-development-programme-2027/",
-   "category": "funding",
-   "level": [
-    "masters"
-   ],
-   "funding": "unknown",
-   "destination": "Varies",
-   "remote": false,
-   "medical": "open",
-   "deadline": "2026-11-06",
-   "window": "Deadline 2026-11-06",
-   "summary": "Application Deadline: November 6, 2026 Applications are now open for the 2027 MTN Global Graduate Development Programme. MTN’s Global Graduate Development Programme seeks to source, develop, and accelerate top graduates The post...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 5,
-   "source": "Opportunities for Africans",
-   "addedAt": "2026-10-27"
   },
   {
    "id": "f-0c2e20ed179a",
@@ -4749,6 +4773,30 @@
    "score": 6,
    "source": "Opportunities for Africans",
    "addedAt": "2026-11-13"
+  },
+  {
+   "id": "f-62fc6d395499",
+   "title": "The IASA Young Scientists Summer Program (YSSP) 2027 for doctoral students worldwide (Funded)",
+   "provider": "Listed on Opportunities for Africans",
+   "url": "https://www.opportunitiesforafricans.com/the-iasa-young-scientists-summer-program-yssp-2027/",
+   "category": "funding",
+   "level": [
+    "phd"
+   ],
+   "funding": "unknown",
+   "destination": "Varies",
+   "remote": false,
+   "medical": "specific",
+   "deadline": "2027-01-10",
+   "window": "Deadline 2027-01-10",
+   "summary": "Application Deadline: January 10, 2027 Applications are now open for the 2027 IASA Young Scientists Summer Program. Advance your doctoral research and explore its relevance to global sustainability challenges. Join The post The...",
+   "tags": [
+    "Open to Africans"
+   ],
+   "kind": "feed",
+   "score": 6,
+   "source": "Opportunities for Africans",
+   "addedAt": "2026-11-28"
   },
   {
    "id": "f-2966c7128902",
