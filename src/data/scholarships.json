@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generatedAt": "2026-11-28T20:06:41.221Z",
-  "total": 263,
+  "generatedAt": "2026-11-29T07:31:38.896Z",
+  "total": 257,
   "curated": 40,
   "sources": [
    {
@@ -59,7 +59,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-28T20:03:58.243Z"
+   "checkedAt": "2026-11-29T07:28:43.273Z"
   },
   {
    "id": "commonwealth-masters",
@@ -84,7 +84,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-28T20:03:58.243Z"
+   "checkedAt": "2026-11-29T07:28:43.273Z"
   },
   {
    "id": "commonwealth-phd",
@@ -109,7 +109,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-28T20:03:58.243Z"
+   "checkedAt": "2026-11-29T07:28:43.273Z"
   },
   {
    "id": "mastercard-foundation-scholars",
@@ -135,7 +135,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-28T20:03:58.243Z"
+   "checkedAt": "2026-11-29T07:28:43.273Z"
   },
   {
    "id": "daad-epos",
@@ -160,8 +160,8 @@
    "kind": "curated",
    "source": "Official page",
    "addedAt": "2026-10-03",
-   "linkStatus": "ok",
-   "checkedAt": "2026-11-28T20:03:58.243Z"
+   "linkStatus": "blocked",
+   "checkedAt": "2026-11-29T07:28:43.273Z"
   },
   {
    "id": "fulbright-foreign-student",
@@ -187,7 +187,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-28T20:03:58.243Z"
+   "checkedAt": "2026-11-29T07:28:43.273Z"
   },
   {
    "id": "gates-cambridge",
@@ -213,7 +213,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-28T20:03:58.243Z"
+   "checkedAt": "2026-11-29T07:28:43.273Z"
   },
   {
    "id": "clarendon-oxford",
@@ -239,7 +239,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-11-28T20:03:58.243Z"
+   "checkedAt": "2026-11-29T07:28:43.273Z"
   },
   {
    "id": "rotary-peace",
@@ -265,7 +265,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-11-28T20:03:58.243Z"
+   "checkedAt": "2026-11-29T07:28:43.273Z"
   },
   {
    "id": "jjwbgsp",
@@ -290,7 +290,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-28T20:03:58.243Z"
+   "checkedAt": "2026-11-29T07:28:43.273Z"
   },
   {
    "id": "si-global-professionals",
@@ -316,7 +316,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-28T20:03:58.243Z"
+   "checkedAt": "2026-11-29T07:28:43.273Z"
   },
   {
    "id": "australia-awards-africa",
@@ -341,7 +341,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-11-28T20:03:58.243Z"
+   "checkedAt": "2026-11-29T07:28:43.273Z"
   },
   {
    "id": "erasmus-mundus",
@@ -366,7 +366,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-28T20:03:58.243Z"
+   "checkedAt": "2026-11-29T07:28:43.273Z"
   },
   {
    "id": "turkiye-burslari",
@@ -392,7 +392,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-28T20:03:58.243Z"
+   "checkedAt": "2026-11-29T07:28:43.273Z"
   },
   {
    "id": "csc-china",
@@ -418,7 +418,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-11-28T20:03:58.243Z"
+   "checkedAt": "2026-11-29T07:28:43.273Z"
   },
   {
    "id": "mandela-rhodes",
@@ -444,7 +444,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-28T20:03:58.243Z"
+   "checkedAt": "2026-11-29T07:28:43.273Z"
   },
   {
    "id": "lstm-nigeria",
@@ -470,7 +470,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-28T20:03:58.243Z"
+   "checkedAt": "2026-11-29T07:28:43.273Z"
   },
   {
    "id": "edctp-fellowships",
@@ -497,7 +497,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-28T20:03:58.243Z"
+   "checkedAt": "2026-11-29T07:28:43.273Z"
   },
   {
    "id": "fleming-fellowship",
@@ -523,7 +523,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-11-28T20:03:58.243Z"
+   "checkedAt": "2026-11-29T07:28:43.273Z"
   },
   {
    "id": "tdr-training",
@@ -550,7 +550,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-28T20:03:58.243Z"
+   "checkedAt": "2026-11-29T07:28:43.273Z"
   },
   {
    "id": "nlng-postgrad",
@@ -575,7 +575,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-11-28T20:03:58.243Z"
+   "checkedAt": "2026-11-29T07:28:43.273Z"
   },
   {
    "id": "tetfund-postgrad",
@@ -601,7 +601,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-28T20:03:58.243Z"
+   "checkedAt": "2026-11-29T07:28:43.273Z"
   },
   {
    "deadline": null,
@@ -625,7 +625,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-11-28T20:03:58.243Z"
+   "checkedAt": "2026-11-29T07:28:43.273Z"
   },
   {
    "deadline": null,
@@ -649,7 +649,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-28T20:03:58.243Z"
+   "checkedAt": "2026-11-29T07:28:43.273Z"
   },
   {
    "deadline": null,
@@ -673,7 +673,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-28T20:03:58.243Z"
+   "checkedAt": "2026-11-29T07:28:43.273Z"
   },
   {
    "deadline": null,
@@ -697,7 +697,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-28T20:03:58.243Z"
+   "checkedAt": "2026-11-29T07:28:43.273Z"
   },
   {
    "deadline": null,
@@ -721,7 +721,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-11-28T20:03:58.243Z"
+   "checkedAt": "2026-11-29T07:28:43.273Z"
   },
   {
    "deadline": null,
@@ -745,7 +745,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-28T20:03:58.243Z"
+   "checkedAt": "2026-11-29T07:28:43.273Z"
   },
   {
    "deadline": null,
@@ -771,7 +771,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-28T20:03:58.243Z"
+   "checkedAt": "2026-11-29T07:28:43.273Z"
   },
   {
    "deadline": null,
@@ -794,7 +794,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-11-28T20:03:58.243Z"
+   "checkedAt": "2026-11-29T07:28:43.273Z"
   },
   {
    "deadline": null,
@@ -818,7 +818,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-28T20:03:58.243Z"
+   "checkedAt": "2026-11-29T07:28:43.273Z"
   },
   {
    "deadline": null,
@@ -841,7 +841,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-11-28T20:03:58.243Z"
+   "checkedAt": "2026-11-29T07:28:43.273Z"
   },
   {
    "deadline": null,
@@ -865,7 +865,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-28T20:03:58.243Z"
+   "checkedAt": "2026-11-29T07:28:43.273Z"
   },
   {
    "deadline": null,
@@ -889,7 +889,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-28T20:03:58.243Z"
+   "checkedAt": "2026-11-29T07:28:43.273Z"
   },
   {
    "deadline": null,
@@ -913,7 +913,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-28T20:03:58.243Z"
+   "checkedAt": "2026-11-29T07:28:43.273Z"
   },
   {
    "deadline": null,
@@ -937,7 +937,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-28T20:03:58.243Z"
+   "checkedAt": "2026-11-29T07:28:43.273Z"
   },
   {
    "deadline": null,
@@ -961,7 +961,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-28T20:03:58.243Z"
+   "checkedAt": "2026-11-29T07:28:43.273Z"
   },
   {
    "deadline": null,
@@ -985,7 +985,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-28T20:03:58.243Z"
+   "checkedAt": "2026-11-29T07:28:43.273Z"
   },
   {
    "deadline": null,
@@ -1009,7 +1009,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-28T20:03:58.243Z"
+   "checkedAt": "2026-11-29T07:28:43.273Z"
   },
   {
    "deadline": null,
@@ -1033,7 +1033,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-28T20:03:58.243Z"
+   "checkedAt": "2026-11-29T07:28:43.273Z"
   },
   {
    "category": "funding",
@@ -1355,28 +1355,6 @@
    "score": 2,
    "source": "Opportunities for Youth",
    "addedAt": "2026-09-20"
-  },
-  {
-   "category": "training",
-   "remote": false,
-   "id": "f-e5006fd6e61b",
-   "title": "Aspen Healthy Communities Fellowship 2027: Leadership Training, Covered Programme Costs and a Stronger Voice for...",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/10/04/aspen-healthy-communities-fellowship-2027-leadership-training-covered-programme-costs-and-a-stronger-voice-for-community-change/",
-   "level": [],
-   "funding": "full",
-   "destination": "Varies",
-   "medical": "specific",
-   "deadline": "2026-10-30",
-   "window": "Deadline 2026-10-30",
-   "summary": "The Aspen Healthy Communities Fellowship 2027 offers a structured opportunity to strengthen the leadership, communication and advocacy behind community health initiatives. Delivered by the Aspen Global Innovators Group, the...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 5,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-10-04"
   },
   {
    "category": "research",
@@ -2831,31 +2809,6 @@
   {
    "category": "funding",
    "remote": false,
-   "id": "f-b5948a7d2e1c",
-   "title": "DAAD University Summer Courses Scholarship 2027: Funded 4-Week German Language Programme With Accommodation, €475...",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/09/04/daad-summer-scholarship-2027/",
-   "level": [
-    "masters",
-    "phd"
-   ],
-   "funding": "full",
-   "destination": "Germany",
-   "medical": "specific",
-   "deadline": "2026-10-30",
-   "window": "Deadline 2026-10-30",
-   "summary": "Applications are open for the DAAD University Summer Courses offered in Germany for Foreign Students and Graduates , an international scholarship programme that enables eligible university students to spend four intensive weeks...",
-   "tags": [
-    "Check eligibility"
-   ],
-   "kind": "feed",
-   "score": 3,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-09-04"
-  },
-  {
-   "category": "funding",
-   "remote": false,
    "id": "f-3a57f1aafeb1",
    "title": "AHRC Doctoral Landscape Scholarship Awards at Birmingham City University 2027",
    "provider": "Listed on Opportunity Desk",
@@ -3535,30 +3488,6 @@
    "score": 4,
    "source": "Opportunities for Youth",
    "addedAt": "2026-11-16"
-  },
-  {
-   "category": "funding",
-   "remote": false,
-   "id": "f-72982b672cc1",
-   "title": "ECOWAS Bank for Investment and Development (EBID) Young Professionals Programme 2027 for West African graduates.",
-   "provider": "Listed on Opportunities for Africans",
-   "url": "https://www.opportunitiesforafricans.com/ecowas-bank-for-investment-and-development-ebid-young-professionals-programme-2027/",
-   "level": [
-    "masters"
-   ],
-   "funding": "unknown",
-   "destination": "Varies",
-   "medical": "open",
-   "deadline": "2026-10-30",
-   "window": "Deadline 2026-10-30",
-   "summary": "Application Deadline: October 30, 2026 Applications are open for the 2026 ECOWAS Bank for Investment and Development (EBID) Young Professionals Programme. The programme invites high-calibre graduates from West Africa and The post...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 2,
-   "source": "Opportunities for Africans",
-   "addedAt": "2026-10-06"
   },
   {
    "category": "funding",
@@ -4699,32 +4628,6 @@
    "addedAt": "2026-11-21"
   },
   {
-   "id": "f-320521f47abd",
-   "title": "NVIDIA International Graduate Fellowship Program 2027/2028 for PhD students worldwide ($60,000 in research funding)",
-   "provider": "Listed on Opportunities for Africans",
-   "url": "https://www.opportunitiesforafricans.com/nvidia-international-graduate-fellowship-program-2027-2028/",
-   "category": "funding",
-   "level": [
-    "phd",
-    "fellowship",
-    "research"
-   ],
-   "funding": "unknown",
-   "destination": "Varies",
-   "remote": false,
-   "medical": "open",
-   "deadline": "2026-10-30",
-   "window": "Deadline 2026-10-30",
-   "summary": "Application Deadline: October 30, 2026. Applications are now open for the 2027/2028 NVIDIA International Graduate Fellowship Program. The NVIDIA Graduate Fellowship Program provides up to $60,000 per award for PhD The post NVIDIA...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 2,
-   "source": "Opportunities for Africans",
-   "addedAt": "2026-10-01"
-  },
-  {
    "id": "f-aa17d5d34644",
    "title": "The Queen Elizabeth Commonwealth Scholarships (QECS) 2027/2028 for Master’s degree study in a low or middle-income...",
    "provider": "Listed on Opportunities for Africans",
@@ -5848,30 +5751,6 @@
    "addedAt": "2026-10-26"
   },
   {
-   "id": "f-1ea6bbf42eec",
-   "title": "IDM-Africa Fellowship Programme in Infectious Disease Modelling 2026: Eligibility, Requirements, Benefits and How to...",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/10/24/idm-africa-fellowship-programme-in-infectious-disease-modelling-2026-eligibility-requirements-benefits-and-how-to-apply/",
-   "category": "research",
-   "level": [
-    "fellowship"
-   ],
-   "funding": "unknown",
-   "destination": "Remote",
-   "remote": true,
-   "medical": "specific",
-   "deadline": "2026-10-30",
-   "window": "Deadline 2026-10-30",
-   "summary": "The IDM-Africa Fellowship Programme in Infectious Disease Modelling 2026 is an opportunity for qualified early- and mid-career scientists in sub-Saharan Africa to strengthen their expertise in infectious-disease modelling, conduct...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 7,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-10-24"
-  },
-  {
    "id": "f-ab3b526f51a6",
    "title": "UCL Child Health Research PhD Studentships 2027/28: Fully Funded Doctoral Research Opportunities at a World-Leading...",
    "provider": "Listed on Opportunities for Youth",
@@ -6430,31 +6309,6 @@
    "score": 6,
    "source": "Opportunities for Youth",
    "addedAt": "2026-10-23"
-  },
-  {
-   "id": "f-64655c816d22",
-   "title": "Trinity College Dublin PhD Researcher in Sociology Scholarship 2027: Fully Funded PhD in Ireland with €25,000 Annual...",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/10/13/trinity-college-dublin-phd-researcher-in-sociology-scholarship-2027-fully-funded-phd-in-ireland-with-e25000-annual-stipend/",
-   "category": "funding",
-   "level": [
-    "masters",
-    "phd"
-   ],
-   "funding": "full",
-   "destination": "Varies",
-   "remote": false,
-   "medical": "specific",
-   "deadline": "2026-10-30",
-   "window": "Deadline 2026-10-30",
-   "summary": "Are you a postgraduate graduate with a background in Sociology, Social Policy, Sociology of Health, or a related social science discipline looking for a fully funded PhD opportunity in Europe? Trinity College Dublin is offering a...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 6,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-10-13"
   },
   {
    "id": "f-764c035336f2",
