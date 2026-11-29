@@ -1,14 +1,14 @@
 {
  "meta": {
-  "generatedAt": "2026-11-29T07:31:38.896Z",
-  "total": 257,
+  "generatedAt": "2026-11-29T20:34:51.447Z",
+  "total": 258,
   "curated": 40,
   "sources": [
    {
     "name": "Opportunities for Africans",
     "ok": true,
     "scanned": 480,
-    "matched": 155,
+    "matched": 150,
     "failed": 0
    },
    {
@@ -22,7 +22,7 @@
     "name": "Opportunities for Youth",
     "ok": true,
     "scanned": 378,
-    "matched": 153,
+    "matched": 158,
     "failed": 0
    },
    {
@@ -59,7 +59,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-29T07:28:43.273Z"
+   "checkedAt": "2026-11-29T20:32:07.272Z"
   },
   {
    "id": "commonwealth-masters",
@@ -84,7 +84,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-29T07:28:43.273Z"
+   "checkedAt": "2026-11-29T20:32:07.272Z"
   },
   {
    "id": "commonwealth-phd",
@@ -109,7 +109,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-29T07:28:43.273Z"
+   "checkedAt": "2026-11-29T20:32:07.272Z"
   },
   {
    "id": "mastercard-foundation-scholars",
@@ -135,7 +135,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-29T07:28:43.273Z"
+   "checkedAt": "2026-11-29T20:32:07.272Z"
   },
   {
    "id": "daad-epos",
@@ -161,7 +161,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-11-29T07:28:43.273Z"
+   "checkedAt": "2026-11-29T20:32:07.272Z"
   },
   {
    "id": "fulbright-foreign-student",
@@ -187,7 +187,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-29T07:28:43.273Z"
+   "checkedAt": "2026-11-29T20:32:07.272Z"
   },
   {
    "id": "gates-cambridge",
@@ -213,7 +213,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-29T07:28:43.273Z"
+   "checkedAt": "2026-11-29T20:32:07.272Z"
   },
   {
    "id": "clarendon-oxford",
@@ -239,7 +239,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-11-29T07:28:43.273Z"
+   "checkedAt": "2026-11-29T20:32:07.272Z"
   },
   {
    "id": "rotary-peace",
@@ -265,7 +265,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-11-29T07:28:43.273Z"
+   "checkedAt": "2026-11-29T20:32:07.272Z"
   },
   {
    "id": "jjwbgsp",
@@ -290,7 +290,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-29T07:28:43.273Z"
+   "checkedAt": "2026-11-29T20:32:07.272Z"
   },
   {
    "id": "si-global-professionals",
@@ -316,7 +316,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-29T07:28:43.273Z"
+   "checkedAt": "2026-11-29T20:32:07.272Z"
   },
   {
    "id": "australia-awards-africa",
@@ -341,7 +341,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-11-29T07:28:43.273Z"
+   "checkedAt": "2026-11-29T20:32:07.272Z"
   },
   {
    "id": "erasmus-mundus",
@@ -366,7 +366,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-29T07:28:43.273Z"
+   "checkedAt": "2026-11-29T20:32:07.272Z"
   },
   {
    "id": "turkiye-burslari",
@@ -392,7 +392,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-29T07:28:43.273Z"
+   "checkedAt": "2026-11-29T20:32:07.272Z"
   },
   {
    "id": "csc-china",
@@ -418,7 +418,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-11-29T07:28:43.273Z"
+   "checkedAt": "2026-11-29T20:32:07.272Z"
   },
   {
    "id": "mandela-rhodes",
@@ -444,7 +444,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-29T07:28:43.273Z"
+   "checkedAt": "2026-11-29T20:32:07.272Z"
   },
   {
    "id": "lstm-nigeria",
@@ -470,7 +470,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-29T07:28:43.273Z"
+   "checkedAt": "2026-11-29T20:32:07.272Z"
   },
   {
    "id": "edctp-fellowships",
@@ -497,7 +497,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-29T07:28:43.273Z"
+   "checkedAt": "2026-11-29T20:32:07.272Z"
   },
   {
    "id": "fleming-fellowship",
@@ -523,7 +523,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-11-29T07:28:43.273Z"
+   "checkedAt": "2026-11-29T20:32:07.272Z"
   },
   {
    "id": "tdr-training",
@@ -550,7 +550,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-29T07:28:43.273Z"
+   "checkedAt": "2026-11-29T20:32:07.272Z"
   },
   {
    "id": "nlng-postgrad",
@@ -575,7 +575,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-11-29T07:28:43.273Z"
+   "checkedAt": "2026-11-29T20:32:07.272Z"
   },
   {
    "id": "tetfund-postgrad",
@@ -601,7 +601,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-29T07:28:43.273Z"
+   "checkedAt": "2026-11-29T20:32:07.272Z"
   },
   {
    "deadline": null,
@@ -625,7 +625,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-11-29T07:28:43.273Z"
+   "checkedAt": "2026-11-29T20:32:07.272Z"
   },
   {
    "deadline": null,
@@ -649,7 +649,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-29T07:28:43.273Z"
+   "checkedAt": "2026-11-29T20:32:07.272Z"
   },
   {
    "deadline": null,
@@ -673,7 +673,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-29T07:28:43.273Z"
+   "checkedAt": "2026-11-29T20:32:07.272Z"
   },
   {
    "deadline": null,
@@ -697,7 +697,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-29T07:28:43.273Z"
+   "checkedAt": "2026-11-29T20:32:07.272Z"
   },
   {
    "deadline": null,
@@ -721,7 +721,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-11-29T07:28:43.273Z"
+   "checkedAt": "2026-11-29T20:32:07.272Z"
   },
   {
    "deadline": null,
@@ -745,7 +745,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-29T07:28:43.273Z"
+   "checkedAt": "2026-11-29T20:32:07.272Z"
   },
   {
    "deadline": null,
@@ -771,7 +771,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-29T07:28:43.273Z"
+   "checkedAt": "2026-11-29T20:32:07.272Z"
   },
   {
    "deadline": null,
@@ -794,7 +794,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-11-29T07:28:43.273Z"
+   "checkedAt": "2026-11-29T20:32:07.272Z"
   },
   {
    "deadline": null,
@@ -818,7 +818,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-29T07:28:43.273Z"
+   "checkedAt": "2026-11-29T20:32:07.272Z"
   },
   {
    "deadline": null,
@@ -841,7 +841,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-11-29T07:28:43.273Z"
+   "checkedAt": "2026-11-29T20:32:07.272Z"
   },
   {
    "deadline": null,
@@ -865,7 +865,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-29T07:28:43.273Z"
+   "checkedAt": "2026-11-29T20:32:07.272Z"
   },
   {
    "deadline": null,
@@ -889,7 +889,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-29T07:28:43.273Z"
+   "checkedAt": "2026-11-29T20:32:07.272Z"
   },
   {
    "deadline": null,
@@ -913,7 +913,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-29T07:28:43.273Z"
+   "checkedAt": "2026-11-29T20:32:07.272Z"
   },
   {
    "deadline": null,
@@ -937,7 +937,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-29T07:28:43.273Z"
+   "checkedAt": "2026-11-29T20:32:07.272Z"
   },
   {
    "deadline": null,
@@ -961,7 +961,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-29T07:28:43.273Z"
+   "checkedAt": "2026-11-29T20:32:07.272Z"
   },
   {
    "deadline": null,
@@ -985,7 +985,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-29T07:28:43.273Z"
+   "checkedAt": "2026-11-29T20:32:07.272Z"
   },
   {
    "deadline": null,
@@ -1009,7 +1009,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-29T07:28:43.273Z"
+   "checkedAt": "2026-11-29T20:32:07.272Z"
   },
   {
    "deadline": null,
@@ -1033,7 +1033,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-29T07:28:43.273Z"
+   "checkedAt": "2026-11-29T20:32:07.272Z"
   },
   {
    "category": "funding",
@@ -4121,6 +4121,30 @@
    "addedAt": "2026-10-27"
   },
   {
+   "category": "funding",
+   "remote": false,
+   "id": "f-20af717a97b3",
+   "title": "The Independent Communications Authority of South Africa (ICASA) Graduate Development Programme 2026/2027 for young...",
+   "provider": "Listed on Opportunities for Africans",
+   "url": "https://www.opportunitiesforafricans.com/the-independent-communications-authority-of-south-africa-icasa-graduate-development-programme-2026-2027/",
+   "level": [
+    "masters"
+   ],
+   "funding": "unknown",
+   "destination": "South Africa",
+   "medical": "open",
+   "deadline": "2026-11-04",
+   "window": "Deadline 2026-11-04",
+   "summary": "Application Deadline: November 4, 2026 Applications are now open for the 2026/2027 Independent Communications Authority of South Africa (ICASA) Graduate Development Programme. The Independent Communications Authority of South...",
+   "tags": [
+    "Open to Africans"
+   ],
+   "kind": "feed",
+   "score": 2,
+   "source": "Opportunities for Africans",
+   "addedAt": "2026-10-29"
+  },
+  {
    "id": "f-753a74951eea",
    "title": "Harry Frank Guggenheim African Fellow Awards 2027-2028 ($10,000 grant)",
    "provider": "Listed on Opportunity Desk",
@@ -4263,30 +4287,6 @@
    "score": 5,
    "source": "Opportunities for Africans",
    "addedAt": "2026-10-05"
-  },
-  {
-   "id": "f-20af717a97b3",
-   "title": "The Independent Communications Authority of South Africa (ICASA) Graduate Development Programme 2026/2027 for young...",
-   "provider": "Listed on Opportunities for Africans",
-   "url": "https://www.opportunitiesforafricans.com/the-independent-communications-authority-of-south-africa-icasa-graduate-development-programme-2026-2027/",
-   "category": "funding",
-   "level": [
-    "masters"
-   ],
-   "funding": "unknown",
-   "destination": "South Africa",
-   "remote": false,
-   "medical": "open",
-   "deadline": "2026-11-04",
-   "window": "Deadline 2026-11-04",
-   "summary": "Application Deadline: November 4, 2026 Applications are now open for the 2026/2027 Independent Communications Authority of South Africa (ICASA) Graduate Development Programme. The Independent Communications Authority of South...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 2,
-   "source": "Opportunities for Africans",
-   "addedAt": "2026-10-29"
   },
   {
    "id": "f-0c2e20ed179a",
@@ -5898,6 +5898,30 @@
    "score": 3,
    "source": "Opportunities for Youth",
    "addedAt": "2026-10-15"
+  },
+  {
+   "id": "f-f3f5d5429635",
+   "title": "CDC Evaluation Fellowship Program 2027: Apply for a Two-Year Public Health Fellowship in the United States",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/11/29/cdc-evaluation-fellowship-program-2027-apply-for-a-two-year-public-health-fellowship-in-the-united-states/",
+   "category": "research",
+   "level": [
+    "fellowship"
+   ],
+   "funding": "full",
+   "destination": "Remote",
+   "remote": true,
+   "medical": "specific",
+   "deadline": "2027-01-07",
+   "window": "Deadline 2027-01-07",
+   "summary": "Are you a public health professional, researcher, evaluator or graduate with experience in programme evaluation and an interest in strengthening public health systems? The U.S. Centers for Disease Control and Prevention (CDC) is...",
+   "tags": [
+    "Open to Africans"
+   ],
+   "kind": "feed",
+   "score": 6,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-11-29"
   },
   {
    "id": "f-e15a409851ea",
