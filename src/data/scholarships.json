@@ -1,14 +1,14 @@
 {
  "meta": {
-  "generatedAt": "2026-11-30T08:27:07.479Z",
-  "total": 251,
+  "generatedAt": "2026-12-01T02:08:27.831Z",
+  "total": 253,
   "curated": 40,
   "sources": [
    {
     "name": "Opportunities for Africans",
     "ok": true,
     "scanned": 480,
-    "matched": 150,
+    "matched": 149,
     "failed": 0
    },
    {
@@ -21,9 +21,9 @@
    {
     "name": "Opportunities for Youth",
     "ok": true,
-    "scanned": 378,
-    "matched": 168,
-    "failed": 0
+    "scanned": 328,
+    "matched": 143,
+    "failed": 5
    },
    {
     "name": "Funds for NGOs",
@@ -59,7 +59,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-30T08:24:39.011Z"
+   "checkedAt": "2026-12-01T02:05:36.469Z"
   },
   {
    "id": "commonwealth-masters",
@@ -84,7 +84,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-30T08:24:39.011Z"
+   "checkedAt": "2026-12-01T02:05:36.469Z"
   },
   {
    "id": "commonwealth-phd",
@@ -109,7 +109,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-30T08:24:39.011Z"
+   "checkedAt": "2026-12-01T02:05:36.469Z"
   },
   {
    "id": "mastercard-foundation-scholars",
@@ -135,7 +135,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-30T08:24:39.011Z"
+   "checkedAt": "2026-12-01T02:05:36.469Z"
   },
   {
    "id": "daad-epos",
@@ -161,7 +161,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-11-30T08:24:39.011Z"
+   "checkedAt": "2026-12-01T02:05:36.469Z"
   },
   {
    "id": "fulbright-foreign-student",
@@ -187,7 +187,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-30T08:24:39.011Z"
+   "checkedAt": "2026-12-01T02:05:36.469Z"
   },
   {
    "id": "gates-cambridge",
@@ -213,7 +213,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-30T08:24:39.011Z"
+   "checkedAt": "2026-12-01T02:05:36.469Z"
   },
   {
    "id": "clarendon-oxford",
@@ -239,7 +239,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-11-30T08:24:39.011Z"
+   "checkedAt": "2026-12-01T02:05:36.469Z"
   },
   {
    "id": "rotary-peace",
@@ -265,7 +265,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-11-30T08:24:39.011Z"
+   "checkedAt": "2026-12-01T02:05:36.469Z"
   },
   {
    "id": "jjwbgsp",
@@ -290,7 +290,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-30T08:24:39.011Z"
+   "checkedAt": "2026-12-01T02:05:36.469Z"
   },
   {
    "id": "si-global-professionals",
@@ -316,7 +316,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-30T08:24:39.011Z"
+   "checkedAt": "2026-12-01T02:05:36.469Z"
   },
   {
    "id": "australia-awards-africa",
@@ -341,7 +341,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-11-30T08:24:39.011Z"
+   "checkedAt": "2026-12-01T02:05:36.469Z"
   },
   {
    "id": "erasmus-mundus",
@@ -366,7 +366,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-30T08:24:39.011Z"
+   "checkedAt": "2026-12-01T02:05:36.469Z"
   },
   {
    "id": "turkiye-burslari",
@@ -392,7 +392,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-30T08:24:39.011Z"
+   "checkedAt": "2026-12-01T02:05:36.469Z"
   },
   {
    "id": "csc-china",
@@ -418,7 +418,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-11-30T08:24:39.011Z"
+   "checkedAt": "2026-12-01T02:05:36.469Z"
   },
   {
    "id": "mandela-rhodes",
@@ -444,7 +444,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-30T08:24:39.011Z"
+   "checkedAt": "2026-12-01T02:05:36.469Z"
   },
   {
    "id": "lstm-nigeria",
@@ -470,7 +470,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-30T08:24:39.011Z"
+   "checkedAt": "2026-12-01T02:05:36.469Z"
   },
   {
    "id": "edctp-fellowships",
@@ -497,7 +497,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-30T08:24:39.011Z"
+   "checkedAt": "2026-12-01T02:05:36.469Z"
   },
   {
    "id": "fleming-fellowship",
@@ -523,7 +523,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-11-30T08:24:39.011Z"
+   "checkedAt": "2026-12-01T02:05:36.469Z"
   },
   {
    "id": "tdr-training",
@@ -550,7 +550,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-30T08:24:39.011Z"
+   "checkedAt": "2026-12-01T02:05:36.469Z"
   },
   {
    "id": "nlng-postgrad",
@@ -575,7 +575,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-11-30T08:24:39.011Z"
+   "checkedAt": "2026-12-01T02:05:36.469Z"
   },
   {
    "id": "tetfund-postgrad",
@@ -601,7 +601,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-30T08:24:39.011Z"
+   "checkedAt": "2026-12-01T02:05:36.469Z"
   },
   {
    "deadline": null,
@@ -625,7 +625,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-11-30T08:24:39.011Z"
+   "checkedAt": "2026-12-01T02:05:36.469Z"
   },
   {
    "deadline": null,
@@ -649,7 +649,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-30T08:24:39.011Z"
+   "checkedAt": "2026-12-01T02:05:36.469Z"
   },
   {
    "deadline": null,
@@ -673,7 +673,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-30T08:24:39.011Z"
+   "checkedAt": "2026-12-01T02:05:36.469Z"
   },
   {
    "deadline": null,
@@ -697,7 +697,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-30T08:24:39.011Z"
+   "checkedAt": "2026-12-01T02:05:36.469Z"
   },
   {
    "deadline": null,
@@ -721,7 +721,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-11-30T08:24:39.011Z"
+   "checkedAt": "2026-12-01T02:05:36.469Z"
   },
   {
    "deadline": null,
@@ -745,7 +745,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-30T08:24:39.011Z"
+   "checkedAt": "2026-12-01T02:05:36.469Z"
   },
   {
    "deadline": null,
@@ -771,7 +771,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-30T08:24:39.011Z"
+   "checkedAt": "2026-12-01T02:05:36.469Z"
   },
   {
    "deadline": null,
@@ -794,7 +794,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-11-30T08:24:39.011Z"
+   "checkedAt": "2026-12-01T02:05:36.469Z"
   },
   {
    "deadline": null,
@@ -818,7 +818,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-30T08:24:39.011Z"
+   "checkedAt": "2026-12-01T02:05:36.469Z"
   },
   {
    "deadline": null,
@@ -841,7 +841,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-11-30T08:24:39.011Z"
+   "checkedAt": "2026-12-01T02:05:36.469Z"
   },
   {
    "deadline": null,
@@ -865,7 +865,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-30T08:24:39.011Z"
+   "checkedAt": "2026-12-01T02:05:36.469Z"
   },
   {
    "deadline": null,
@@ -889,7 +889,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-30T08:24:39.011Z"
+   "checkedAt": "2026-12-01T02:05:36.469Z"
   },
   {
    "deadline": null,
@@ -913,7 +913,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-30T08:24:39.011Z"
+   "checkedAt": "2026-12-01T02:05:36.469Z"
   },
   {
    "deadline": null,
@@ -937,7 +937,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-30T08:24:39.011Z"
+   "checkedAt": "2026-12-01T02:05:36.469Z"
   },
   {
    "deadline": null,
@@ -961,7 +961,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-30T08:24:39.011Z"
+   "checkedAt": "2026-12-01T02:05:36.469Z"
   },
   {
    "deadline": null,
@@ -985,7 +985,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-30T08:24:39.011Z"
+   "checkedAt": "2026-12-01T02:05:36.469Z"
   },
   {
    "deadline": null,
@@ -1009,7 +1009,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-30T08:24:39.011Z"
+   "checkedAt": "2026-12-01T02:05:36.469Z"
   },
   {
    "deadline": null,
@@ -1033,7 +1033,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-11-30T08:24:39.011Z"
+   "checkedAt": "2026-12-01T02:05:36.469Z"
   },
   {
    "category": "funding",
@@ -1082,30 +1082,6 @@
    "score": 1,
    "source": "Opportunities for Africans",
    "addedAt": "2026-09-02"
-  },
-  {
-   "category": "funding",
-   "remote": false,
-   "id": "f-347ca47a6fce",
-   "title": "Harkness Fellowships in Health Care Policy and Practice 2027-2028",
-   "provider": "Listed on Opportunity Desk",
-   "url": "https://opportunitydesk.org/2026/06/11/harkness-fellowships-in-health-care-policy-and-practice-2027-2028/",
-   "level": [
-    "fellowship"
-   ],
-   "funding": "unknown",
-   "destination": "Canada",
-   "medical": "specific",
-   "deadline": "2026-11-01",
-   "window": "Deadline 2026-11-01",
-   "summary": "Deadline: November 1, 2026 Applications are open for the Harkness Fellowships in Health Care Policy and Practice 2027-2028. The Harkness Fellowships in Health Care Policy and Practice provide a unique leadership development...",
-   "tags": [
-    "Check eligibility"
-   ],
-   "kind": "feed",
-   "score": 5,
-   "source": "Opportunity Desk",
-   "addedAt": "2026-06-11"
   },
   {
    "category": "research",
@@ -1751,30 +1727,6 @@
    "score": 3,
    "source": "Opportunities for Youth",
    "addedAt": "2026-10-18"
-  },
-  {
-   "category": "funding",
-   "remote": false,
-   "id": "f-74687beb14ef",
-   "title": "University of Auckland Doctoral Scholarship 2026–2027: Receive NZ$35,468 Per Year, Tuition Fee Coverage and Health...",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/10/11/university-of-auckland-doctoral-scholarship-2026-2027-receive-nz35468-per-year-tuition-fee-coverage-and-health-insurance-support/",
-   "level": [
-    "phd"
-   ],
-   "funding": "full",
-   "destination": "Varies",
-   "medical": "specific",
-   "deadline": "2026-11-01",
-   "window": "Deadline 2026-11-01",
-   "summary": "Introduction Are you looking for a doctoral scholarship in New Zealand to support your advanced studies and research career? The University of Auckland Doctoral Scholarship 2026–2027 offers eligible doctoral candidates an...",
-   "tags": [
-    "Check eligibility"
-   ],
-   "kind": "feed",
-   "score": 7,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-10-11"
   },
   {
    "category": "funding",
@@ -4024,6 +3976,226 @@
    "addedAt": "2026-10-07"
   },
   {
+   "category": "funding",
+   "remote": false,
+   "id": "f-84a3ec4e4dda",
+   "title": "Nanyang President’s Graduate Scholarship 2027–2028 in Singapore: Fully Funded PhD Scholarship at NTU for International...",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/11/05/nanyang-presidents-graduate-scholarship-2027-2028-in-singapore-fully-funded-phd-scholarship-at-ntu-for-international-students/",
+   "level": [
+    "masters",
+    "phd",
+    "research"
+   ],
+   "funding": "full",
+   "destination": "Varies",
+   "medical": "specific",
+   "deadline": "2026-12-30",
+   "window": "Deadline 2026-12-30",
+   "summary": "The Nanyang President’s Graduate Scholarship (NPGS) 2027–2028 is a prestigious doctoral scholarship offered by Nanyang Technological University (NTU), Singapore , to outstanding graduates and final-year undergraduate students who...",
+   "tags": [
+    "Open to Africans"
+   ],
+   "kind": "feed",
+   "score": 7,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-11-05"
+  },
+  {
+   "category": "funding",
+   "remote": false,
+   "id": "f-1b685375cda2",
+   "title": "The United Nations Population Fund (UNFPA) Tanzania Youth Advisory Panel (YAP) Membership 2027–2029: Call for...",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/11/05/the-united-nations-population-fund-unfpa-tanzania-youth-advisory-panel-yap-membership-2027-2029-call-for-applications-for-15-young-tanzanians-to-join-a-voluntary-youth-leadership-programm/",
+   "level": [
+    "fellowship"
+   ],
+   "funding": "unknown",
+   "destination": "Africa",
+   "medical": "specific",
+   "deadline": "2026-11-15",
+   "window": "Deadline 2026-11-15",
+   "summary": "The United Nations Population Fund (UNFPA) Tanzania has opened applications for its Youth Advisory Panel (YAP) Membership for the 2027–2029 term pplYouth Advisory Panel (YAP) Membership for the 2027–2029 term , inviting talented...",
+   "tags": [
+    "Check eligibility"
+   ],
+   "kind": "feed",
+   "score": 1,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-11-05"
+  },
+  {
+   "category": "funding",
+   "remote": false,
+   "id": "f-6ca259d9dc04",
+   "title": "Beit Trust Scholarships 2027/2028: Fully Funded Postgraduate Master’s Scholarships at Top Universities in the UK and...",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/10/21/beit-trust-postgraduate-scholarships-applications-open-for-2025-2026/",
+   "level": [
+    "masters",
+    "phd",
+    "fellowship"
+   ],
+   "funding": "full",
+   "destination": "United Kingdom",
+   "medical": "specific",
+   "deadline": "2026-12-01",
+   "window": "Deadline 2026-12-01",
+   "summary": "The Beit Trust Scholarships for the 2027/2028 academic year offer an opportunity for eligible students from Zambia, Zimbabwe, and Malawi to pursue postgraduate Master’s studies at selected partner universities in the United...",
+   "tags": [
+    "Open to Africans"
+   ],
+   "kind": "feed",
+   "score": 4,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-10-21"
+  },
+  {
+   "category": "research",
+   "remote": true,
+   "id": "f-750808faedce",
+   "title": "GBD Fellowship 2027 at the University of Washington: Applications Open for Early-Career Global Health Researchers",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/10/29/gbd-fellowship-2027-at-the-university-of-washington-applications-open-for-early-career-global-health-researchers/",
+   "level": [
+    "fellowship"
+   ],
+   "funding": "unknown",
+   "destination": "Remote",
+   "medical": "specific",
+   "deadline": "2026-12-21",
+   "window": "Deadline 2026-12-21",
+   "summary": "Applications are now open for the 2027 Global Burden of Disease (GBD) Fellowship at the Institute for Health Metrics and Evaluation (IHME), University of Washington, in the United States. This fellowship offers an opportunity for...",
+   "tags": [
+    "Open to Africans"
+   ],
+   "kind": "feed",
+   "score": 7,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-10-29"
+  },
+  {
+   "category": "funding",
+   "remote": false,
+   "id": "f-309abc814abe",
+   "title": "VLIR-UOS ICP Connect Scholarships 2027–2028 in Belgium: Fully Funded Study Opportunities for International Students",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/10/26/vlir-uos-icp-connect-scholarships-2027-2028-in-belgium-fully-funded-study-opportunities-for-international-students/",
+   "level": [
+    "masters"
+   ],
+   "funding": "full",
+   "destination": "Varies",
+   "medical": "specific",
+   "deadline": null,
+   "window": "Deadline not stated in the listing. Open the link to confirm.",
+   "summary": "The VLIR-UOS ICP Connect Scholarships 2027–2028 offer international students from eligible countries in Africa, Asia, and Latin America the opportunity to pursue selected English-taught bachelor's and master's degree programmes at...",
+   "tags": [
+    "Open to Africans"
+   ],
+   "kind": "feed",
+   "score": 4,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-10-26"
+  },
+  {
+   "category": "funding",
+   "remote": false,
+   "id": "f-ab3b526f51a6",
+   "title": "UCL Child Health Research PhD Studentships 2027/28: Fully Funded Doctoral Research Opportunities at a World-Leading...",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/10/13/ucl-child-health-research-phd-studentships-2027-28-fully-funded-doctoral-research-opportunities-at-a-world-leading-institution/",
+   "level": [
+    "phd"
+   ],
+   "funding": "full",
+   "destination": "United Kingdom",
+   "medical": "specific",
+   "deadline": null,
+   "window": "Deadline not stated in the listing. Open the link to confirm.",
+   "summary": "The University College London (UCL) Great Ormond Street Institute of Child Health (GOS ICH) has launched its Child Health Research PhD Project Portfolio for the 2027/28 academic year. This prestigious PhD studentship scheme offers...",
+   "tags": [
+    "Check eligibility"
+   ],
+   "kind": "feed",
+   "score": 7,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-10-13"
+  },
+  {
+   "category": "funding",
+   "remote": false,
+   "id": "f-5d83fd242aca",
+   "title": "Stanford University Zaentz Fellowship 2027–2028: Full Tuition Master's Fellowship for International Students Interested...",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/11/09/stanford-university-zaentz-fellowship-2027-2028-full-tuition-masters-fellowship-for-international-students-interested-in-early-childhood-education/",
+   "level": [
+    "masters",
+    "fellowship"
+   ],
+   "funding": "full",
+   "destination": "United States",
+   "medical": "specific",
+   "deadline": "2027-01-07",
+   "window": "Deadline 2027-01-07",
+   "summary": "The Stanford Center on Early Childhood is inviting prospective master's students to apply for the Zaentz (Master's) Fellows Program for the 2027–2028 academic year. The fellowship provides full tuition support for eligible...",
+   "tags": [
+    "Open to Africans"
+   ],
+   "kind": "feed",
+   "score": 4,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-11-09"
+  },
+  {
+   "category": "training",
+   "remote": true,
+   "id": "f-94b94ac50b21",
+   "title": "CDC Using Data to Improve Child and Adolescent Mental Health (CAMH) Mini-Course 2026–2028: Free Online Training with...",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/11/09/cdc-using-data-to-improve-child-and-adolescent-mental-health-camh-mini-course-2026-2028-free-online-training-with-continuing-education-credits/",
+   "level": [],
+   "funding": "unknown",
+   "destination": "Remote",
+   "medical": "specific",
+   "deadline": "2028-07-30",
+   "window": "Deadline 2028-07-30",
+   "summary": "The Using Data to Improve Child and Adolescent Mental Health (CAMH) Mini-Course is a free, web-based professional development opportunity designed to help public health professionals and other relevant practitioners understand how...",
+   "tags": [
+    "Open to Africans"
+   ],
+   "kind": "feed",
+   "score": 6,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-11-09"
+  },
+  {
+   "category": "funding",
+   "remote": false,
+   "id": "f-7b616108d1dd",
+   "title": "229 Erasmus Mundus Joint Master’s Degrees Worldwide: Explore International Master’s Programmes in Europe and Beyond",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/10/16/applications-open-erasmus-mundus-international-joint-master-in-groundwater-and-global-change-impacts-and-adaptation/",
+   "level": [
+    "masters",
+    "fellowship"
+   ],
+   "funding": "full",
+   "destination": "Varies",
+   "medical": "open",
+   "deadline": null,
+   "window": "Deadline not stated in the listing. Open the link to confirm.",
+   "summary": "Overview of Erasmus Mundus Joint Master’s Degrees Students seeking to pursue postgraduate education in an international academic environment can explore the 229 Erasmus Mundus Joint Master’s degrees listed on Mastersportal . The...",
+   "tags": [
+    "Open to Africans"
+   ],
+   "kind": "feed",
+   "score": 3,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-10-16"
+  },
+  {
    "id": "f-753a74951eea",
    "title": "Harry Frank Guggenheim African Fellow Awards 2027-2028 ($10,000 grant)",
    "provider": "Listed on Opportunity Desk",
@@ -4046,6 +4218,54 @@
    "score": 2,
    "source": "Opportunity Desk",
    "addedAt": "2026-11-28"
+  },
+  {
+   "id": "f-42d08a91e918",
+   "title": "Global Youth Leadership Opportunity 2027: Parliament of the World’s Religions Opens Applications for Youth Ambassador...",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/11/30/global-youth-leadership-opportunity-2027-parliament-of-the-worlds-religions-opens-applications-for-youth-ambassador-program/",
+   "category": "funding",
+   "level": [
+    "fellowship"
+   ],
+   "funding": "unknown",
+   "destination": "Varies",
+   "remote": false,
+   "medical": "open",
+   "deadline": "2026-12-08",
+   "window": "Deadline 2026-12-08",
+   "summary": "The Parliament of the World’s Religions has officially opened applications for its 2027 Youth Ambassador Program , an international leadership opportunity designed to amplify young people's voices, strengthen interfaith dialogue...",
+   "tags": [
+    "Open to Africans"
+   ],
+   "kind": "feed",
+   "score": 4,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-11-30"
+  },
+  {
+   "id": "f-73a778a37806",
+   "title": "STIAS Iso Lomso Fellowship 2028 for African Researchers: Apply for a Prestigious Research Fellowship in South Africa",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/11/30/stias-iso-lomso-fellowship-2028-for-african-researchers-apply-for-a-prestigious-research-fellowship-in-south-africa/",
+   "category": "research",
+   "level": [
+    "fellowship"
+   ],
+   "funding": "unknown",
+   "destination": "Remote",
+   "remote": true,
+   "medical": "specific",
+   "deadline": "2027-02-15",
+   "window": "Deadline 2027-02-15",
+   "summary": "The Stellenbosch Institute for Advanced Study (STIAS) is inviting applications from outstanding early-career African researchers for the 2028 Iso Lomso Fellowship , an opportunity designed to support academic excellence, original...",
+   "tags": [
+    "Open to Africans"
+   ],
+   "kind": "feed",
+   "score": 3,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-11-30"
   },
   {
    "id": "f-a03f851f19ef",
@@ -4824,6 +5044,28 @@
    "addedAt": "2026-11-25"
   },
   {
+   "id": "f-512543da5ac4",
+   "title": "WHO Academy Offers 400+ Free Online Courses for Health Workers Worldwide in More Than 20 Languages",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/11/25/who-academy-offers-400-free-online-courses-for-health-workers-worldwide-in-more-than-20-languages/",
+   "category": "training",
+   "level": [],
+   "funding": "unknown",
+   "destination": "Remote",
+   "remote": true,
+   "medical": "specific",
+   "deadline": null,
+   "window": "Deadline not stated in the listing. Open the link to confirm.",
+   "summary": "Introduction Health professionals and healthcare workers around the world now have an opportunity to strengthen their professional knowledge, improve their skills, and access quality learning resources through the World Health...",
+   "tags": [
+    "Open to Africans"
+   ],
+   "kind": "feed",
+   "score": 6,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-11-25"
+  },
+  {
    "id": "f-52224b165f39",
    "title": "Bayer Foundation Scientific Fellowships 2027: Up to €10,000 for International Research, Internships and Scientific...",
    "provider": "Listed on Opportunities for Youth",
@@ -4992,6 +5234,31 @@
    "addedAt": "2026-08-27"
   },
   {
+   "id": "f-e6dacff4fb4a",
+   "title": "Oxford University Announces Fully Funded PhD Scholarship in Global Governance and Human Security for 2027/2028 – Covers...",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/11/30/oxford-university-announces-fully-funded-phd-scholarship-in-global-governance-and-human-security-for-2027-2028-covers-tuition-fees-and-living-costs/",
+   "category": "funding",
+   "level": [
+    "masters",
+    "phd"
+   ],
+   "funding": "full",
+   "destination": "United Kingdom",
+   "remote": false,
+   "medical": "specific",
+   "deadline": "2027-01-07",
+   "window": "Deadline 2027-01-07",
+   "summary": "The University of Oxford, through Nuffield College, has announced an exciting fully funded doctoral scholarship opportunity for the 2027/2028 academic year. The PhD/DPhil Scholarship in Global Governance and Human Security in the...",
+   "tags": [
+    "Open to Africans"
+   ],
+   "kind": "feed",
+   "score": 7,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-11-30"
+  },
+  {
    "id": "f-2044668b3e08",
    "title": "INTERACT-Africa Scholarships 2026/2027: Fully Funded Postgraduate Research Opportunities in Kenya, Uganda, Tanzania and...",
    "provider": "Listed on Opportunities for Youth",
@@ -5117,32 +5384,6 @@
    "addedAt": "2026-11-09"
   },
   {
-   "id": "f-84a3ec4e4dda",
-   "title": "Nanyang President’s Graduate Scholarship 2027–2028 in Singapore: Fully Funded PhD Scholarship at NTU for International...",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/11/05/nanyang-presidents-graduate-scholarship-2027-2028-in-singapore-fully-funded-phd-scholarship-at-ntu-for-international-students/",
-   "category": "funding",
-   "level": [
-    "masters",
-    "phd",
-    "research"
-   ],
-   "funding": "full",
-   "destination": "Varies",
-   "remote": false,
-   "medical": "specific",
-   "deadline": "2026-12-30",
-   "window": "Deadline 2026-12-30",
-   "summary": "The Nanyang President’s Graduate Scholarship (NPGS) 2027–2028 is a prestigious doctoral scholarship offered by Nanyang Technological University (NTU), Singapore , to outstanding graduates and final-year undergraduate students who...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 7,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-11-05"
-  },
-  {
    "id": "f-b48080505597",
    "title": "Commonwealth Fund Grants: Funding Opportunities to Advance Equitable, High-Quality Health Care",
    "provider": "Listed on Opportunities for Youth",
@@ -5189,6 +5430,33 @@
    "score": 2,
    "source": "Opportunities for Youth",
    "addedAt": "2026-11-26"
+  },
+  {
+   "id": "f-9cb5a6e17608",
+   "title": "2027 Dutch L’Oréal-UNESCO For Women in Science Fellowships: Research Fellowship in Amsterdam for Women Scientists with...",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/12/01/2027-dutch-loreal-unesco-for-women-in-science-fellowships-research-fellowship-in-amsterdam-for-women-scientists-with-3-10-years-of-post-phd-experience/",
+   "category": "funding",
+   "level": [
+    "masters",
+    "phd",
+    "fellowship",
+    "research"
+   ],
+   "funding": "unknown",
+   "destination": "Netherlands",
+   "remote": false,
+   "medical": "specific",
+   "deadline": "2027-03-15",
+   "window": "Deadline 2027-03-15",
+   "summary": "The 2027 Dutch L’Oréal-UNESCO For Women in Science Fellowships are offering an exciting opportunity for women researchers in the Life Sciences and Science, Technology, Engineering and Mathematics (STEM) disciplines to advance...",
+   "tags": [
+    "Check eligibility"
+   ],
+   "kind": "feed",
+   "score": 2,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-12-01"
   },
   {
    "id": "f-99b244a0e486",
@@ -5264,6 +5532,56 @@
    "addedAt": "2026-10-30"
   },
   {
+   "id": "f-8ef9d3ff6442",
+   "title": "Oxford University Weidenfeld-Hoffmann Full Scholarship and Leadership Programme(Fully-funded)",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/10/30/oxford-university-weidenfeld-hoffmann-full-scholarship-and-leadership-programmefully-funded/",
+   "category": "funding",
+   "level": [
+    "masters",
+    "phd",
+    "fellowship"
+   ],
+   "funding": "full",
+   "destination": "United Kingdom",
+   "remote": false,
+   "medical": "specific",
+   "deadline": null,
+   "window": "Deadline not stated in the listing. Open the link to confirm.",
+   "summary": "Key Details Oxford-Weidenfeld and Hoffmann Scholarships 2027/2028 Host Institution: University of Oxford, United Kingdom Scholarship Provider: Weidenfeld-Hoffmann Trust and University of Oxford Scholarship Name: Oxford-Weidenfeld...",
+   "tags": [
+    "Open to Africans"
+   ],
+   "kind": "feed",
+   "score": 7,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-10-30"
+  },
+  {
+   "id": "f-b86fd59ca3ef",
+   "title": "CDC Steven M. Teutsch Prevention Effectiveness Fellowship 2027: Apply for This Two-Year Public Health Fellowship",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/10/27/cdc-steven-m-teutsch-prevention-effectiveness-fellowship-2027-apply-for-this-two-year-public-health-fellowship/",
+   "category": "research",
+   "level": [
+    "fellowship"
+   ],
+   "funding": "full",
+   "destination": "United States",
+   "remote": false,
+   "medical": "specific",
+   "deadline": "2027-01-08",
+   "window": "Deadline 2027-01-08",
+   "summary": "Are you a public health professional with a strong interest in health economics, decision science, disease modelling, and evidence-based public health policy? The Steven M. Teutsch Prevention Effectiveness Fellowship at the U.S...",
+   "tags": [
+    "Open to Africans"
+   ],
+   "kind": "feed",
+   "score": 5,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-10-27"
+  },
+  {
    "id": "f-8425fa1bb9d9",
    "title": "Gates Cambridge Scholarship 2027–2028: Fully Funded Postgraduate Scholarships at the University of Cambridge, UK",
    "provider": "Listed on Opportunities for Youth",
@@ -5311,30 +5629,6 @@
    "score": 1,
    "source": "Opportunities for Youth",
    "addedAt": "2026-11-17"
-  },
-  {
-   "id": "f-1b685375cda2",
-   "title": "The United Nations Population Fund (UNFPA) Tanzania Youth Advisory Panel (YAP) Membership 2027–2029: Call for...",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/11/05/the-united-nations-population-fund-unfpa-tanzania-youth-advisory-panel-yap-membership-2027-2029-call-for-applications-for-15-young-tanzanians-to-join-a-voluntary-youth-leadership-programm/",
-   "category": "funding",
-   "level": [
-    "fellowship"
-   ],
-   "funding": "unknown",
-   "destination": "Africa",
-   "remote": false,
-   "medical": "specific",
-   "deadline": "2026-11-15",
-   "window": "Deadline 2026-11-15",
-   "summary": "The United Nations Population Fund (UNFPA) Tanzania has opened applications for its Youth Advisory Panel (YAP) Membership for the 2027–2029 term pplYouth Advisory Panel (YAP) Membership for the 2027–2029 term , inviting talented...",
-   "tags": [
-    "Check eligibility"
-   ],
-   "kind": "feed",
-   "score": 1,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-11-05"
   },
   {
    "id": "f-59c0919e1852",
@@ -5433,30 +5727,77 @@
    "addedAt": "2026-11-17"
   },
   {
-   "id": "f-6ca259d9dc04",
-   "title": "Beit Trust Scholarships 2027/2028: Fully Funded Postgraduate Master’s Scholarships at Top Universities in the UK and...",
+   "id": "f-4a826efa19c0",
+   "title": "HIV Science 2027 Scholarships: Fully Supported Opportunities to Attend HIVR4P 2027 and IAS 2027 in Geneva, Switzerland",
    "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/10/21/beit-trust-postgraduate-scholarships-applications-open-for-2025-2026/",
+   "url": "https://opportunitiesforyouth.org/2026/11/29/hiv-science-2027-scholarships-fully-supported-opportunities-to-attend-hivr4p-2027-and-ias-2027-in-geneva-switzerland/",
    "category": "funding",
    "level": [
     "masters",
-    "phd",
     "fellowship"
    ],
-   "funding": "full",
-   "destination": "United Kingdom",
+   "funding": "unknown",
+   "destination": "Switzerland",
    "remote": false,
    "medical": "specific",
-   "deadline": "2026-12-01",
-   "window": "Deadline 2026-12-01",
-   "summary": "The Beit Trust Scholarships for the 2027/2028 academic year offer an opportunity for eligible students from Zambia, Zimbabwe, and Malawi to pursue postgraduate Master’s studies at selected partner universities in the United...",
+   "deadline": "2027-01-20",
+   "window": "Deadline 2027-01-20",
+   "summary": "Scholarship applications are now open for HIV Science 2027 (#HIVScience2027) , offering an opportunity for people working, volunteering, or studying in the HIV field to join the global HIV science community in Geneva, Switzerland...",
+   "tags": [
+    "Check eligibility"
+   ],
+   "kind": "feed",
+   "score": 2,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-11-29"
+  },
+  {
+   "id": "f-4b71e8fa463c",
+   "title": "France Visiting Fellowship 2027: €2,500 Monthly Allowance, Health Coverage and Research Funding for International...",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/11/29/france-visiting-fellowship-2027-e2500-monthly-allowance-health-coverage-and-research-funding-for-international-researchers/",
+   "category": "research",
+   "level": [
+    "fellowship"
+   ],
+   "funding": "unknown",
+   "destination": "Varies",
+   "remote": false,
+   "medical": "specific",
+   "deadline": "2026-12-15",
+   "window": "Deadline 2026-12-15",
+   "summary": "International researchers looking to advance their academic careers, conduct research in France, and collaborate with leading scientific communities may be interested in this visiting fellowship opportunity. Open to non-French...",
    "tags": [
     "Open to Africans"
    ],
    "kind": "feed",
-   "score": 4,
+   "score": 5,
    "source": "Opportunities for Youth",
-   "addedAt": "2026-10-21"
+   "addedAt": "2026-11-29"
+  },
+  {
+   "id": "f-f3f5d5429635",
+   "title": "CDC Evaluation Fellowship Program 2027: Apply for a Two-Year Public Health Fellowship in the United States",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/11/29/cdc-evaluation-fellowship-program-2027-apply-for-a-two-year-public-health-fellowship-in-the-united-states/",
+   "category": "research",
+   "level": [
+    "fellowship"
+   ],
+   "funding": "full",
+   "destination": "Remote",
+   "remote": true,
+   "medical": "specific",
+   "deadline": "2027-01-07",
+   "window": "Deadline 2027-01-07",
+   "summary": "Are you a public health professional, researcher, evaluator or graduate with experience in programme evaluation and an interest in strengthening public health systems? The U.S. Centers for Disease Control and Prevention (CDC) is...",
+   "tags": [
+    "Open to Africans"
+   ],
+   "kind": "feed",
+   "score": 6,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-11-29"
   },
   {
    "id": "f-b638f1f120a1",
@@ -5481,6 +5822,50 @@
    "score": 3,
    "source": "Opportunities for Youth",
    "addedAt": "2026-11-27"
+  },
+  {
+   "id": "f-e15a409851ea",
+   "title": "2027 Infectious Disease Sciences Summer Scholar Internship: 8-Week Research, Clinical Shadowing and Mentorship Program",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/11/26/2027-infectious-disease-sciences-summer-scholar-internship-8-week-research-clinical-shadowing-and-mentorship-program/",
+   "category": "volunteer",
+   "level": [],
+   "funding": "unknown",
+   "destination": "Remote",
+   "remote": true,
+   "medical": "specific",
+   "deadline": "2027-01-08",
+   "window": "Deadline 2027-01-08",
+   "summary": "Applications are now open for the 2027 Infectious Disease Sciences Summer Scholar Internship , an eight-week summer internship designed for students interested in infectious diseases, biomedical research, clinical sciences, and...",
+   "tags": [
+    "Open to Africans"
+   ],
+   "kind": "feed",
+   "score": 6,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-11-26"
+  },
+  {
+   "id": "f-f4f2f059227d",
+   "title": "WHO Academy Free Online Courses 2026 – Enroll in Free WHO Training Courses and Gain Global Health Skills",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/11/26/who-academy-free-online-courses-2026-enroll-in-free-who-training-courses-and-gain-global-health-skills/",
+   "category": "training",
+   "level": [],
+   "funding": "unknown",
+   "destination": "Remote",
+   "remote": true,
+   "medical": "specific",
+   "deadline": null,
+   "window": "Deadline not stated in the listing. Open the link to confirm.",
+   "summary": "The World Health Organization (WHO) Academy provides an opportunity for learners and health professionals worldwide to develop their knowledge, strengthen their professional skills, and access high-quality educational resources...",
+   "tags": [
+    "Open to Africans"
+   ],
+   "kind": "feed",
+   "score": 6,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-11-26"
   },
   {
    "id": "f-9cd05c6e0917",
@@ -5529,128 +5914,6 @@
    "score": 10,
    "source": "Opportunities for Youth",
    "addedAt": "2026-11-11"
-  },
-  {
-   "id": "f-8ef9d3ff6442",
-   "title": "Oxford University Weidenfeld-Hoffmann Full Scholarship and Leadership Programme(Fully-funded)",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/10/30/oxford-university-weidenfeld-hoffmann-full-scholarship-and-leadership-programmefully-funded/",
-   "category": "funding",
-   "level": [
-    "masters",
-    "phd",
-    "fellowship"
-   ],
-   "funding": "full",
-   "destination": "United Kingdom",
-   "remote": false,
-   "medical": "specific",
-   "deadline": null,
-   "window": "Deadline not stated in the listing. Open the link to confirm.",
-   "summary": "Key Details Oxford-Weidenfeld and Hoffmann Scholarships 2027/2028 Host Institution: University of Oxford, United Kingdom Scholarship Provider: Weidenfeld-Hoffmann Trust and University of Oxford Scholarship Name: Oxford-Weidenfeld...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 7,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-10-30"
-  },
-  {
-   "id": "f-750808faedce",
-   "title": "GBD Fellowship 2027 at the University of Washington: Applications Open for Early-Career Global Health Researchers",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/10/29/gbd-fellowship-2027-at-the-university-of-washington-applications-open-for-early-career-global-health-researchers/",
-   "category": "research",
-   "level": [
-    "fellowship"
-   ],
-   "funding": "unknown",
-   "destination": "Remote",
-   "remote": true,
-   "medical": "specific",
-   "deadline": "2026-12-21",
-   "window": "Deadline 2026-12-21",
-   "summary": "Applications are now open for the 2027 Global Burden of Disease (GBD) Fellowship at the Institute for Health Metrics and Evaluation (IHME), University of Washington, in the United States. This fellowship offers an opportunity for...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 7,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-10-29"
-  },
-  {
-   "id": "f-b86fd59ca3ef",
-   "title": "CDC Steven M. Teutsch Prevention Effectiveness Fellowship 2027: Apply for This Two-Year Public Health Fellowship",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/10/27/cdc-steven-m-teutsch-prevention-effectiveness-fellowship-2027-apply-for-this-two-year-public-health-fellowship/",
-   "category": "research",
-   "level": [
-    "fellowship"
-   ],
-   "funding": "full",
-   "destination": "United States",
-   "remote": false,
-   "medical": "specific",
-   "deadline": "2027-01-08",
-   "window": "Deadline 2027-01-08",
-   "summary": "Are you a public health professional with a strong interest in health economics, decision science, disease modelling, and evidence-based public health policy? The Steven M. Teutsch Prevention Effectiveness Fellowship at the U.S...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 5,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-10-27"
-  },
-  {
-   "id": "f-309abc814abe",
-   "title": "VLIR-UOS ICP Connect Scholarships 2027–2028 in Belgium: Fully Funded Study Opportunities for International Students",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/10/26/vlir-uos-icp-connect-scholarships-2027-2028-in-belgium-fully-funded-study-opportunities-for-international-students/",
-   "category": "funding",
-   "level": [
-    "masters"
-   ],
-   "funding": "full",
-   "destination": "Varies",
-   "remote": false,
-   "medical": "specific",
-   "deadline": null,
-   "window": "Deadline not stated in the listing. Open the link to confirm.",
-   "summary": "The VLIR-UOS ICP Connect Scholarships 2027–2028 offer international students from eligible countries in Africa, Asia, and Latin America the opportunity to pursue selected English-taught bachelor's and master's degree programmes at...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 4,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-10-26"
-  },
-  {
-   "id": "f-ab3b526f51a6",
-   "title": "UCL Child Health Research PhD Studentships 2027/28: Fully Funded Doctoral Research Opportunities at a World-Leading...",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/10/13/ucl-child-health-research-phd-studentships-2027-28-fully-funded-doctoral-research-opportunities-at-a-world-leading-institution/",
-   "category": "funding",
-   "level": [
-    "phd"
-   ],
-   "funding": "full",
-   "destination": "United Kingdom",
-   "remote": false,
-   "medical": "specific",
-   "deadline": null,
-   "window": "Deadline not stated in the listing. Open the link to confirm.",
-   "summary": "The University College London (UCL) Great Ormond Street Institute of Child Health (GOS ICH) has launched its Child Health Research PhD Project Portfolio for the 2027/28 academic year. This prestigious PhD studentship scheme offers...",
-   "tags": [
-    "Check eligibility"
-   ],
-   "kind": "feed",
-   "score": 7,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-10-13"
   },
   {
    "id": "f-2e8ce66ff317",
@@ -5731,192 +5994,6 @@
    "addedAt": "2026-10-15"
   },
   {
-   "id": "f-4a826efa19c0",
-   "title": "HIV Science 2027 Scholarships: Fully Supported Opportunities to Attend HIVR4P 2027 and IAS 2027 in Geneva, Switzerland",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/11/29/hiv-science-2027-scholarships-fully-supported-opportunities-to-attend-hivr4p-2027-and-ias-2027-in-geneva-switzerland/",
-   "category": "funding",
-   "level": [
-    "masters",
-    "fellowship"
-   ],
-   "funding": "unknown",
-   "destination": "Switzerland",
-   "remote": false,
-   "medical": "specific",
-   "deadline": "2027-01-20",
-   "window": "Deadline 2027-01-20",
-   "summary": "Scholarship applications are now open for HIV Science 2027 (#HIVScience2027) , offering an opportunity for people working, volunteering, or studying in the HIV field to join the global HIV science community in Geneva, Switzerland...",
-   "tags": [
-    "Check eligibility"
-   ],
-   "kind": "feed",
-   "score": 2,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-11-29"
-  },
-  {
-   "id": "f-4b71e8fa463c",
-   "title": "France Visiting Fellowship 2027: €2,500 Monthly Allowance, Health Coverage and Research Funding for International...",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/11/29/france-visiting-fellowship-2027-e2500-monthly-allowance-health-coverage-and-research-funding-for-international-researchers/",
-   "category": "research",
-   "level": [
-    "fellowship"
-   ],
-   "funding": "unknown",
-   "destination": "Varies",
-   "remote": false,
-   "medical": "specific",
-   "deadline": "2026-12-15",
-   "window": "Deadline 2026-12-15",
-   "summary": "International researchers looking to advance their academic careers, conduct research in France, and collaborate with leading scientific communities may be interested in this visiting fellowship opportunity. Open to non-French...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 5,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-11-29"
-  },
-  {
-   "id": "f-f3f5d5429635",
-   "title": "CDC Evaluation Fellowship Program 2027: Apply for a Two-Year Public Health Fellowship in the United States",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/11/29/cdc-evaluation-fellowship-program-2027-apply-for-a-two-year-public-health-fellowship-in-the-united-states/",
-   "category": "research",
-   "level": [
-    "fellowship"
-   ],
-   "funding": "full",
-   "destination": "Remote",
-   "remote": true,
-   "medical": "specific",
-   "deadline": "2027-01-07",
-   "window": "Deadline 2027-01-07",
-   "summary": "Are you a public health professional, researcher, evaluator or graduate with experience in programme evaluation and an interest in strengthening public health systems? The U.S. Centers for Disease Control and Prevention (CDC) is...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 6,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-11-29"
-  },
-  {
-   "id": "f-e15a409851ea",
-   "title": "2027 Infectious Disease Sciences Summer Scholar Internship: 8-Week Research, Clinical Shadowing and Mentorship Program",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/11/26/2027-infectious-disease-sciences-summer-scholar-internship-8-week-research-clinical-shadowing-and-mentorship-program/",
-   "category": "volunteer",
-   "level": [],
-   "funding": "unknown",
-   "destination": "Remote",
-   "remote": true,
-   "medical": "specific",
-   "deadline": "2027-01-08",
-   "window": "Deadline 2027-01-08",
-   "summary": "Applications are now open for the 2027 Infectious Disease Sciences Summer Scholar Internship , an eight-week summer internship designed for students interested in infectious diseases, biomedical research, clinical sciences, and...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 6,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-11-26"
-  },
-  {
-   "id": "f-f4f2f059227d",
-   "title": "WHO Academy Free Online Courses 2026 – Enroll in Free WHO Training Courses and Gain Global Health Skills",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/11/26/who-academy-free-online-courses-2026-enroll-in-free-who-training-courses-and-gain-global-health-skills/",
-   "category": "training",
-   "level": [],
-   "funding": "unknown",
-   "destination": "Remote",
-   "remote": true,
-   "medical": "specific",
-   "deadline": null,
-   "window": "Deadline not stated in the listing. Open the link to confirm.",
-   "summary": "The World Health Organization (WHO) Academy provides an opportunity for learners and health professionals worldwide to develop their knowledge, strengthen their professional skills, and access high-quality educational resources...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 6,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-11-26"
-  },
-  {
-   "id": "f-512543da5ac4",
-   "title": "WHO Academy Offers 400+ Free Online Courses for Health Workers Worldwide in More Than 20 Languages",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/11/25/who-academy-offers-400-free-online-courses-for-health-workers-worldwide-in-more-than-20-languages/",
-   "category": "training",
-   "level": [],
-   "funding": "unknown",
-   "destination": "Remote",
-   "remote": true,
-   "medical": "specific",
-   "deadline": null,
-   "window": "Deadline not stated in the listing. Open the link to confirm.",
-   "summary": "Introduction Health professionals and healthcare workers around the world now have an opportunity to strengthen their professional knowledge, improve their skills, and access quality learning resources through the World Health...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 6,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-11-25"
-  },
-  {
-   "id": "f-5d83fd242aca",
-   "title": "Stanford University Zaentz Fellowship 2027–2028: Full Tuition Master's Fellowship for International Students Interested...",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/11/09/stanford-university-zaentz-fellowship-2027-2028-full-tuition-masters-fellowship-for-international-students-interested-in-early-childhood-education/",
-   "category": "funding",
-   "level": [
-    "masters",
-    "fellowship"
-   ],
-   "funding": "full",
-   "destination": "United States",
-   "remote": false,
-   "medical": "specific",
-   "deadline": "2027-01-07",
-   "window": "Deadline 2027-01-07",
-   "summary": "The Stanford Center on Early Childhood is inviting prospective master's students to apply for the Zaentz (Master's) Fellows Program for the 2027–2028 academic year. The fellowship provides full tuition support for eligible...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 4,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-11-09"
-  },
-  {
-   "id": "f-94b94ac50b21",
-   "title": "CDC Using Data to Improve Child and Adolescent Mental Health (CAMH) Mini-Course 2026–2028: Free Online Training with...",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/11/09/cdc-using-data-to-improve-child-and-adolescent-mental-health-camh-mini-course-2026-2028-free-online-training-with-continuing-education-credits/",
-   "category": "training",
-   "level": [],
-   "funding": "unknown",
-   "destination": "Remote",
-   "remote": true,
-   "medical": "specific",
-   "deadline": "2028-07-30",
-   "window": "Deadline 2028-07-30",
-   "summary": "The Using Data to Improve Child and Adolescent Mental Health (CAMH) Mini-Course is a free, web-based professional development opportunity designed to help public health professionals and other relevant practitioners understand how...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 6,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-11-09"
-  },
-  {
    "id": "f-0b7404244c43",
    "title": "Strengthening Global Health Systems: Free Online Course by the University of Leeds on Health Policy, Healthcare Access...",
    "provider": "Listed on Opportunities for Youth",
@@ -5937,31 +6014,6 @@
    "score": 6,
    "source": "Opportunities for Youth",
    "addedAt": "2026-11-01"
-  },
-  {
-   "id": "f-7b616108d1dd",
-   "title": "229 Erasmus Mundus Joint Master’s Degrees Worldwide: Explore International Master’s Programmes in Europe and Beyond",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/10/16/applications-open-erasmus-mundus-international-joint-master-in-groundwater-and-global-change-impacts-and-adaptation/",
-   "category": "funding",
-   "level": [
-    "masters",
-    "fellowship"
-   ],
-   "funding": "full",
-   "destination": "Varies",
-   "remote": false,
-   "medical": "open",
-   "deadline": null,
-   "window": "Deadline not stated in the listing. Open the link to confirm.",
-   "summary": "Overview of Erasmus Mundus Joint Master’s Degrees Students seeking to pursue postgraduate education in an international academic environment can explore the 229 Erasmus Mundus Joint Master’s degrees listed on Mastersportal . The...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 3,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-10-16"
   },
   {
    "id": "f-cb09acba032c",
