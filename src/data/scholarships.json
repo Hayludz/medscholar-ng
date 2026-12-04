@@ -1,14 +1,14 @@
 {
  "meta": {
-  "generatedAt": "2026-12-04T07:59:46.373Z",
-  "total": 257,
+  "generatedAt": "2026-12-04T20:54:42.658Z",
+  "total": 258,
   "curated": 40,
   "sources": [
    {
     "name": "Opportunities for Africans",
     "ok": true,
     "scanned": 480,
-    "matched": 150,
+    "matched": 151,
     "failed": 0
    },
    {
@@ -21,9 +21,9 @@
    {
     "name": "Opportunities for Youth",
     "ok": true,
-    "scanned": 10,
-    "matched": 2,
-    "failed": 38
+    "scanned": 20,
+    "matched": 7,
+    "failed": 37
    },
    {
     "name": "Funds for NGOs",
@@ -58,8 +58,8 @@
    "kind": "curated",
    "source": "Official page",
    "addedAt": "2026-10-03",
-   "linkStatus": "unreachable",
-   "checkedAt": "2026-12-04T07:56:48.652Z"
+   "linkStatus": "ok",
+   "checkedAt": "2026-12-04T20:52:01.707Z"
   },
   {
    "id": "commonwealth-masters",
@@ -84,7 +84,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-04T07:56:48.652Z"
+   "checkedAt": "2026-12-04T20:52:01.707Z"
   },
   {
    "id": "commonwealth-phd",
@@ -109,7 +109,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-04T07:56:48.652Z"
+   "checkedAt": "2026-12-04T20:52:01.707Z"
   },
   {
    "id": "mastercard-foundation-scholars",
@@ -135,7 +135,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-04T07:56:48.652Z"
+   "checkedAt": "2026-12-04T20:52:01.707Z"
   },
   {
    "id": "daad-epos",
@@ -160,8 +160,8 @@
    "kind": "curated",
    "source": "Official page",
    "addedAt": "2026-10-03",
-   "linkStatus": "ok",
-   "checkedAt": "2026-12-04T07:56:48.652Z"
+   "linkStatus": "blocked",
+   "checkedAt": "2026-12-04T20:52:01.707Z"
   },
   {
    "id": "fulbright-foreign-student",
@@ -187,7 +187,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-04T07:56:48.652Z"
+   "checkedAt": "2026-12-04T20:52:01.707Z"
   },
   {
    "id": "gates-cambridge",
@@ -213,7 +213,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-04T07:56:48.652Z"
+   "checkedAt": "2026-12-04T20:52:01.707Z"
   },
   {
    "id": "clarendon-oxford",
@@ -239,7 +239,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-04T07:56:48.652Z"
+   "checkedAt": "2026-12-04T20:52:01.707Z"
   },
   {
    "id": "rotary-peace",
@@ -265,7 +265,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-04T07:56:48.652Z"
+   "checkedAt": "2026-12-04T20:52:01.707Z"
   },
   {
    "id": "jjwbgsp",
@@ -290,7 +290,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-04T07:56:48.652Z"
+   "checkedAt": "2026-12-04T20:52:01.707Z"
   },
   {
    "id": "si-global-professionals",
@@ -316,7 +316,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-04T07:56:48.652Z"
+   "checkedAt": "2026-12-04T20:52:01.707Z"
   },
   {
    "id": "australia-awards-africa",
@@ -341,7 +341,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-12-04T07:56:48.652Z"
+   "checkedAt": "2026-12-04T20:52:01.707Z"
   },
   {
    "id": "erasmus-mundus",
@@ -366,7 +366,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-04T07:56:48.652Z"
+   "checkedAt": "2026-12-04T20:52:01.707Z"
   },
   {
    "id": "turkiye-burslari",
@@ -392,7 +392,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-04T07:56:48.652Z"
+   "checkedAt": "2026-12-04T20:52:01.707Z"
   },
   {
    "id": "csc-china",
@@ -418,7 +418,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-04T07:56:48.652Z"
+   "checkedAt": "2026-12-04T20:52:01.707Z"
   },
   {
    "id": "mandela-rhodes",
@@ -444,7 +444,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-04T07:56:48.652Z"
+   "checkedAt": "2026-12-04T20:52:01.707Z"
   },
   {
    "id": "lstm-nigeria",
@@ -470,7 +470,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-04T07:56:48.652Z"
+   "checkedAt": "2026-12-04T20:52:01.707Z"
   },
   {
    "id": "edctp-fellowships",
@@ -497,7 +497,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-04T07:56:48.652Z"
+   "checkedAt": "2026-12-04T20:52:01.707Z"
   },
   {
    "id": "fleming-fellowship",
@@ -523,7 +523,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-04T07:56:48.652Z"
+   "checkedAt": "2026-12-04T20:52:01.707Z"
   },
   {
    "id": "tdr-training",
@@ -550,7 +550,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-04T07:56:48.652Z"
+   "checkedAt": "2026-12-04T20:52:01.707Z"
   },
   {
    "id": "nlng-postgrad",
@@ -575,7 +575,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-12-04T07:56:48.652Z"
+   "checkedAt": "2026-12-04T20:52:01.707Z"
   },
   {
    "id": "tetfund-postgrad",
@@ -601,7 +601,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-04T07:56:48.652Z"
+   "checkedAt": "2026-12-04T20:52:01.707Z"
   },
   {
    "deadline": null,
@@ -625,7 +625,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-12-04T07:56:48.652Z"
+   "checkedAt": "2026-12-04T20:52:01.707Z"
   },
   {
    "deadline": null,
@@ -649,7 +649,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-04T07:56:48.652Z"
+   "checkedAt": "2026-12-04T20:52:01.707Z"
   },
   {
    "deadline": null,
@@ -673,7 +673,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-04T07:56:48.652Z"
+   "checkedAt": "2026-12-04T20:52:01.707Z"
   },
   {
    "deadline": null,
@@ -697,7 +697,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-04T07:56:48.652Z"
+   "checkedAt": "2026-12-04T20:52:01.707Z"
   },
   {
    "deadline": null,
@@ -721,7 +721,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-04T07:56:48.652Z"
+   "checkedAt": "2026-12-04T20:52:01.707Z"
   },
   {
    "deadline": null,
@@ -744,8 +744,8 @@
    "kind": "curated",
    "source": "Official page",
    "addedAt": "2026-10-03",
-   "linkStatus": "unreachable",
-   "checkedAt": "2026-12-04T07:56:48.652Z"
+   "linkStatus": "ok",
+   "checkedAt": "2026-12-04T20:52:01.707Z"
   },
   {
    "deadline": null,
@@ -771,7 +771,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-04T07:56:48.652Z"
+   "checkedAt": "2026-12-04T20:52:01.707Z"
   },
   {
    "deadline": null,
@@ -794,7 +794,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-04T07:56:48.652Z"
+   "checkedAt": "2026-12-04T20:52:01.707Z"
   },
   {
    "deadline": null,
@@ -818,7 +818,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-04T07:56:48.652Z"
+   "checkedAt": "2026-12-04T20:52:01.707Z"
   },
   {
    "deadline": null,
@@ -841,7 +841,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-12-04T07:56:48.652Z"
+   "checkedAt": "2026-12-04T20:52:01.707Z"
   },
   {
    "deadline": null,
@@ -865,7 +865,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-04T07:56:48.652Z"
+   "checkedAt": "2026-12-04T20:52:01.707Z"
   },
   {
    "deadline": null,
@@ -889,7 +889,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-04T07:56:48.652Z"
+   "checkedAt": "2026-12-04T20:52:01.707Z"
   },
   {
    "deadline": null,
@@ -913,7 +913,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-04T07:56:48.652Z"
+   "checkedAt": "2026-12-04T20:52:01.707Z"
   },
   {
    "deadline": null,
@@ -937,7 +937,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-04T07:56:48.652Z"
+   "checkedAt": "2026-12-04T20:52:01.707Z"
   },
   {
    "deadline": null,
@@ -961,7 +961,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-04T07:56:48.652Z"
+   "checkedAt": "2026-12-04T20:52:01.707Z"
   },
   {
    "deadline": null,
@@ -985,7 +985,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-04T07:56:48.652Z"
+   "checkedAt": "2026-12-04T20:52:01.707Z"
   },
   {
    "deadline": null,
@@ -1009,7 +1009,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-04T07:56:48.652Z"
+   "checkedAt": "2026-12-04T20:52:01.707Z"
   },
   {
    "deadline": null,
@@ -1033,7 +1033,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-04T07:56:48.652Z"
+   "checkedAt": "2026-12-04T20:52:01.707Z"
   },
   {
    "category": "funding",
@@ -4586,31 +4586,6 @@
   {
    "category": "funding",
    "remote": false,
-   "id": "f-15a58490d849",
-   "title": "AstraZeneca Young Health Programme 2027 AFS Youth Assembly Scholarships: International Opportunities for Young Leaders...",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/12/01/astrazeneca-young-health-programme-2027-afs-youth-assembly-scholarships-international-opportunities-for-young-leaders-advancing-health-equity-and-climate-action/",
-   "level": [
-    "masters",
-    "fellowship"
-   ],
-   "funding": "full",
-   "destination": "Varies",
-   "medical": "specific",
-   "deadline": "2026-12-15",
-   "window": "Deadline 2026-12-15",
-   "summary": "The AstraZeneca Young Health Programme (YHP) is offering scholarships for young leaders and changemakers to attend one of two AFS Youth Assemblies taking place in 2027. The opportunity is intended for people around the world who...",
-   "tags": [
-    "Check eligibility"
-   ],
-   "kind": "feed",
-   "score": 7,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-12-01"
-  },
-  {
-   "category": "funding",
-   "remote": false,
    "id": "f-99b244a0e486",
    "title": "World Cancer Research Fund International Regular Grants 2026–2027: Apply for Cancer Research Funding of Up to £500,000",
    "provider": "Listed on Opportunities for Youth",
@@ -4753,30 +4728,6 @@
    "score": 1,
    "source": "Opportunities for Youth",
    "addedAt": "2026-11-17"
-  },
-  {
-   "category": "funding",
-   "remote": false,
-   "id": "f-d31edecfc206",
-   "title": "UNIDIR Graduate Professional Programme 2027: Two Paid Opportunities in Weapons of Mass Destruction Research, Disarmament...",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/11/30/unidir-graduate-professional-programme-2027-two-paid-opportunities-in-weapons-of-mass-destruction-research-disarmament-and-international-security-in-geneva/",
-   "level": [
-    "masters"
-   ],
-   "funding": "unknown",
-   "destination": "Switzerland",
-   "medical": "specific",
-   "deadline": "2026-12-04",
-   "window": "Deadline 2026-12-04",
-   "summary": "The United Nations Institute for Disarmament Research (UNIDIR) is inviting applications for two Graduate Professional positions within its Weapons of Mass Destruction (WMD) Programme in Geneva, Switzerland . This six-month...",
-   "tags": [
-    "Check eligibility"
-   ],
-   "kind": "feed",
-   "score": 2,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-11-30"
   },
   {
    "category": "funding",
@@ -5075,58 +5026,6 @@
    "addedAt": "2026-10-19"
   },
   {
-   "category": "funding",
-   "remote": false,
-   "id": "f-9cb5a6e17608",
-   "title": "2027 Dutch L’Oréal-UNESCO For Women in Science Fellowships: Research Fellowship in Amsterdam for Women Scientists with...",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/12/01/2027-dutch-loreal-unesco-for-women-in-science-fellowships-research-fellowship-in-amsterdam-for-women-scientists-with-3-10-years-of-post-phd-experience/",
-   "level": [
-    "masters",
-    "phd",
-    "fellowship",
-    "research"
-   ],
-   "funding": "unknown",
-   "destination": "Netherlands",
-   "medical": "specific",
-   "deadline": "2027-03-15",
-   "window": "Deadline 2027-03-15",
-   "summary": "The 2027 Dutch L’Oréal-UNESCO For Women in Science Fellowships are offering an exciting opportunity for women researchers in the Life Sciences and Science, Technology, Engineering and Mathematics (STEM) disciplines to advance...",
-   "tags": [
-    "Check eligibility"
-   ],
-   "kind": "feed",
-   "score": 2,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-12-01"
-  },
-  {
-   "category": "funding",
-   "remote": false,
-   "id": "f-4a826efa19c0",
-   "title": "HIV Science 2027 Scholarships: Fully Supported Opportunities to Attend HIVR4P 2027 and IAS 2027 in Geneva, Switzerland",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/11/29/hiv-science-2027-scholarships-fully-supported-opportunities-to-attend-hivr4p-2027-and-ias-2027-in-geneva-switzerland/",
-   "level": [
-    "masters",
-    "fellowship"
-   ],
-   "funding": "unknown",
-   "destination": "Switzerland",
-   "medical": "specific",
-   "deadline": "2027-01-20",
-   "window": "Deadline 2027-01-20",
-   "summary": "Scholarship applications are now open for HIV Science 2027 (#HIVScience2027) , offering an opportunity for people working, volunteering, or studying in the HIV field to join the global HIV science community in Geneva, Switzerland...",
-   "tags": [
-    "Check eligibility"
-   ],
-   "kind": "feed",
-   "score": 2,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-11-29"
-  },
-  {
    "category": "research",
    "remote": false,
    "id": "f-4b71e8fa463c",
@@ -5147,30 +5046,6 @@
    ],
    "kind": "feed",
    "score": 5,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-11-29"
-  },
-  {
-   "category": "research",
-   "remote": true,
-   "id": "f-f3f5d5429635",
-   "title": "CDC Evaluation Fellowship Program 2027: Apply for a Two-Year Public Health Fellowship in the United States",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/11/29/cdc-evaluation-fellowship-program-2027-apply-for-a-two-year-public-health-fellowship-in-the-united-states/",
-   "level": [
-    "fellowship"
-   ],
-   "funding": "full",
-   "destination": "Remote",
-   "medical": "specific",
-   "deadline": "2027-01-07",
-   "window": "Deadline 2027-01-07",
-   "summary": "Are you a public health professional, researcher, evaluator or graduate with experience in programme evaluation and an interest in strengthening public health systems? The U.S. Centers for Disease Control and Prevention (CDC) is...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 6,
    "source": "Opportunities for Youth",
    "addedAt": "2026-11-29"
   },
@@ -5535,6 +5410,30 @@
    "score": 6,
    "source": "Opportunities for Youth",
    "addedAt": "2026-10-23"
+  },
+  {
+   "id": "f-99d98a123ab6",
+   "title": "The Nordic Africa Institute Claude Ake Visiting Chair Scholarship 2027 for African Researchers.",
+   "provider": "Listed on Opportunities for Africans",
+   "url": "https://www.opportunitiesforafricans.com/the-nordic-africa-institute-claude-ake-visiting-chair-scholarship-2027-for-african-researchers/",
+   "category": "funding",
+   "level": [
+    "masters"
+   ],
+   "funding": "unknown",
+   "destination": "Varies",
+   "remote": false,
+   "medical": "open",
+   "deadline": "2027-02-01",
+   "window": "Deadline 2027-02-01",
+   "summary": "Application Deadline: 1 February 2027 Applications are now open for the 2027 Nordic Africa Institute Claude Ake Visiting Chair Scholarship. The Claude Ake Visiting Chair is designed for social scientists The post The Nordic Africa...",
+   "tags": [
+    "Open to Africans"
+   ],
+   "kind": "feed",
+   "score": 2,
+   "source": "Opportunities for Africans",
+   "addedAt": "2026-12-04"
   },
   {
    "id": "f-685d324b98fa",
@@ -6333,6 +6232,131 @@
    "score": 4,
    "source": "Opportunity Desk",
    "addedAt": "2026-10-30"
+  },
+  {
+   "id": "f-15a58490d849",
+   "title": "AstraZeneca Young Health Programme 2027 AFS Youth Assembly Scholarships: International Opportunities for Young Leaders...",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/12/01/astrazeneca-young-health-programme-2027-afs-youth-assembly-scholarships-international-opportunities-for-young-leaders-advancing-health-equity-and-climate-action/",
+   "category": "funding",
+   "level": [
+    "masters",
+    "fellowship"
+   ],
+   "funding": "full",
+   "destination": "Varies",
+   "remote": false,
+   "medical": "specific",
+   "deadline": "2026-12-15",
+   "window": "Deadline 2026-12-15",
+   "summary": "The AstraZeneca Young Health Programme (YHP) is offering scholarships for young leaders and changemakers to attend one of two AFS Youth Assemblies taking place in 2027. The opportunity is intended for people around the world who...",
+   "tags": [
+    "Check eligibility"
+   ],
+   "kind": "feed",
+   "score": 7,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-12-01"
+  },
+  {
+   "id": "f-9cb5a6e17608",
+   "title": "2027 Dutch L’Oréal-UNESCO For Women in Science Fellowships: Research Fellowship in Amsterdam for Women Scientists with...",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/12/01/2027-dutch-loreal-unesco-for-women-in-science-fellowships-research-fellowship-in-amsterdam-for-women-scientists-with-3-10-years-of-post-phd-experience/",
+   "category": "funding",
+   "level": [
+    "masters",
+    "phd",
+    "fellowship",
+    "research"
+   ],
+   "funding": "unknown",
+   "destination": "Netherlands",
+   "remote": false,
+   "medical": "specific",
+   "deadline": "2027-03-15",
+   "window": "Deadline 2027-03-15",
+   "summary": "The 2027 Dutch L’Oréal-UNESCO For Women in Science Fellowships are offering an exciting opportunity for women researchers in the Life Sciences and Science, Technology, Engineering and Mathematics (STEM) disciplines to advance...",
+   "tags": [
+    "Check eligibility"
+   ],
+   "kind": "feed",
+   "score": 2,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-12-01"
+  },
+  {
+   "id": "f-d31edecfc206",
+   "title": "UNIDIR Graduate Professional Programme 2027: Two Paid Opportunities in Weapons of Mass Destruction Research, Disarmament...",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/11/30/unidir-graduate-professional-programme-2027-two-paid-opportunities-in-weapons-of-mass-destruction-research-disarmament-and-international-security-in-geneva/",
+   "category": "funding",
+   "level": [
+    "masters"
+   ],
+   "funding": "unknown",
+   "destination": "Switzerland",
+   "remote": false,
+   "medical": "specific",
+   "deadline": "2026-12-04",
+   "window": "Deadline 2026-12-04",
+   "summary": "The United Nations Institute for Disarmament Research (UNIDIR) is inviting applications for two Graduate Professional positions within its Weapons of Mass Destruction (WMD) Programme in Geneva, Switzerland . This six-month...",
+   "tags": [
+    "Check eligibility"
+   ],
+   "kind": "feed",
+   "score": 2,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-11-30"
+  },
+  {
+   "id": "f-4a826efa19c0",
+   "title": "HIV Science 2027 Scholarships: Fully Supported Opportunities to Attend HIVR4P 2027 and IAS 2027 in Geneva, Switzerland",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/11/29/hiv-science-2027-scholarships-fully-supported-opportunities-to-attend-hivr4p-2027-and-ias-2027-in-geneva-switzerland/",
+   "category": "funding",
+   "level": [
+    "masters",
+    "fellowship"
+   ],
+   "funding": "unknown",
+   "destination": "Switzerland",
+   "remote": false,
+   "medical": "specific",
+   "deadline": "2027-01-20",
+   "window": "Deadline 2027-01-20",
+   "summary": "Scholarship applications are now open for HIV Science 2027 (#HIVScience2027) , offering an opportunity for people working, volunteering, or studying in the HIV field to join the global HIV science community in Geneva, Switzerland...",
+   "tags": [
+    "Check eligibility"
+   ],
+   "kind": "feed",
+   "score": 2,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-11-29"
+  },
+  {
+   "id": "f-f3f5d5429635",
+   "title": "CDC Evaluation Fellowship Program 2027: Apply for a Two-Year Public Health Fellowship in the United States",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/11/29/cdc-evaluation-fellowship-program-2027-apply-for-a-two-year-public-health-fellowship-in-the-united-states/",
+   "category": "research",
+   "level": [
+    "fellowship"
+   ],
+   "funding": "full",
+   "destination": "Remote",
+   "remote": true,
+   "medical": "specific",
+   "deadline": "2027-01-07",
+   "window": "Deadline 2027-01-07",
+   "summary": "Are you a public health professional, researcher, evaluator or graduate with experience in programme evaluation and an interest in strengthening public health systems? The U.S. Centers for Disease Control and Prevention (CDC) is...",
+   "tags": [
+    "Open to Africans"
+   ],
+   "kind": "feed",
+   "score": 6,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-11-29"
   }
  ]
 }
