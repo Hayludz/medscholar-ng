@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generatedAt": "2026-12-05T20:33:55.918Z",
-  "total": 262,
+  "generatedAt": "2026-12-06T07:40:31.993Z",
+  "total": 259,
   "curated": 40,
   "sources": [
    {
@@ -14,16 +14,16 @@
    {
     "name": "Opportunity Desk",
     "ok": true,
-    "scanned": 460,
-    "matched": 32,
-    "failed": 2
+    "scanned": 260,
+    "matched": 16,
+    "failed": 22
    },
    {
     "name": "Opportunities for Youth",
     "ok": true,
-    "scanned": 348,
-    "matched": 145,
-    "failed": 3
+    "scanned": 378,
+    "matched": 163,
+    "failed": 0
    },
    {
     "name": "Funds for NGOs",
@@ -59,7 +59,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-05T20:30:40.927Z"
+   "checkedAt": "2026-12-06T07:35:22.111Z"
   },
   {
    "id": "commonwealth-masters",
@@ -84,7 +84,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-05T20:30:40.927Z"
+   "checkedAt": "2026-12-06T07:35:22.111Z"
   },
   {
    "id": "commonwealth-phd",
@@ -109,7 +109,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-05T20:30:40.927Z"
+   "checkedAt": "2026-12-06T07:35:22.111Z"
   },
   {
    "id": "mastercard-foundation-scholars",
@@ -135,7 +135,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-05T20:30:40.927Z"
+   "checkedAt": "2026-12-06T07:35:22.111Z"
   },
   {
    "id": "daad-epos",
@@ -160,8 +160,8 @@
    "kind": "curated",
    "source": "Official page",
    "addedAt": "2026-10-03",
-   "linkStatus": "ok",
-   "checkedAt": "2026-12-05T20:30:40.927Z"
+   "linkStatus": "blocked",
+   "checkedAt": "2026-12-06T07:35:22.111Z"
   },
   {
    "id": "fulbright-foreign-student",
@@ -187,7 +187,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-05T20:30:40.927Z"
+   "checkedAt": "2026-12-06T07:35:22.111Z"
   },
   {
    "id": "gates-cambridge",
@@ -213,7 +213,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-05T20:30:40.927Z"
+   "checkedAt": "2026-12-06T07:35:22.111Z"
   },
   {
    "id": "clarendon-oxford",
@@ -239,7 +239,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-05T20:30:40.927Z"
+   "checkedAt": "2026-12-06T07:35:22.111Z"
   },
   {
    "id": "rotary-peace",
@@ -265,7 +265,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-05T20:30:40.927Z"
+   "checkedAt": "2026-12-06T07:35:22.111Z"
   },
   {
    "id": "jjwbgsp",
@@ -290,7 +290,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-05T20:30:40.927Z"
+   "checkedAt": "2026-12-06T07:35:22.111Z"
   },
   {
    "id": "si-global-professionals",
@@ -316,7 +316,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-05T20:30:40.927Z"
+   "checkedAt": "2026-12-06T07:35:22.111Z"
   },
   {
    "id": "australia-awards-africa",
@@ -341,7 +341,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-12-05T20:30:40.927Z"
+   "checkedAt": "2026-12-06T07:35:22.111Z"
   },
   {
    "id": "erasmus-mundus",
@@ -366,7 +366,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-05T20:30:40.927Z"
+   "checkedAt": "2026-12-06T07:35:22.111Z"
   },
   {
    "id": "turkiye-burslari",
@@ -392,7 +392,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-05T20:30:40.927Z"
+   "checkedAt": "2026-12-06T07:35:22.111Z"
   },
   {
    "id": "csc-china",
@@ -418,7 +418,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-05T20:30:40.927Z"
+   "checkedAt": "2026-12-06T07:35:22.111Z"
   },
   {
    "id": "mandela-rhodes",
@@ -444,7 +444,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-05T20:30:40.927Z"
+   "checkedAt": "2026-12-06T07:35:22.111Z"
   },
   {
    "id": "lstm-nigeria",
@@ -470,7 +470,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-05T20:30:40.927Z"
+   "checkedAt": "2026-12-06T07:35:22.111Z"
   },
   {
    "id": "edctp-fellowships",
@@ -497,7 +497,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-05T20:30:40.927Z"
+   "checkedAt": "2026-12-06T07:35:22.111Z"
   },
   {
    "id": "fleming-fellowship",
@@ -523,7 +523,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-05T20:30:40.927Z"
+   "checkedAt": "2026-12-06T07:35:22.111Z"
   },
   {
    "id": "tdr-training",
@@ -550,7 +550,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-05T20:30:40.927Z"
+   "checkedAt": "2026-12-06T07:35:22.111Z"
   },
   {
    "id": "nlng-postgrad",
@@ -575,7 +575,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-12-05T20:30:40.927Z"
+   "checkedAt": "2026-12-06T07:35:22.111Z"
   },
   {
    "id": "tetfund-postgrad",
@@ -601,7 +601,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-05T20:30:40.927Z"
+   "checkedAt": "2026-12-06T07:35:22.111Z"
   },
   {
    "deadline": null,
@@ -625,7 +625,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-12-05T20:30:40.927Z"
+   "checkedAt": "2026-12-06T07:35:22.111Z"
   },
   {
    "deadline": null,
@@ -649,7 +649,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-05T20:30:40.927Z"
+   "checkedAt": "2026-12-06T07:35:22.111Z"
   },
   {
    "deadline": null,
@@ -673,7 +673,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-05T20:30:40.927Z"
+   "checkedAt": "2026-12-06T07:35:22.111Z"
   },
   {
    "deadline": null,
@@ -697,7 +697,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-05T20:30:40.927Z"
+   "checkedAt": "2026-12-06T07:35:22.111Z"
   },
   {
    "deadline": null,
@@ -721,7 +721,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-05T20:30:40.927Z"
+   "checkedAt": "2026-12-06T07:35:22.111Z"
   },
   {
    "deadline": null,
@@ -745,7 +745,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-05T20:30:40.927Z"
+   "checkedAt": "2026-12-06T07:35:22.111Z"
   },
   {
    "deadline": null,
@@ -771,7 +771,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-05T20:30:40.927Z"
+   "checkedAt": "2026-12-06T07:35:22.111Z"
   },
   {
    "deadline": null,
@@ -794,7 +794,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-05T20:30:40.927Z"
+   "checkedAt": "2026-12-06T07:35:22.111Z"
   },
   {
    "deadline": null,
@@ -818,7 +818,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-05T20:30:40.927Z"
+   "checkedAt": "2026-12-06T07:35:22.111Z"
   },
   {
    "deadline": null,
@@ -841,7 +841,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-12-05T20:30:40.927Z"
+   "checkedAt": "2026-12-06T07:35:22.111Z"
   },
   {
    "deadline": null,
@@ -865,7 +865,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-05T20:30:40.927Z"
+   "checkedAt": "2026-12-06T07:35:22.111Z"
   },
   {
    "deadline": null,
@@ -889,7 +889,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-05T20:30:40.927Z"
+   "checkedAt": "2026-12-06T07:35:22.111Z"
   },
   {
    "deadline": null,
@@ -913,7 +913,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-05T20:30:40.927Z"
+   "checkedAt": "2026-12-06T07:35:22.111Z"
   },
   {
    "deadline": null,
@@ -937,7 +937,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-05T20:30:40.927Z"
+   "checkedAt": "2026-12-06T07:35:22.111Z"
   },
   {
    "deadline": null,
@@ -961,7 +961,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-05T20:30:40.927Z"
+   "checkedAt": "2026-12-06T07:35:22.111Z"
   },
   {
    "deadline": null,
@@ -985,7 +985,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-05T20:30:40.927Z"
+   "checkedAt": "2026-12-06T07:35:22.111Z"
   },
   {
    "deadline": null,
@@ -1009,7 +1009,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-05T20:30:40.927Z"
+   "checkedAt": "2026-12-06T07:35:22.111Z"
   },
   {
    "deadline": null,
@@ -1033,7 +1033,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-05T20:30:40.927Z"
+   "checkedAt": "2026-12-06T07:35:22.111Z"
   },
   {
    "category": "funding",
@@ -2165,30 +2165,6 @@
    "score": 2,
    "source": "Opportunities for Youth",
    "addedAt": "2026-10-05"
-  },
-  {
-   "category": "research",
-   "remote": true,
-   "id": "f-0eb19be4cfd1",
-   "title": "CDC Public Health Informatics Fellowship Program 2027: Apply for a Two-Year Paid Fellowship in Public Health...",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/09/14/join-the-cdcs-public-health-informatics-fellowship-program-your-gateway-to-advanced-public-health-careers/",
-   "level": [
-    "fellowship"
-   ],
-   "funding": "full",
-   "destination": "Remote",
-   "medical": "specific",
-   "deadline": "2026-11-06",
-   "window": "Deadline 2026-11-06",
-   "summary": "The Public Health Informatics Fellowship Program (PHIFP) , offered by the U.S. Centers for Disease Control and Prevention (CDC), is now accepting applications for its Class of 2027 . The program provides an advanced professional...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 6,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-09-14"
   },
   {
    "category": "funding",
@@ -3736,30 +3712,6 @@
   {
    "category": "funding",
    "remote": false,
-   "id": "f-384c7b3c2328",
-   "title": "The MTN Global Graduate Development Programme 2027 for young Nigerian graduates.",
-   "provider": "Listed on Opportunities for Africans",
-   "url": "https://www.opportunitiesforafricans.com/the-mtn-global-graduate-development-programme-2027/",
-   "level": [
-    "masters"
-   ],
-   "funding": "unknown",
-   "destination": "Varies",
-   "medical": "open",
-   "deadline": "2026-11-06",
-   "window": "Deadline 2026-11-06",
-   "summary": "Application Deadline: November 6, 2026 Applications are now open for the 2027 MTN Global Graduate Development Programme. MTN’s Global Graduate Development Programme seeks to source, develop, and accelerate top graduates The post...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 5,
-   "source": "Opportunities for Africans",
-   "addedAt": "2026-10-27"
-  },
-  {
-   "category": "funding",
-   "remote": false,
    "id": "f-14b53c342e13",
    "title": "UC Merced PhD in Public Health 2027: Fully Funded Doctoral Program for Domestic and International Students",
    "provider": "Listed on Opportunities for Youth",
@@ -4102,50 +4054,50 @@
   {
    "category": "funding",
    "remote": false,
-   "id": "f-95110985b72f",
-   "title": "The HEINEKEN Global Graduate Programme 2027 for young South African graduates.",
-   "provider": "Listed on Opportunities for Africans",
-   "url": "https://www.opportunitiesforafricans.com/the-heineken-global-graduate-programme-2027-for-young-south-african-graduates/",
+   "id": "f-e4e4c2045c25",
+   "title": "Beit Trust Postgraduate Scholarships 2027/2028 (Fully-funded)",
+   "provider": "Listed on Opportunity Desk",
+   "url": "https://opportunitydesk.org/2026/12/03/beit-trust-postgraduate-scholarships-2027-2028/",
+   "level": [
+    "masters"
+   ],
+   "funding": "full",
+   "destination": "South Africa",
+   "medical": "open",
+   "deadline": "2027-02-12",
+   "window": "Deadline 2027-02-12",
+   "summary": "Deadline: February 12, 2027 Applications are open for the Beit Trust Postgraduate Scholarships 2027/2028. In 2026, the Trust awarded 19 scholarships at British and South African universities, with the help of generous academic...",
+   "tags": [
+    "Open to Africans"
+   ],
+   "kind": "feed",
+   "score": 3,
+   "source": "Opportunity Desk",
+   "addedAt": "2026-12-03"
+  },
+  {
+   "category": "funding",
+   "remote": false,
+   "id": "f-5a071a68ba4d",
+   "title": "Mastercard Foundation Scholars Program at the University of Cambridge 2027/2028",
+   "provider": "Listed on Opportunity Desk",
+   "url": "https://opportunitydesk.org/2026/11/21/mastercard-foundation-scholars-program-at-the-university-of-cambridge-2027-2028/",
    "level": [
     "masters"
    ],
    "funding": "unknown",
-   "destination": "South Africa",
+   "destination": "United Kingdom",
    "medical": "open",
-   "deadline": "2026-11-06",
-   "window": "Deadline 2026-11-06",
-   "summary": "Application Deadline: 6 November 2026 Applications are now open for the 2027 HEINEKEN Global Graduate Programme. HEINEKEN is looking for graduates who are energised by complexity, comfortable working with data, The post The...",
+   "deadline": "2026-12-31",
+   "window": "Deadline 2026-12-31",
+   "summary": "Deadline: December 31, 2026 Applications are open for the Mastercard Foundation Scholars Program at the University of Cambridge 2027/2028. The Mastercard Foundation Scholars Program at the University of Cambridge enables talented...",
    "tags": [
     "Open to Africans"
    ],
    "kind": "feed",
    "score": 2,
-   "source": "Opportunities for Africans",
-   "addedAt": "2026-11-03"
-  },
-  {
-   "category": "funding",
-   "remote": false,
-   "id": "f-8d65ded0b93f",
-   "title": "Erasmus Mundus Scholarship 2027–2029: Up to €33,600 Plus Full Tuition for a Joint Master’s in Public Policy",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/08/27/erasmus-public-policy-2027/",
-   "level": [
-    "masters"
-   ],
-   "funding": "full",
-   "destination": "Varies",
-   "medical": "open",
-   "deadline": "2026-12-01",
-   "window": "Deadline 2026-12-01",
-   "summary": "Applications for the 2027–2029 Erasmus Mundus Master’s Program in Public Policy (Mundus MAPP) are expected to open on 1 September 2026 , offering students from around the world the opportunity to complete an interdisciplinary...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 6,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-08-27"
+   "source": "Opportunity Desk",
+   "addedAt": "2026-11-21"
   },
   {
    "id": "f-99d98a123ab6",
@@ -4170,28 +4122,6 @@
    "score": 2,
    "source": "Opportunities for Africans",
    "addedAt": "2026-12-04"
-  },
-  {
-   "id": "f-5e37b4bde377",
-   "title": "Call for applications (fully funded): African Migration Health Policy Dialogue and Training Workshop, Addis Ababa, March...",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/12/05/call-for-applications-fully-funded-african-migration-health-policy-dialogue-and-training-workshop-addis-ababa-march-2027/",
-   "category": "training",
-   "level": [],
-   "funding": "full",
-   "destination": "Remote",
-   "remote": true,
-   "medical": "specific",
-   "deadline": "2026-12-30",
-   "window": "Deadline 2026-12-30",
-   "summary": "Application deadline: 30 December 2026. Late applications will not be considered. Early career researchers working on migration and health in Africa are invited to apply for a five-day, in-person workshop at Addis Ababa...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 7,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-12-05"
   },
   {
    "id": "f-cc6d34bc8766",
@@ -4798,6 +4728,30 @@
    "addedAt": "2026-11-26"
   },
   {
+   "id": "f-53371778c9ae",
+   "title": "Global Burden of Disease (GBD) Fellowship 2027",
+   "provider": "Listed on Opportunity Desk",
+   "url": "https://opportunitydesk.org/2026/10/30/gbd-fellowship-2027/",
+   "category": "research",
+   "level": [
+    "fellowship"
+   ],
+   "funding": "unknown",
+   "destination": "Varies",
+   "remote": false,
+   "medical": "specific",
+   "deadline": "2026-12-21",
+   "window": "Deadline 2026-12-21",
+   "summary": "Deadline: December 21, 2026 Applications are open for the Global Burden of Disease (GBD) Fellowship 2027. The GBD Fellowship is an early-career, cohort-based postdoctoral training program at the Institute for Health Metrics and...",
+   "tags": [
+    "Open to Africans"
+   ],
+   "kind": "feed",
+   "score": 4,
+   "source": "Opportunity Desk",
+   "addedAt": "2026-10-30"
+  },
+  {
    "id": "f-9bde88c3d9a8",
    "title": "Mastercard Foundation Scholars Program at Sciences Po 2027 (Fully-funded)",
    "provider": "Listed on Opportunity Desk",
@@ -4820,54 +4774,6 @@
    "score": 3,
    "source": "Opportunity Desk",
    "addedAt": "2026-10-31"
-  },
-  {
-   "id": "f-e4e4c2045c25",
-   "title": "Beit Trust Postgraduate Scholarships 2027/2028 (Fully-funded)",
-   "provider": "Listed on Opportunity Desk",
-   "url": "https://opportunitydesk.org/2026/12/03/beit-trust-postgraduate-scholarships-2027-2028/",
-   "category": "funding",
-   "level": [
-    "masters"
-   ],
-   "funding": "full",
-   "destination": "South Africa",
-   "remote": false,
-   "medical": "open",
-   "deadline": "2027-02-12",
-   "window": "Deadline 2027-02-12",
-   "summary": "Deadline: February 12, 2027 Applications are open for the Beit Trust Postgraduate Scholarships 2027/2028. In 2026, the Trust awarded 19 scholarships at British and South African universities, with the help of generous academic...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 3,
-   "source": "Opportunity Desk",
-   "addedAt": "2026-12-03"
-  },
-  {
-   "id": "f-5a071a68ba4d",
-   "title": "Mastercard Foundation Scholars Program at the University of Cambridge 2027/2028",
-   "provider": "Listed on Opportunity Desk",
-   "url": "https://opportunitydesk.org/2026/11/21/mastercard-foundation-scholars-program-at-the-university-of-cambridge-2027-2028/",
-   "category": "funding",
-   "level": [
-    "masters"
-   ],
-   "funding": "unknown",
-   "destination": "United Kingdom",
-   "remote": false,
-   "medical": "open",
-   "deadline": "2026-12-31",
-   "window": "Deadline 2026-12-31",
-   "summary": "Deadline: December 31, 2026 Applications are open for the Mastercard Foundation Scholars Program at the University of Cambridge 2027/2028. The Mastercard Foundation Scholars Program at the University of Cambridge enables talented...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 2,
-   "source": "Opportunity Desk",
-   "addedAt": "2026-11-21"
   },
   {
    "id": "f-43bab04f0fa8",
@@ -4943,30 +4849,6 @@
    "addedAt": "2026-11-11"
   },
   {
-   "id": "f-53371778c9ae",
-   "title": "Global Burden of Disease (GBD) Fellowship 2027",
-   "provider": "Listed on Opportunity Desk",
-   "url": "https://opportunitydesk.org/2026/10/30/gbd-fellowship-2027/",
-   "category": "research",
-   "level": [
-    "fellowship"
-   ],
-   "funding": "unknown",
-   "destination": "Varies",
-   "remote": false,
-   "medical": "specific",
-   "deadline": "2026-12-21",
-   "window": "Deadline 2026-12-21",
-   "summary": "Deadline: December 21, 2026 Applications are open for the Global Burden of Disease (GBD) Fellowship 2027. The GBD Fellowship is an early-career, cohort-based postdoctoral training program at the Institute for Health Metrics and...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 4,
-   "source": "Opportunity Desk",
-   "addedAt": "2026-10-30"
-  },
-  {
    "id": "f-1f502747de82",
    "title": "University of York NatWest Life Sciences Accelerator 2027 – Free 12-Week Programme in the UK for Global Life Sciences...",
    "provider": "Listed on Opportunities for Youth",
@@ -4989,31 +4871,6 @@
    "score": 2,
    "source": "Opportunities for Youth",
    "addedAt": "2026-11-26"
-  },
-  {
-   "id": "f-0db2b9297e92",
-   "title": "NipCA Fellowship Programs 2027 at University of Tsukuba, Japan Fully Funded Master's Scholarships for Central Asian and...",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/11/25/nipca-fellowship-programs-2027-at-university-of-tsukuba-japan-fully-funded-masters-scholarships-for-central-asian-and-eurasian-students/",
-   "category": "funding",
-   "level": [
-    "masters",
-    "fellowship"
-   ],
-   "funding": "full",
-   "destination": "Varies",
-   "remote": false,
-   "medical": "specific",
-   "deadline": "2027-01-15",
-   "window": "Deadline 2027-01-15",
-   "summary": "The Nippon Foundation Central Asia-Japan Human Resource Development Project (NipCA Project) at the University of Tsukuba, Japan, is inviting applications for its 2027 NipCA Fellowship Programs. These competitive fellowship...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 6,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-11-25"
   },
   {
    "id": "f-04837d984d87",
@@ -5039,31 +4896,6 @@
    "score": 7,
    "source": "Opportunities for Youth",
    "addedAt": "2026-11-02"
-  },
-  {
-   "id": "f-685d324b98fa",
-   "title": "Fully Funded Ghent University Doctoral Scholarships 2027 for Global South Students in Belgium: 48-Month PhD Funding...",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/12/03/fully-funded-ghent-university-doctoral-scholarships-2027-for-global-south-students-in-belgium-48-month-phd-funding-opportunity/",
-   "category": "funding",
-   "level": [
-    "phd",
-    "research"
-   ],
-   "funding": "full",
-   "destination": "Varies",
-   "remote": false,
-   "medical": "specific",
-   "deadline": "2027-01-15",
-   "window": "Deadline 2027-01-15",
-   "summary": "Ghent University in Belgium is inviting applications for its prestigious Special Research Fund (BOF) Doctoral Scholarships for Candidates from the Global South 2027. This competitive funding opportunity is designed to support...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 8,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-12-03"
   },
   {
    "id": "f-ce7af14f7296",
@@ -5113,6 +4945,31 @@
    "score": 7,
    "source": "Opportunities for Youth",
    "addedAt": "2026-12-01"
+  },
+  {
+   "id": "f-0db2b9297e92",
+   "title": "NipCA Fellowship Programs 2027 at University of Tsukuba, Japan Fully Funded Master's Scholarships for Central Asian and...",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/11/25/nipca-fellowship-programs-2027-at-university-of-tsukuba-japan-fully-funded-masters-scholarships-for-central-asian-and-eurasian-students/",
+   "category": "funding",
+   "level": [
+    "masters",
+    "fellowship"
+   ],
+   "funding": "full",
+   "destination": "Varies",
+   "remote": false,
+   "medical": "specific",
+   "deadline": "2027-01-15",
+   "window": "Deadline 2027-01-15",
+   "summary": "The Nippon Foundation Central Asia-Japan Human Resource Development Project (NipCA Project) at the University of Tsukuba, Japan, is inviting applications for its 2027 NipCA Fellowship Programs. These competitive fellowship...",
+   "tags": [
+    "Open to Africans"
+   ],
+   "kind": "feed",
+   "score": 6,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-11-25"
   },
   {
    "id": "f-52224b165f39",
@@ -5209,6 +5066,31 @@
    "addedAt": "2026-10-25"
   },
   {
+   "id": "f-e1eb473de551",
+   "title": "Mastercard Foundation Scholars Program 2027/2028 at Cambridge Fully Funded Master’s Scholarship",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/09/12/call-for-applications-mastercard-foundation-scholarship-program-at-the-university-of-cambridge-for-2025-2026/",
+   "category": "funding",
+   "level": [
+    "masters",
+    "phd"
+   ],
+   "funding": "full",
+   "destination": "United Kingdom",
+   "remote": false,
+   "medical": "open",
+   "deadline": "2026-11-18",
+   "window": "Deadline 2026-11-18",
+   "summary": "Key Details: Cambridge Mastercard Foundation Scholarship 2027/2028 Scholarship Mastercard Foundation Scholars Program University University of Cambridge Academic year 2027/2028 Study level Master's degree Duration One-year...",
+   "tags": [
+    "Open to Africans"
+   ],
+   "kind": "feed",
+   "score": 3,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-09-12"
+  },
+  {
    "id": "f-1d1db3ddb8b7",
    "title": "University of Oxford Master of Public Policy Scholarships 2027–28: 1,000+ Funding Opportunities for Future Public...",
    "provider": "Listed on Opportunities for Youth",
@@ -5234,29 +5116,28 @@
    "addedAt": "2026-10-08"
   },
   {
-   "id": "f-e1eb473de551",
-   "title": "Mastercard Foundation Scholars Program 2027/2028 at Cambridge Fully Funded Master’s Scholarship",
+   "id": "f-8d65ded0b93f",
+   "title": "Erasmus Mundus Scholarship 2027–2029: Up to €33,600 Plus Full Tuition for a Joint Master’s in Public Policy",
    "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/09/12/call-for-applications-mastercard-foundation-scholarship-program-at-the-university-of-cambridge-for-2025-2026/",
+   "url": "https://opportunitiesforyouth.org/2026/08/27/erasmus-public-policy-2027/",
    "category": "funding",
    "level": [
-    "masters",
-    "phd"
+    "masters"
    ],
    "funding": "full",
-   "destination": "United Kingdom",
+   "destination": "Varies",
    "remote": false,
    "medical": "open",
-   "deadline": "2026-11-18",
-   "window": "Deadline 2026-11-18",
-   "summary": "Key Details: Cambridge Mastercard Foundation Scholarship 2027/2028 Scholarship Mastercard Foundation Scholars Program University University of Cambridge Academic year 2027/2028 Study level Master's degree Duration One-year...",
+   "deadline": "2026-12-01",
+   "window": "Deadline 2026-12-01",
+   "summary": "Applications for the 2027–2029 Erasmus Mundus Master’s Program in Public Policy (Mundus MAPP) are expected to open on 1 September 2026 , offering students from around the world the opportunity to complete an interdisciplinary...",
    "tags": [
     "Open to Africans"
    ],
    "kind": "feed",
-   "score": 3,
+   "score": 6,
    "source": "Opportunities for Youth",
-   "addedAt": "2026-09-12"
+   "addedAt": "2026-08-27"
   },
   {
    "id": "f-6ca6e3d23316",
@@ -5431,6 +5312,53 @@
    "score": 3,
    "source": "Opportunities for Youth",
    "addedAt": "2026-11-09"
+  },
+  {
+   "id": "f-5e37b4bde377",
+   "title": "Call for applications (fully funded): African Migration Health Policy Dialogue and Training Workshop, Addis Ababa, March...",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/12/05/call-for-applications-fully-funded-african-migration-health-policy-dialogue-and-training-workshop-addis-ababa-march-2027/",
+   "category": "training",
+   "level": [],
+   "funding": "full",
+   "destination": "Remote",
+   "remote": true,
+   "medical": "specific",
+   "deadline": "2026-12-30",
+   "window": "Deadline 2026-12-30",
+   "summary": "Application deadline: 30 December 2026. Late applications will not be considered. Early career researchers working on migration and health in Africa are invited to apply for a five-day, in-person workshop at Addis Ababa...",
+   "tags": [
+    "Open to Africans"
+   ],
+   "kind": "feed",
+   "score": 7,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-12-05"
+  },
+  {
+   "id": "f-685d324b98fa",
+   "title": "Fully Funded Ghent University Doctoral Scholarships 2027 for Global South Students in Belgium: 48-Month PhD Funding...",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/12/03/fully-funded-ghent-university-doctoral-scholarships-2027-for-global-south-students-in-belgium-48-month-phd-funding-opportunity/",
+   "category": "funding",
+   "level": [
+    "phd",
+    "research"
+   ],
+   "funding": "full",
+   "destination": "Varies",
+   "remote": false,
+   "medical": "specific",
+   "deadline": "2027-01-15",
+   "window": "Deadline 2027-01-15",
+   "summary": "Ghent University in Belgium is inviting applications for its prestigious Special Research Fund (BOF) Doctoral Scholarships for Candidates from the Global South 2027. This competitive funding opportunity is designed to support...",
+   "tags": [
+    "Open to Africans"
+   ],
+   "kind": "feed",
+   "score": 8,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-12-03"
   },
   {
    "id": "f-374a6da105b6",
