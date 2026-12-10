@@ -1,36 +1,36 @@
 {
  "meta": {
-  "generatedAt": "2026-12-10T03:06:19.484Z",
-  "total": 275,
+  "generatedAt": "2026-12-10T22:49:54.381Z",
+  "total": 282,
   "curated": 40,
   "sources": [
    {
     "name": "Opportunities for Africans",
     "ok": true,
-    "scanned": 480,
-    "matched": 157,
-    "failed": 0
+    "scanned": 470,
+    "matched": 152,
+    "failed": 1
    },
    {
     "name": "Opportunity Desk",
     "ok": true,
-    "scanned": 470,
-    "matched": 39,
-    "failed": 1
+    "scanned": 480,
+    "matched": 44,
+    "failed": 0
    },
    {
     "name": "Opportunities for Youth",
     "ok": true,
     "scanned": 378,
-    "matched": 174,
+    "matched": 166,
     "failed": 0
    },
    {
     "name": "Funds for NGOs",
-    "ok": false,
-    "scanned": 0,
-    "matched": 0,
-    "failed": 1
+    "ok": true,
+    "scanned": 25,
+    "matched": 2,
+    "failed": 0
    }
   ]
  },
@@ -59,7 +59,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-10T03:03:31.674Z"
+   "checkedAt": "2026-12-10T22:46:06.977Z"
   },
   {
    "id": "commonwealth-masters",
@@ -84,7 +84,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-10T03:03:31.674Z"
+   "checkedAt": "2026-12-10T22:46:06.977Z"
   },
   {
    "id": "commonwealth-phd",
@@ -109,7 +109,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-10T03:03:31.674Z"
+   "checkedAt": "2026-12-10T22:46:06.977Z"
   },
   {
    "id": "mastercard-foundation-scholars",
@@ -135,7 +135,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-10T03:03:31.674Z"
+   "checkedAt": "2026-12-10T22:46:06.977Z"
   },
   {
    "id": "daad-epos",
@@ -160,8 +160,8 @@
    "kind": "curated",
    "source": "Official page",
    "addedAt": "2026-10-03",
-   "linkStatus": "unreachable",
-   "checkedAt": "2026-12-10T03:03:31.674Z"
+   "linkStatus": "ok",
+   "checkedAt": "2026-12-10T22:46:06.977Z"
   },
   {
    "id": "fulbright-foreign-student",
@@ -187,7 +187,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-10T03:03:31.674Z"
+   "checkedAt": "2026-12-10T22:46:06.977Z"
   },
   {
    "id": "gates-cambridge",
@@ -213,7 +213,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-10T03:03:31.674Z"
+   "checkedAt": "2026-12-10T22:46:06.977Z"
   },
   {
    "id": "clarendon-oxford",
@@ -239,7 +239,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-10T03:03:31.674Z"
+   "checkedAt": "2026-12-10T22:46:06.977Z"
   },
   {
    "id": "rotary-peace",
@@ -265,7 +265,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-10T03:03:31.674Z"
+   "checkedAt": "2026-12-10T22:46:06.977Z"
   },
   {
    "id": "jjwbgsp",
@@ -290,7 +290,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-10T03:03:31.674Z"
+   "checkedAt": "2026-12-10T22:46:06.977Z"
   },
   {
    "id": "si-global-professionals",
@@ -316,7 +316,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-10T03:03:31.674Z"
+   "checkedAt": "2026-12-10T22:46:06.977Z"
   },
   {
    "id": "australia-awards-africa",
@@ -341,7 +341,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-12-10T03:03:31.674Z"
+   "checkedAt": "2026-12-10T22:46:06.977Z"
   },
   {
    "id": "erasmus-mundus",
@@ -366,7 +366,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-10T03:03:31.674Z"
+   "checkedAt": "2026-12-10T22:46:06.977Z"
   },
   {
    "id": "turkiye-burslari",
@@ -392,7 +392,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-10T03:03:31.674Z"
+   "checkedAt": "2026-12-10T22:46:06.977Z"
   },
   {
    "id": "csc-china",
@@ -418,7 +418,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-10T03:03:31.674Z"
+   "checkedAt": "2026-12-10T22:46:06.977Z"
   },
   {
    "id": "mandela-rhodes",
@@ -444,7 +444,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-10T03:03:31.674Z"
+   "checkedAt": "2026-12-10T22:46:06.977Z"
   },
   {
    "id": "lstm-nigeria",
@@ -470,7 +470,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-10T03:03:31.674Z"
+   "checkedAt": "2026-12-10T22:46:06.977Z"
   },
   {
    "id": "edctp-fellowships",
@@ -497,7 +497,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-10T03:03:31.674Z"
+   "checkedAt": "2026-12-10T22:46:06.977Z"
   },
   {
    "id": "fleming-fellowship",
@@ -523,7 +523,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-10T03:03:31.674Z"
+   "checkedAt": "2026-12-10T22:46:06.977Z"
   },
   {
    "id": "tdr-training",
@@ -550,7 +550,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-10T03:03:31.674Z"
+   "checkedAt": "2026-12-10T22:46:06.977Z"
   },
   {
    "id": "nlng-postgrad",
@@ -575,7 +575,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-12-10T03:03:31.674Z"
+   "checkedAt": "2026-12-10T22:46:06.977Z"
   },
   {
    "id": "tetfund-postgrad",
@@ -601,7 +601,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-10T03:03:31.674Z"
+   "checkedAt": "2026-12-10T22:46:06.977Z"
   },
   {
    "deadline": null,
@@ -625,7 +625,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-12-10T03:03:31.674Z"
+   "checkedAt": "2026-12-10T22:46:06.977Z"
   },
   {
    "deadline": null,
@@ -649,7 +649,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-10T03:03:31.674Z"
+   "checkedAt": "2026-12-10T22:46:06.977Z"
   },
   {
    "deadline": null,
@@ -673,7 +673,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-10T03:03:31.674Z"
+   "checkedAt": "2026-12-10T22:46:06.977Z"
   },
   {
    "deadline": null,
@@ -697,7 +697,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-10T03:03:31.674Z"
+   "checkedAt": "2026-12-10T22:46:06.977Z"
   },
   {
    "deadline": null,
@@ -721,7 +721,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-10T03:03:31.674Z"
+   "checkedAt": "2026-12-10T22:46:06.977Z"
   },
   {
    "deadline": null,
@@ -745,7 +745,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-10T03:03:31.674Z"
+   "checkedAt": "2026-12-10T22:46:06.977Z"
   },
   {
    "deadline": null,
@@ -771,7 +771,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-10T03:03:31.674Z"
+   "checkedAt": "2026-12-10T22:46:06.977Z"
   },
   {
    "deadline": null,
@@ -794,7 +794,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-10T03:03:31.674Z"
+   "checkedAt": "2026-12-10T22:46:06.977Z"
   },
   {
    "deadline": null,
@@ -818,7 +818,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-10T03:03:31.674Z"
+   "checkedAt": "2026-12-10T22:46:06.977Z"
   },
   {
    "deadline": null,
@@ -841,7 +841,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-12-10T03:03:31.674Z"
+   "checkedAt": "2026-12-10T22:46:06.977Z"
   },
   {
    "deadline": null,
@@ -865,7 +865,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-10T03:03:31.674Z"
+   "checkedAt": "2026-12-10T22:46:06.977Z"
   },
   {
    "deadline": null,
@@ -889,7 +889,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-10T03:03:31.674Z"
+   "checkedAt": "2026-12-10T22:46:06.977Z"
   },
   {
    "deadline": null,
@@ -913,7 +913,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-10T03:03:31.674Z"
+   "checkedAt": "2026-12-10T22:46:06.977Z"
   },
   {
    "deadline": null,
@@ -937,7 +937,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-10T03:03:31.674Z"
+   "checkedAt": "2026-12-10T22:46:06.977Z"
   },
   {
    "deadline": null,
@@ -961,7 +961,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-10T03:03:31.674Z"
+   "checkedAt": "2026-12-10T22:46:06.977Z"
   },
   {
    "deadline": null,
@@ -985,7 +985,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-10T03:03:31.674Z"
+   "checkedAt": "2026-12-10T22:46:06.977Z"
   },
   {
    "deadline": null,
@@ -1009,7 +1009,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-10T03:03:31.674Z"
+   "checkedAt": "2026-12-10T22:46:06.977Z"
   },
   {
    "deadline": null,
@@ -1033,7 +1033,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-10T03:03:31.674Z"
+   "checkedAt": "2026-12-10T22:46:06.977Z"
   },
   {
    "category": "funding",
@@ -4341,27 +4341,128 @@
   {
    "category": "funding",
    "remote": false,
-   "id": "f-f595742c29ba",
-   "title": "Applications Invited for CYD Doctoral Fellowship Program",
-   "provider": "Listed on Funds for NGOs",
-   "url": "https://www.fundsforngos.org/how-to-apply/applications-invited-for-cyd-doctoral-fellowship-program/",
+   "id": "f-cc6d34bc8766",
+   "title": "The Coronation Fund Managers Graduate Programmes 2027 for South African graduates.",
+   "provider": "Listed on Opportunities for Africans",
+   "url": "https://www.opportunitiesforafricans.com/the-coronation-fund-managers-graduate-programmes-2027-for-south-african-graduates/",
    "level": [
-    "phd",
-    "fellowship"
+    "masters"
    ],
    "funding": "unknown",
-   "destination": "Switzerland",
+   "destination": "South Africa",
+   "medical": "open",
+   "deadline": "2027-01-31",
+   "window": "Deadline 2027-01-31",
+   "summary": "Application Deadline: 31 January 2027. Applications are now open for the 2027 Coronation Fund Managers Graduate Programme. Coronation Fund Managers is inviting applications from suitably qualified graduates for two development The...",
+   "tags": [
+    "Open to Africans"
+   ],
+   "kind": "feed",
+   "score": 2,
+   "source": "Opportunities for Africans",
+   "addedAt": "2026-12-05"
+  },
+  {
+   "category": "funding",
+   "remote": false,
+   "id": "f-97b89a0839a2",
+   "title": "Commonwealth Shared Scholarships 2027: Fully Funded UK Master’s Scholarship for Students from Developing Commonwealth...",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/11/12/commonwealth-shared-scholarship-scheme-2024-2025-fully-funded-opportunity-for-masters-study-in-the-united-kingdom/",
+   "level": [
+    "masters",
+    "fellowship"
+   ],
+   "funding": "full",
+   "destination": "United Kingdom",
+   "medical": "open",
+   "deadline": "2026-12-08",
+   "window": "Deadline 2026-12-08",
+   "summary": "The Commonwealth Shared Scholarship programme offers an important opportunity for talented postgraduate students from eligible developing Commonwealth countries to pursue a Master’s degree in the United Kingdom. Administered by...",
+   "tags": [
+    "Open to Africans"
+   ],
+   "kind": "feed",
+   "score": 3,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-11-12"
+  },
+  {
+   "category": "funding",
+   "remote": false,
+   "id": "f-8425fa1bb9d9",
+   "title": "Gates Cambridge Scholarship 2027–2028: Fully Funded Postgraduate Scholarships at the University of Cambridge, UK",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/10/27/the-gates-cambridge-scholarship-your-path-to-excellence-fully-funded/",
+   "level": [
+    "masters",
+    "phd"
+   ],
+   "funding": "full",
+   "destination": "United Kingdom",
    "medical": "specific",
    "deadline": null,
    "window": "Deadline not stated in the listing. Open the link to confirm.",
-   "summary": "The CYD Doctoral Fellowships offer a unique opportunity for researchers to pursue their PhD in cyber defence at the CYD Campus in Switzerland. Funded by EPFL (École polytechnique fédérale de Lausanne), the program provides...",
+   "summary": "The Gates Cambridge Scholarship is one of the world's leading postgraduate scholarship programmes, offering outstanding international students the opportunity to pursue eligible postgraduate degrees at the University of Cambridge...",
+   "tags": [
+    "Open to Africans"
+   ],
+   "kind": "feed",
+   "score": 7,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-10-27"
+  },
+  {
+   "category": "funding",
+   "remote": false,
+   "id": "f-6ca259d9dc04",
+   "title": "Beit Trust Scholarships 2027/2028: Fully Funded Postgraduate Master’s Scholarships at Top Universities in the UK and...",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/10/21/beit-trust-postgraduate-scholarships-applications-open-for-2025-2026/",
+   "level": [
+    "masters",
+    "phd",
+    "fellowship"
+   ],
+   "funding": "full",
+   "destination": "United Kingdom",
+   "medical": "specific",
+   "deadline": "2026-12-01",
+   "window": "Deadline 2026-12-01",
+   "summary": "The Beit Trust Scholarships for the 2027/2028 academic year offer an opportunity for eligible students from Zambia, Zimbabwe, and Malawi to pursue postgraduate Master’s studies at selected partner universities in the United...",
+   "tags": [
+    "Open to Africans"
+   ],
+   "kind": "feed",
+   "score": 4,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-10-21"
+  },
+  {
+   "category": "funding",
+   "remote": false,
+   "id": "f-2e8ce66ff317",
+   "title": "University of Southern California (USC) Doctoral and Ph.D. Programs 2027: Study Public Policy, Urban Planning, and...",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/10/29/university-of-southern-california-usc-doctoral-and-ph-d-programs-2027-study-public-policy-urban-planning-and-development-in-the-usa/",
+   "level": [
+    "masters",
+    "phd",
+    "fellowship"
+   ],
+   "funding": "full",
+   "destination": "United States",
+   "medical": "specific",
+   "deadline": null,
+   "window": "Deadline not stated in the listing. Open the link to confirm.",
+   "summary": "The University of Southern California (USC) Price School of Public Policy Doctoral and Ph.D. Programs offer advanced academic and professional training for individuals who want to become leaders in public policy research, public...",
    "tags": [
     "Check eligibility"
    ],
    "kind": "feed",
-   "score": 5,
-   "source": "Funds for NGOs",
-   "addedAt": "2026-12-08"
+   "score": 7,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-10-29"
   },
   {
    "id": "f-d418b4976892",
@@ -4388,28 +4489,53 @@
    "addedAt": "2026-12-08"
   },
   {
-   "id": "f-cc6d34bc8766",
-   "title": "The Coronation Fund Managers Graduate Programmes 2027 for South African graduates.",
-   "provider": "Listed on Opportunities for Africans",
-   "url": "https://www.opportunitiesforafricans.com/the-coronation-fund-managers-graduate-programmes-2027-for-south-african-graduates/",
+   "id": "f-845071d67b55",
+   "title": "CFAs: Feasibility Studies to Inform the Design of Future Clinical Trials (United States)",
+   "provider": "Listed on Funds for NGOs",
+   "url": "https://www.fundsforngos.org/how-to-apply/cfas-feasibility-studies-to-inform-the-design-of-future-clinical-trials-united-states/",
    "category": "funding",
    "level": [
     "masters"
    ],
    "funding": "unknown",
-   "destination": "South Africa",
+   "destination": "United States",
    "remote": false,
-   "medical": "open",
-   "deadline": "2027-01-31",
-   "window": "Deadline 2027-01-31",
-   "summary": "Application Deadline: 31 January 2027. Applications are now open for the 2027 Coronation Fund Managers Graduate Programme. Coronation Fund Managers is inviting applications from suitably qualified graduates for two development The...",
+   "medical": "specific",
+   "deadline": "2030-03-16",
+   "window": "Deadline 2030-03-16",
+   "summary": "The National Institutes of Health (NIH) invites applications for the \"Feasibility Studies to Inform the Design of Future Clinical Trials\" grant opportunity (R34 Clinical Trial Required). This funding aims to support feasibility...",
    "tags": [
-    "Open to Africans"
+    "Check eligibility"
    ],
    "kind": "feed",
-   "score": 2,
-   "source": "Opportunities for Africans",
-   "addedAt": "2026-12-05"
+   "score": 6,
+   "source": "Funds for NGOs",
+   "addedAt": "2026-12-09"
+  },
+  {
+   "id": "f-f595742c29ba",
+   "title": "Applications Invited for CYD Doctoral Fellowship Program",
+   "provider": "Listed on Funds for NGOs",
+   "url": "https://www.fundsforngos.org/how-to-apply/applications-invited-for-cyd-doctoral-fellowship-program/",
+   "category": "funding",
+   "level": [
+    "phd",
+    "fellowship"
+   ],
+   "funding": "unknown",
+   "destination": "Switzerland",
+   "remote": false,
+   "medical": "specific",
+   "deadline": null,
+   "window": "Deadline not stated in the listing. Open the link to confirm.",
+   "summary": "The CYD Doctoral Fellowships offer a unique opportunity for researchers to pursue their PhD in cyber defence at the CYD Campus in Switzerland. Funded by EPFL (École polytechnique fédérale de Lausanne), the program provides...",
+   "tags": [
+    "Check eligibility"
+   ],
+   "kind": "feed",
+   "score": 5,
+   "source": "Funds for NGOs",
+   "addedAt": "2026-12-08"
   },
   {
    "id": "f-a03f851f19ef",
@@ -5183,6 +5309,30 @@
    "addedAt": "2026-10-30"
   },
   {
+   "id": "f-8866187f780f",
+   "title": "10 Scholarship Opportunities Currently Open - December 10, 2026",
+   "provider": "Listed on Opportunity Desk",
+   "url": "https://opportunitydesk.org/2026/12/10/10-scholarship-opportunities-currently-open-december-10-2026/",
+   "category": "funding",
+   "level": [
+    "masters"
+   ],
+   "funding": "unknown",
+   "destination": "United Kingdom",
+   "remote": false,
+   "medical": "open",
+   "deadline": null,
+   "window": "Deadline not stated in the listing. Open the link to confirm.",
+   "summary": "1. University of Nottingham Developing Solutions Masters Scholarship 2027-2028The University of Nottingham Developing Solutions Masters Scholarship supports international students from Africa, India and selected Commonwealth...",
+   "tags": [
+    "Open to Africans"
+   ],
+   "kind": "feed",
+   "score": 2,
+   "source": "Opportunity Desk",
+   "addedAt": "2026-12-10"
+  },
+  {
    "id": "f-f9c2c36d63f6",
    "title": "King Center on Global Development Predoctoral Research Fellows Program 2027-2028",
    "provider": "Listed on Opportunity Desk",
@@ -5257,6 +5407,31 @@
    "addedAt": "2026-12-09"
   },
   {
+   "id": "f-15a58490d849",
+   "title": "AstraZeneca Young Health Programme 2027 AFS Youth Assembly Scholarships: International Opportunities for Young Leaders...",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/12/01/astrazeneca-young-health-programme-2027-afs-youth-assembly-scholarships-international-opportunities-for-young-leaders-advancing-health-equity-and-climate-action/",
+   "category": "funding",
+   "level": [
+    "masters",
+    "fellowship"
+   ],
+   "funding": "full",
+   "destination": "Varies",
+   "remote": false,
+   "medical": "specific",
+   "deadline": "2026-12-15",
+   "window": "Deadline 2026-12-15",
+   "summary": "The AstraZeneca Young Health Programme (YHP) is offering scholarships for young leaders and changemakers to attend one of two AFS Youth Assemblies taking place in 2027. The opportunity is intended for people around the world who...",
+   "tags": [
+    "Check eligibility"
+   ],
+   "kind": "feed",
+   "score": 7,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-12-01"
+  },
+  {
    "id": "f-0db2b9297e92",
    "title": "NipCA Fellowship Programs 2027 at University of Tsukuba, Japan Fully Funded Master's Scholarships for Central Asian and...",
    "provider": "Listed on Opportunities for Youth",
@@ -5304,31 +5479,6 @@
    "score": 3,
    "source": "Opportunities for Youth",
    "addedAt": "2026-12-09"
-  },
-  {
-   "id": "f-15a58490d849",
-   "title": "AstraZeneca Young Health Programme 2027 AFS Youth Assembly Scholarships: International Opportunities for Young Leaders...",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/12/01/astrazeneca-young-health-programme-2027-afs-youth-assembly-scholarships-international-opportunities-for-young-leaders-advancing-health-equity-and-climate-action/",
-   "category": "funding",
-   "level": [
-    "masters",
-    "fellowship"
-   ],
-   "funding": "full",
-   "destination": "Varies",
-   "remote": false,
-   "medical": "specific",
-   "deadline": "2026-12-15",
-   "window": "Deadline 2026-12-15",
-   "summary": "The AstraZeneca Young Health Programme (YHP) is offering scholarships for young leaders and changemakers to attend one of two AFS Youth Assemblies taking place in 2027. The opportunity is intended for people around the world who...",
-   "tags": [
-    "Check eligibility"
-   ],
-   "kind": "feed",
-   "score": 7,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-12-01"
   },
   {
    "id": "f-02a5c8ad23d3",
@@ -5450,6 +5600,31 @@
    "score": 6,
    "source": "Opportunities for Youth",
    "addedAt": "2026-08-27"
+  },
+  {
+   "id": "f-803f336e8e65",
+   "title": "Bloomberg Philanthropies Scholarship 2027/28 at LSE: Fully Funded Executive MSc in Cities for Public Sector...",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/12/06/bloomberg-philanthropies-scholarship-2027-28-at-lse-fully-funded-executive-msc-in-cities-for-public-sector-professionals-open-to-all-nationalities/",
+   "category": "funding",
+   "level": [
+    "masters",
+    "fellowship"
+   ],
+   "funding": "full",
+   "destination": "United Kingdom",
+   "remote": false,
+   "medical": "open",
+   "deadline": "2027-03-24",
+   "window": "Deadline 2027-03-24",
+   "summary": "Experienced public sector professionals seeking to strengthen their leadership skills, improve public services and drive meaningful change in cities and communities can apply for the Bloomberg Philanthropies Scholarship for Public...",
+   "tags": [
+    "Open to Africans"
+   ],
+   "kind": "feed",
+   "score": 3,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-12-06"
   },
   {
    "id": "f-6ca6e3d23316",
@@ -5577,29 +5752,52 @@
    "addedAt": "2026-11-15"
   },
   {
-   "id": "f-97b89a0839a2",
-   "title": "Commonwealth Shared Scholarships 2027: Fully Funded UK Master’s Scholarship for Students from Developing Commonwealth...",
+   "id": "f-ff9a2169b70f",
+   "title": "ViiV Healthcare Positive Action Fund 2027: Momentum Paediatrics Grants of Up to £300,000 for Community-Based HIV...",
    "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/11/12/commonwealth-shared-scholarship-scheme-2024-2025-fully-funded-opportunity-for-masters-study-in-the-united-kingdom/",
+   "url": "https://opportunitiesforyouth.org/2026/12/10/viiv-healthcare-positive-action-fund-2027-momentum-paediatrics-grants-of-up-to-300000-for-community-based-hiv-programmes-in-africa/",
    "category": "funding",
    "level": [
-    "masters",
-    "fellowship"
+    "masters"
    ],
-   "funding": "full",
-   "destination": "United Kingdom",
+   "funding": "unknown",
+   "destination": "South Africa",
    "remote": false,
-   "medical": "open",
-   "deadline": "2026-12-08",
-   "window": "Deadline 2026-12-08",
-   "summary": "The Commonwealth Shared Scholarship programme offers an important opportunity for talented postgraduate students from eligible developing Commonwealth countries to pursue a Master’s degree in the United Kingdom. Administered by...",
+   "medical": "specific",
+   "deadline": "2026-12-24",
+   "window": "Deadline 2026-12-24",
+   "summary": "The ViiV Healthcare Positive Action Fund 2027 Momentum Paediatrics Call for Proposals is inviting eligible non-governmental and community-based organisations to apply for funding to scale up proven community-led approaches that...",
    "tags": [
     "Open to Africans"
    ],
    "kind": "feed",
-   "score": 3,
+   "score": 7,
    "source": "Opportunities for Youth",
-   "addedAt": "2026-11-12"
+   "addedAt": "2026-12-10"
+  },
+  {
+   "id": "f-c6cc8a17ebf7",
+   "title": "Pfizer 2027 Degree Apprenticeships in the UK: Earn £21,200 Annually While Studying for a Fully Funded Degree –...",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/12/10/pfizer-2027-degree-apprenticeships-in-the-uk-earn-21200-annually-while-studying-for-a-fully-funded-degree-applications-now-open/",
+   "category": "funding",
+   "level": [
+    "masters"
+   ],
+   "funding": "full",
+   "destination": "United Kingdom",
+   "remote": false,
+   "medical": "specific",
+   "deadline": "2027-02-26",
+   "window": "Deadline 2027-02-26",
+   "summary": "Pfizer , one of the world's leading biopharmaceutica companies, is offering exciting degree apprenticeship opportunities in the United Kingdom for 2027. The programme provides aspiring professionals with an opportunity to earn a...",
+   "tags": [
+    "Open to Africans"
+   ],
+   "kind": "feed",
+   "score": 4,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-12-10"
   },
   {
    "id": "f-04c444517ee1",
@@ -5624,31 +5822,6 @@
    "score": 4,
    "source": "Opportunities for Youth",
    "addedAt": "2026-12-08"
-  },
-  {
-   "id": "f-803f336e8e65",
-   "title": "Bloomberg Philanthropies Scholarship 2027/28 at LSE: Fully Funded Executive MSc in Cities for Public Sector...",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/12/06/bloomberg-philanthropies-scholarship-2027-28-at-lse-fully-funded-executive-msc-in-cities-for-public-sector-professionals-open-to-all-nationalities/",
-   "category": "funding",
-   "level": [
-    "masters",
-    "fellowship"
-   ],
-   "funding": "full",
-   "destination": "United Kingdom",
-   "remote": false,
-   "medical": "open",
-   "deadline": "2027-03-24",
-   "window": "Deadline 2027-03-24",
-   "summary": "Experienced public sector professionals seeking to strengthen their leadership skills, improve public services and drive meaningful change in cities and communities can apply for the Bloomberg Philanthropies Scholarship for Public...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 3,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-12-06"
   },
   {
    "id": "f-99b244a0e486",
@@ -5722,31 +5895,6 @@
    "score": 3,
    "source": "Opportunities for Youth",
    "addedAt": "2026-10-30"
-  },
-  {
-   "id": "f-8425fa1bb9d9",
-   "title": "Gates Cambridge Scholarship 2027–2028: Fully Funded Postgraduate Scholarships at the University of Cambridge, UK",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/10/27/the-gates-cambridge-scholarship-your-path-to-excellence-fully-funded/",
-   "category": "funding",
-   "level": [
-    "masters",
-    "phd"
-   ],
-   "funding": "full",
-   "destination": "United Kingdom",
-   "remote": false,
-   "medical": "specific",
-   "deadline": null,
-   "window": "Deadline not stated in the listing. Open the link to confirm.",
-   "summary": "The Gates Cambridge Scholarship is one of the world's leading postgraduate scholarship programmes, offering outstanding international students the opportunity to pursue eligible postgraduate degrees at the University of Cambridge...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 7,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-10-27"
   },
   {
    "id": "f-59c0919e1852",
@@ -5893,30 +6041,52 @@
    "addedAt": "2026-11-17"
   },
   {
-   "id": "f-6ca259d9dc04",
-   "title": "Beit Trust Scholarships 2027/2028: Fully Funded Postgraduate Master’s Scholarships at Top Universities in the UK and...",
+   "id": "f-4b71e8fa463c",
+   "title": "France Visiting Fellowship 2027: €2,500 Monthly Allowance, Health Coverage and Research Funding for International...",
    "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/10/21/beit-trust-postgraduate-scholarships-applications-open-for-2025-2026/",
-   "category": "funding",
+   "url": "https://opportunitiesforyouth.org/2026/11/29/france-visiting-fellowship-2027-e2500-monthly-allowance-health-coverage-and-research-funding-for-international-researchers/",
+   "category": "research",
    "level": [
-    "masters",
-    "phd",
     "fellowship"
    ],
-   "funding": "full",
-   "destination": "United Kingdom",
+   "funding": "unknown",
+   "destination": "Varies",
    "remote": false,
    "medical": "specific",
-   "deadline": "2026-12-01",
-   "window": "Deadline 2026-12-01",
-   "summary": "The Beit Trust Scholarships for the 2027/2028 academic year offer an opportunity for eligible students from Zambia, Zimbabwe, and Malawi to pursue postgraduate Master’s studies at selected partner universities in the United...",
+   "deadline": "2026-12-15",
+   "window": "Deadline 2026-12-15",
+   "summary": "International researchers looking to advance their academic careers, conduct research in France, and collaborate with leading scientific communities may be interested in this visiting fellowship opportunity. Open to non-French...",
    "tags": [
     "Open to Africans"
    ],
    "kind": "feed",
-   "score": 4,
+   "score": 5,
    "source": "Opportunities for Youth",
-   "addedAt": "2026-10-21"
+   "addedAt": "2026-11-29"
+  },
+  {
+   "id": "f-f3f5d5429635",
+   "title": "CDC Evaluation Fellowship Program 2027: Apply for a Two-Year Public Health Fellowship in the United States",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/11/29/cdc-evaluation-fellowship-program-2027-apply-for-a-two-year-public-health-fellowship-in-the-united-states/",
+   "category": "research",
+   "level": [
+    "fellowship"
+   ],
+   "funding": "full",
+   "destination": "Remote",
+   "remote": true,
+   "medical": "specific",
+   "deadline": "2027-01-07",
+   "window": "Deadline 2027-01-07",
+   "summary": "Are you a public health professional, researcher, evaluator or graduate with experience in programme evaluation and an interest in strengthening public health systems? The U.S. Centers for Disease Control and Prevention (CDC) is...",
+   "tags": [
+    "Open to Africans"
+   ],
+   "kind": "feed",
+   "score": 6,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-11-29"
   },
   {
    "id": "f-b638f1f120a1",
@@ -5941,6 +6111,28 @@
    "score": 3,
    "source": "Opportunities for Youth",
    "addedAt": "2026-11-27"
+  },
+  {
+   "id": "f-e15a409851ea",
+   "title": "2027 Infectious Disease Sciences Summer Scholar Internship: 8-Week Research, Clinical Shadowing and Mentorship Program",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/11/26/2027-infectious-disease-sciences-summer-scholar-internship-8-week-research-clinical-shadowing-and-mentorship-program/",
+   "category": "volunteer",
+   "level": [],
+   "funding": "unknown",
+   "destination": "Remote",
+   "remote": true,
+   "medical": "specific",
+   "deadline": "2027-01-08",
+   "window": "Deadline 2027-01-08",
+   "summary": "Applications are now open for the 2027 Infectious Disease Sciences Summer Scholar Internship , an eight-week summer internship designed for students interested in infectious diseases, biomedical research, clinical sciences, and...",
+   "tags": [
+    "Open to Africans"
+   ],
+   "kind": "feed",
+   "score": 6,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-11-26"
   },
   {
    "id": "f-9cd05c6e0917",
@@ -6141,10 +6333,34 @@
    "addedAt": "2026-12-07"
   },
   {
-   "id": "f-2e8ce66ff317",
-   "title": "University of Southern California (USC) Doctoral and Ph.D. Programs 2027: Study Public Policy, Urban Planning, and...",
+   "id": "f-003bace15e09",
+   "title": "TechLeaders 2027: Fully Funded 7-Week Professional Exchange Programme in the USA for Emerging Technology Professionals –...",
    "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/10/29/university-of-southern-california-usc-doctoral-and-ph-d-programs-2027-study-public-policy-urban-planning-and-development-in-the-usa/",
+   "url": "https://opportunitiesforyouth.org/2026/12/10/techleaders-2027-fully-funded-7-week-professional-exchange-programme-in-the-usa-for-emerging-technology-professionals-applications-now-open/",
+   "category": "funding",
+   "level": [
+    "masters"
+   ],
+   "funding": "full",
+   "destination": "United States",
+   "remote": false,
+   "medical": "specific",
+   "deadline": "2027-02-02",
+   "window": "Deadline 2027-02-02",
+   "summary": "Technology professionals looking to strengthen their expertise, develop leadership skills and build international professional networks have an exciting opportunity through the TechLeaders: Critical Emerging Technologies Exchange...",
+   "tags": [
+    "Open to Africans"
+   ],
+   "kind": "feed",
+   "score": 7,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-12-10"
+  },
+  {
+   "id": "f-5be69728a62c",
+   "title": "Fully Funded PhD in Education at Queen’s University, Canada 2027: Receive at Least CAD $100,000 in Doctoral Funding",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/12/10/fully-funded-phd-in-education-at-queens-university-canada-2027-receive-at-least-cad-100000-in-doctoral-funding/",
    "category": "funding",
    "level": [
     "masters",
@@ -6152,19 +6368,19 @@
     "fellowship"
    ],
    "funding": "full",
-   "destination": "United States",
+   "destination": "Canada",
    "remote": false,
    "medical": "specific",
-   "deadline": null,
-   "window": "Deadline not stated in the listing. Open the link to confirm.",
-   "summary": "The University of Southern California (USC) Price School of Public Policy Doctoral and Ph.D. Programs offer advanced academic and professional training for individuals who want to become leaders in public policy research, public...",
+   "deadline": "2027-01-15",
+   "window": "Deadline 2027-01-15",
+   "summary": "Queen’s University in Canada is inviting applications for its 2027 PhD in Education programme , offering eligible doctoral students a guaranteed minimum funding package of CAD $100,000 over four years . This opportunity is open to...",
    "tags": [
     "Check eligibility"
    ],
    "kind": "feed",
    "score": 7,
    "source": "Opportunities for Youth",
-   "addedAt": "2026-10-29"
+   "addedAt": "2026-12-10"
   },
   {
    "id": "f-529bd67e14e4",
@@ -6263,76 +6479,6 @@
    "score": 2,
    "source": "Opportunities for Youth",
    "addedAt": "2026-11-29"
-  },
-  {
-   "id": "f-4b71e8fa463c",
-   "title": "France Visiting Fellowship 2027: €2,500 Monthly Allowance, Health Coverage and Research Funding for International...",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/11/29/france-visiting-fellowship-2027-e2500-monthly-allowance-health-coverage-and-research-funding-for-international-researchers/",
-   "category": "research",
-   "level": [
-    "fellowship"
-   ],
-   "funding": "unknown",
-   "destination": "Varies",
-   "remote": false,
-   "medical": "specific",
-   "deadline": "2026-12-15",
-   "window": "Deadline 2026-12-15",
-   "summary": "International researchers looking to advance their academic careers, conduct research in France, and collaborate with leading scientific communities may be interested in this visiting fellowship opportunity. Open to non-French...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 5,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-11-29"
-  },
-  {
-   "id": "f-f3f5d5429635",
-   "title": "CDC Evaluation Fellowship Program 2027: Apply for a Two-Year Public Health Fellowship in the United States",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/11/29/cdc-evaluation-fellowship-program-2027-apply-for-a-two-year-public-health-fellowship-in-the-united-states/",
-   "category": "research",
-   "level": [
-    "fellowship"
-   ],
-   "funding": "full",
-   "destination": "Remote",
-   "remote": true,
-   "medical": "specific",
-   "deadline": "2027-01-07",
-   "window": "Deadline 2027-01-07",
-   "summary": "Are you a public health professional, researcher, evaluator or graduate with experience in programme evaluation and an interest in strengthening public health systems? The U.S. Centers for Disease Control and Prevention (CDC) is...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 6,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-11-29"
-  },
-  {
-   "id": "f-e15a409851ea",
-   "title": "2027 Infectious Disease Sciences Summer Scholar Internship: 8-Week Research, Clinical Shadowing and Mentorship Program",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/11/26/2027-infectious-disease-sciences-summer-scholar-internship-8-week-research-clinical-shadowing-and-mentorship-program/",
-   "category": "volunteer",
-   "level": [],
-   "funding": "unknown",
-   "destination": "Remote",
-   "remote": true,
-   "medical": "specific",
-   "deadline": "2027-01-08",
-   "window": "Deadline 2027-01-08",
-   "summary": "Applications are now open for the 2027 Infectious Disease Sciences Summer Scholar Internship , an eight-week summer internship designed for students interested in infectious diseases, biomedical research, clinical sciences, and...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 6,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-11-26"
   },
   {
    "id": "f-01c254e9e0d1",
@@ -6521,6 +6667,31 @@
    "score": 6,
    "source": "Opportunities for Youth",
    "addedAt": "2026-11-09"
+  },
+  {
+   "id": "f-a8a7a67caf83",
+   "title": "NSF AccelPhD Funding Opportunity 2027: Up to $6 Million in Grants to Transform STEM Education Through Accelerated...",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/12/10/nsf-accelphd-funding-opportunity-2027-up-to-6-million-in-grants-to-transform-stem-education-through-accelerated-bachelors-to-phd-programmes/",
+   "category": "funding",
+   "level": [
+    "phd",
+    "fellowship"
+   ],
+   "funding": "unknown",
+   "destination": "United States",
+   "remote": false,
+   "medical": "specific",
+   "deadline": "2027-03-03",
+   "window": "Deadline 2027-03-03",
+   "summary": "The United States National Science Foundation (NSF) has announced a new funding opportunity under its Accelerated Bachelor’s to PhD (AccelPhD) programme, designed to transform how students are prepared for advanced scientific...",
+   "tags": [
+    "Check eligibility"
+   ],
+   "kind": "feed",
+   "score": 2,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-12-10"
   },
   {
    "id": "f-2fbb9283f3e1",
