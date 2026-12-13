@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generatedAt": "2026-12-12T09:38:50.023Z",
-  "total": 280,
+  "generatedAt": "2026-12-13T04:30:27.259Z",
+  "total": 276,
   "curated": 40,
   "sources": [
    {
@@ -22,7 +22,7 @@
     "name": "Opportunities for Youth",
     "ok": true,
     "scanned": 379,
-    "matched": 165,
+    "matched": 162,
     "failed": 0
    },
    {
@@ -59,7 +59,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-12T09:36:04.619Z"
+   "checkedAt": "2026-12-13T04:27:48.647Z"
   },
   {
    "id": "commonwealth-masters",
@@ -84,7 +84,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-12T09:36:04.619Z"
+   "checkedAt": "2026-12-13T04:27:48.647Z"
   },
   {
    "id": "commonwealth-phd",
@@ -109,7 +109,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-12T09:36:04.619Z"
+   "checkedAt": "2026-12-13T04:27:48.647Z"
   },
   {
    "id": "mastercard-foundation-scholars",
@@ -135,7 +135,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-12T09:36:04.619Z"
+   "checkedAt": "2026-12-13T04:27:48.647Z"
   },
   {
    "id": "daad-epos",
@@ -160,8 +160,8 @@
    "kind": "curated",
    "source": "Official page",
    "addedAt": "2026-10-03",
-   "linkStatus": "unreachable",
-   "checkedAt": "2026-12-12T09:36:04.619Z"
+   "linkStatus": "blocked",
+   "checkedAt": "2026-12-13T04:27:48.647Z"
   },
   {
    "id": "fulbright-foreign-student",
@@ -187,7 +187,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-12T09:36:04.619Z"
+   "checkedAt": "2026-12-13T04:27:48.647Z"
   },
   {
    "id": "gates-cambridge",
@@ -213,7 +213,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-12T09:36:04.619Z"
+   "checkedAt": "2026-12-13T04:27:48.647Z"
   },
   {
    "id": "clarendon-oxford",
@@ -239,7 +239,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-12T09:36:04.619Z"
+   "checkedAt": "2026-12-13T04:27:48.647Z"
   },
   {
    "id": "rotary-peace",
@@ -265,7 +265,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-12T09:36:04.619Z"
+   "checkedAt": "2026-12-13T04:27:48.647Z"
   },
   {
    "id": "jjwbgsp",
@@ -290,7 +290,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-12T09:36:04.619Z"
+   "checkedAt": "2026-12-13T04:27:48.647Z"
   },
   {
    "id": "si-global-professionals",
@@ -316,7 +316,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-12T09:36:04.619Z"
+   "checkedAt": "2026-12-13T04:27:48.647Z"
   },
   {
    "id": "australia-awards-africa",
@@ -341,7 +341,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-12-12T09:36:04.619Z"
+   "checkedAt": "2026-12-13T04:27:48.647Z"
   },
   {
    "id": "erasmus-mundus",
@@ -366,7 +366,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-12T09:36:04.619Z"
+   "checkedAt": "2026-12-13T04:27:48.647Z"
   },
   {
    "id": "turkiye-burslari",
@@ -392,7 +392,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-12T09:36:04.619Z"
+   "checkedAt": "2026-12-13T04:27:48.647Z"
   },
   {
    "id": "csc-china",
@@ -417,8 +417,8 @@
    "kind": "curated",
    "source": "Official page",
    "addedAt": "2026-10-03",
-   "linkStatus": "blocked",
-   "checkedAt": "2026-12-12T09:36:04.619Z"
+   "linkStatus": "ok",
+   "checkedAt": "2026-12-13T04:27:48.647Z"
   },
   {
    "id": "mandela-rhodes",
@@ -444,7 +444,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-12T09:36:04.619Z"
+   "checkedAt": "2026-12-13T04:27:48.647Z"
   },
   {
    "id": "lstm-nigeria",
@@ -470,7 +470,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-12T09:36:04.619Z"
+   "checkedAt": "2026-12-13T04:27:48.647Z"
   },
   {
    "id": "edctp-fellowships",
@@ -497,7 +497,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-12T09:36:04.619Z"
+   "checkedAt": "2026-12-13T04:27:48.647Z"
   },
   {
    "id": "fleming-fellowship",
@@ -523,7 +523,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-12T09:36:04.619Z"
+   "checkedAt": "2026-12-13T04:27:48.647Z"
   },
   {
    "id": "tdr-training",
@@ -550,7 +550,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-12T09:36:04.619Z"
+   "checkedAt": "2026-12-13T04:27:48.647Z"
   },
   {
    "id": "nlng-postgrad",
@@ -575,7 +575,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-12-12T09:36:04.619Z"
+   "checkedAt": "2026-12-13T04:27:48.647Z"
   },
   {
    "id": "tetfund-postgrad",
@@ -601,7 +601,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-12T09:36:04.619Z"
+   "checkedAt": "2026-12-13T04:27:48.647Z"
   },
   {
    "deadline": null,
@@ -625,7 +625,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-12-12T09:36:04.619Z"
+   "checkedAt": "2026-12-13T04:27:48.647Z"
   },
   {
    "deadline": null,
@@ -649,7 +649,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-12T09:36:04.619Z"
+   "checkedAt": "2026-12-13T04:27:48.647Z"
   },
   {
    "deadline": null,
@@ -673,7 +673,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-12T09:36:04.619Z"
+   "checkedAt": "2026-12-13T04:27:48.647Z"
   },
   {
    "deadline": null,
@@ -697,7 +697,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-12T09:36:04.619Z"
+   "checkedAt": "2026-12-13T04:27:48.647Z"
   },
   {
    "deadline": null,
@@ -721,7 +721,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-12T09:36:04.619Z"
+   "checkedAt": "2026-12-13T04:27:48.647Z"
   },
   {
    "deadline": null,
@@ -745,7 +745,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-12T09:36:04.619Z"
+   "checkedAt": "2026-12-13T04:27:48.647Z"
   },
   {
    "deadline": null,
@@ -771,7 +771,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-12T09:36:04.619Z"
+   "checkedAt": "2026-12-13T04:27:48.647Z"
   },
   {
    "deadline": null,
@@ -794,7 +794,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-12T09:36:04.619Z"
+   "checkedAt": "2026-12-13T04:27:48.647Z"
   },
   {
    "deadline": null,
@@ -818,7 +818,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-12T09:36:04.619Z"
+   "checkedAt": "2026-12-13T04:27:48.647Z"
   },
   {
    "deadline": null,
@@ -841,7 +841,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-12-12T09:36:04.619Z"
+   "checkedAt": "2026-12-13T04:27:48.647Z"
   },
   {
    "deadline": null,
@@ -865,7 +865,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-12T09:36:04.619Z"
+   "checkedAt": "2026-12-13T04:27:48.647Z"
   },
   {
    "deadline": null,
@@ -889,7 +889,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-12T09:36:04.619Z"
+   "checkedAt": "2026-12-13T04:27:48.647Z"
   },
   {
    "deadline": null,
@@ -913,7 +913,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-12T09:36:04.619Z"
+   "checkedAt": "2026-12-13T04:27:48.647Z"
   },
   {
    "deadline": null,
@@ -937,7 +937,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-12T09:36:04.619Z"
+   "checkedAt": "2026-12-13T04:27:48.647Z"
   },
   {
    "deadline": null,
@@ -961,7 +961,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-12T09:36:04.619Z"
+   "checkedAt": "2026-12-13T04:27:48.647Z"
   },
   {
    "deadline": null,
@@ -985,7 +985,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-12T09:36:04.619Z"
+   "checkedAt": "2026-12-13T04:27:48.647Z"
   },
   {
    "deadline": null,
@@ -1009,7 +1009,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-12T09:36:04.619Z"
+   "checkedAt": "2026-12-13T04:27:48.647Z"
   },
   {
    "deadline": null,
@@ -1033,7 +1033,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-12T09:36:04.619Z"
+   "checkedAt": "2026-12-13T04:27:48.647Z"
   },
   {
    "category": "funding",
@@ -2289,32 +2289,6 @@
    "score": 6,
    "source": "Opportunities for Youth",
    "addedAt": "2026-10-25"
-  },
-  {
-   "category": "funding",
-   "remote": false,
-   "id": "f-75b12067f9e8",
-   "title": "DHS Graduate Research Opportunities, and Benefits for Doctoral Students in the United States",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/10/19/dhs-graduate-research-opportunities-and-benefits-for-doctoral-students-in-the-united-states/",
-   "level": [
-    "masters",
-    "phd",
-    "fellowship"
-   ],
-   "funding": "unknown",
-   "destination": "United States",
-   "medical": "specific",
-   "deadline": "2026-11-13",
-   "window": "Deadline 2026-11-13",
-   "summary": "The DHS Graduate Research Fellowship 2027 is an exciting research opportunity sponsored by the U.S. Department of Homeland Security (DHS) for eligible doctoral students and recent PhD graduates in science, technology, engineering...",
-   "tags": [
-    "Check eligibility"
-   ],
-   "kind": "feed",
-   "score": 6,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-10-19"
   },
   {
    "category": "funding",
@@ -4346,6 +4320,30 @@
    "addedAt": "2026-11-09"
   },
   {
+   "category": "funding",
+   "remote": false,
+   "id": "f-a210403b5402",
+   "title": "CitizensNYC Community Leaders Grants 2027: Apply for Up to $5,000 in Funding for Community Development Projects in New...",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/11/17/citizensnyc-community-leaders-grants-2027-apply-for-up-to-5000-in-funding-for-community-development-projects-in-new-york-city/",
+   "level": [
+    "fellowship"
+   ],
+   "funding": "unknown",
+   "destination": "Varies",
+   "medical": "specific",
+   "deadline": "2027-02-01",
+   "window": "Deadline 2027-02-01",
+   "summary": "The CitizensNYC Community Leaders Grants 2027 programme is now accepting applications from New York City residents and grassroots community groups seeking financial support for initiatives that improve neighborhood life, encourage...",
+   "tags": [
+    "Check eligibility"
+   ],
+   "kind": "feed",
+   "score": 1,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-11-17"
+  },
+  {
    "id": "f-845071d67b55",
    "title": "CFAs: Feasibility Studies to Inform the Design of Future Clinical Trials (United States)",
    "provider": "Listed on Funds for NGOs",
@@ -4826,30 +4824,6 @@
    "score": 5,
    "source": "Opportunities for Africans",
    "addedAt": "2026-11-17"
-  },
-  {
-   "id": "f-3e45bbce0192",
-   "title": "BMW Group South Africa 2027 Graduate Programme for young South African graduates.",
-   "provider": "Listed on Opportunities for Africans",
-   "url": "https://www.opportunitiesforafricans.com/bmw-group-south-africa-2027-graduate-programme-for-young-south-african-graduates/",
-   "category": "funding",
-   "level": [
-    "masters"
-   ],
-   "funding": "unknown",
-   "destination": "South Africa",
-   "remote": false,
-   "medical": "open",
-   "deadline": "2026-11-13",
-   "window": "Deadline 2026-11-13",
-   "summary": "Application Deadline: 13 November 2026 Applications are now open for the 2027 BMW Group South Africa Graduate Programme. BMW Group South Africa is inviting enthusiastic, talented and ambitious graduates to The post BMW Group South...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 2,
-   "source": "Opportunities for Africans",
-   "addedAt": "2026-11-03"
   },
   {
    "id": "f-bef57a7f961b",
@@ -5754,30 +5728,6 @@
    "addedAt": "2026-12-08"
   },
   {
-   "id": "f-99b244a0e486",
-   "title": "World Cancer Research Fund International Regular Grants 2026–2027: Apply for Cancer Research Funding of Up to £500,000",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/11/07/world-cancer-research-fund-international-regular-grants-2026-2027-apply-for-cancer-research-funding-of-up-to-500000-2/",
-   "category": "funding",
-   "level": [
-    "research"
-   ],
-   "funding": "unknown",
-   "destination": "Varies",
-   "remote": false,
-   "medical": "specific",
-   "deadline": "2026-11-13",
-   "window": "Deadline 2026-11-13",
-   "summary": "The World Cancer Research Fund (WCRF) International is inviting applications for its 2026–2027 Regular Grant Programme , an international research funding initiative supporting innovative and original scientific investigations...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 5,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-11-07"
-  },
-  {
    "id": "f-48677d430009",
    "title": "Fully Funded PhD Opportunities in the UK 2027: ENHANCE AI and Digital Health Fellowships and LIDo Doctoral Training...",
    "provider": "Listed on Opportunities for Youth",
@@ -5849,30 +5799,6 @@
    "score": 3,
    "source": "Opportunities for Youth",
    "addedAt": "2026-11-26"
-  },
-  {
-   "id": "f-a210403b5402",
-   "title": "CitizensNYC Community Leaders Grants 2027: Apply for Up to $5,000 in Funding for Community Development Projects in New...",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/11/17/citizensnyc-community-leaders-grants-2027-apply-for-up-to-5000-in-funding-for-community-development-projects-in-new-york-city/",
-   "category": "funding",
-   "level": [
-    "fellowship"
-   ],
-   "funding": "unknown",
-   "destination": "Varies",
-   "remote": false,
-   "medical": "specific",
-   "deadline": "2027-02-01",
-   "window": "Deadline 2027-02-01",
-   "summary": "The CitizensNYC Community Leaders Grants 2027 programme is now accepting applications from New York City residents and grassroots community groups seeking financial support for initiatives that improve neighborhood life, encourage...",
-   "tags": [
-    "Check eligibility"
-   ],
-   "kind": "feed",
-   "score": 1,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-11-17"
   },
   {
    "id": "f-aeee505f56d9",
@@ -6823,31 +6749,6 @@
    "score": 7,
    "source": "Opportunities for Youth",
    "addedAt": "2026-11-04"
-  },
-  {
-   "id": "f-fb276a089aa9",
-   "title": "Columbia University HBCU Fellowship Program 2027: Full Tuition Scholarship, Student Housing, Stipend and Mentorship for...",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/10/28/columbia-university-hbcu-fellowship-program-2027-full-tuition-scholarship-student-housing-stipend-and-mentorship-for-hbcu-graduates/",
-   "category": "funding",
-   "level": [
-    "masters",
-    "fellowship"
-   ],
-   "funding": "full",
-   "destination": "United States",
-   "remote": false,
-   "medical": "specific",
-   "deadline": "2026-11-13",
-   "window": "Deadline 2026-11-13",
-   "summary": "The Columbia University HBCU Fellowship Program for Fall 2027 offers eligible seniors and recent graduates of Historically Black Colleges and Universities (HBCUs) an opportunity to pursue a Master of Science degree at Columbia...",
-   "tags": [
-    "Check eligibility"
-   ],
-   "kind": "feed",
-   "score": 3,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-10-28"
   },
   {
    "id": "f-abd408372164",
