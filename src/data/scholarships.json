@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generatedAt": "2026-12-13T21:41:40.375Z",
+  "generatedAt": "2026-12-14T14:11:52.998Z",
   "total": 277,
   "curated": 40,
   "sources": [
@@ -15,14 +15,14 @@
     "name": "Opportunity Desk",
     "ok": true,
     "scanned": 460,
-    "matched": 43,
+    "matched": 42,
     "failed": 2
    },
    {
     "name": "Opportunities for Youth",
     "ok": true,
     "scanned": 379,
-    "matched": 162,
+    "matched": 158,
     "failed": 0
    },
    {
@@ -59,7 +59,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-13T21:38:50.877Z"
+   "checkedAt": "2026-12-14T14:07:57.323Z"
   },
   {
    "id": "commonwealth-masters",
@@ -84,7 +84,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-13T21:38:50.877Z"
+   "checkedAt": "2026-12-14T14:07:57.323Z"
   },
   {
    "id": "commonwealth-phd",
@@ -109,7 +109,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-13T21:38:50.877Z"
+   "checkedAt": "2026-12-14T14:07:57.323Z"
   },
   {
    "id": "mastercard-foundation-scholars",
@@ -135,7 +135,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-13T21:38:50.877Z"
+   "checkedAt": "2026-12-14T14:07:57.323Z"
   },
   {
    "id": "daad-epos",
@@ -161,7 +161,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-13T21:38:50.877Z"
+   "checkedAt": "2026-12-14T14:07:57.323Z"
   },
   {
    "id": "fulbright-foreign-student",
@@ -187,7 +187,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-13T21:38:50.877Z"
+   "checkedAt": "2026-12-14T14:07:57.323Z"
   },
   {
    "id": "gates-cambridge",
@@ -213,7 +213,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-13T21:38:50.877Z"
+   "checkedAt": "2026-12-14T14:07:57.323Z"
   },
   {
    "id": "clarendon-oxford",
@@ -239,7 +239,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-13T21:38:50.877Z"
+   "checkedAt": "2026-12-14T14:07:57.323Z"
   },
   {
    "id": "rotary-peace",
@@ -265,7 +265,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-13T21:38:50.877Z"
+   "checkedAt": "2026-12-14T14:07:57.323Z"
   },
   {
    "id": "jjwbgsp",
@@ -290,7 +290,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-13T21:38:50.877Z"
+   "checkedAt": "2026-12-14T14:07:57.323Z"
   },
   {
    "id": "si-global-professionals",
@@ -316,7 +316,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-13T21:38:50.877Z"
+   "checkedAt": "2026-12-14T14:07:57.323Z"
   },
   {
    "id": "australia-awards-africa",
@@ -341,7 +341,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-12-13T21:38:50.877Z"
+   "checkedAt": "2026-12-14T14:07:57.323Z"
   },
   {
    "id": "erasmus-mundus",
@@ -366,7 +366,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-13T21:38:50.877Z"
+   "checkedAt": "2026-12-14T14:07:57.323Z"
   },
   {
    "id": "turkiye-burslari",
@@ -392,7 +392,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-13T21:38:50.877Z"
+   "checkedAt": "2026-12-14T14:07:57.323Z"
   },
   {
    "id": "csc-china",
@@ -418,7 +418,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-13T21:38:50.877Z"
+   "checkedAt": "2026-12-14T14:07:57.323Z"
   },
   {
    "id": "mandela-rhodes",
@@ -444,7 +444,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-13T21:38:50.877Z"
+   "checkedAt": "2026-12-14T14:07:57.323Z"
   },
   {
    "id": "lstm-nigeria",
@@ -470,7 +470,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-13T21:38:50.877Z"
+   "checkedAt": "2026-12-14T14:07:57.323Z"
   },
   {
    "id": "edctp-fellowships",
@@ -497,7 +497,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-13T21:38:50.877Z"
+   "checkedAt": "2026-12-14T14:07:57.323Z"
   },
   {
    "id": "fleming-fellowship",
@@ -523,7 +523,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-13T21:38:50.877Z"
+   "checkedAt": "2026-12-14T14:07:57.323Z"
   },
   {
    "id": "tdr-training",
@@ -550,7 +550,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-13T21:38:50.877Z"
+   "checkedAt": "2026-12-14T14:07:57.323Z"
   },
   {
    "id": "nlng-postgrad",
@@ -575,7 +575,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-12-13T21:38:50.877Z"
+   "checkedAt": "2026-12-14T14:07:57.323Z"
   },
   {
    "id": "tetfund-postgrad",
@@ -601,7 +601,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-13T21:38:50.877Z"
+   "checkedAt": "2026-12-14T14:07:57.323Z"
   },
   {
    "deadline": null,
@@ -625,7 +625,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-12-13T21:38:50.877Z"
+   "checkedAt": "2026-12-14T14:07:57.323Z"
   },
   {
    "deadline": null,
@@ -649,7 +649,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-13T21:38:50.877Z"
+   "checkedAt": "2026-12-14T14:07:57.323Z"
   },
   {
    "deadline": null,
@@ -673,7 +673,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-13T21:38:50.877Z"
+   "checkedAt": "2026-12-14T14:07:57.323Z"
   },
   {
    "deadline": null,
@@ -697,7 +697,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-13T21:38:50.877Z"
+   "checkedAt": "2026-12-14T14:07:57.323Z"
   },
   {
    "deadline": null,
@@ -721,7 +721,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-13T21:38:50.877Z"
+   "checkedAt": "2026-12-14T14:07:57.323Z"
   },
   {
    "deadline": null,
@@ -745,7 +745,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-13T21:38:50.877Z"
+   "checkedAt": "2026-12-14T14:07:57.323Z"
   },
   {
    "deadline": null,
@@ -771,7 +771,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-13T21:38:50.877Z"
+   "checkedAt": "2026-12-14T14:07:57.323Z"
   },
   {
    "deadline": null,
@@ -794,7 +794,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-13T21:38:50.877Z"
+   "checkedAt": "2026-12-14T14:07:57.323Z"
   },
   {
    "deadline": null,
@@ -818,7 +818,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-13T21:38:50.877Z"
+   "checkedAt": "2026-12-14T14:07:57.323Z"
   },
   {
    "deadline": null,
@@ -841,7 +841,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-12-13T21:38:50.877Z"
+   "checkedAt": "2026-12-14T14:07:57.323Z"
   },
   {
    "deadline": null,
@@ -865,7 +865,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-13T21:38:50.877Z"
+   "checkedAt": "2026-12-14T14:07:57.323Z"
   },
   {
    "deadline": null,
@@ -889,7 +889,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-13T21:38:50.877Z"
+   "checkedAt": "2026-12-14T14:07:57.323Z"
   },
   {
    "deadline": null,
@@ -913,7 +913,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-13T21:38:50.877Z"
+   "checkedAt": "2026-12-14T14:07:57.323Z"
   },
   {
    "deadline": null,
@@ -937,7 +937,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-13T21:38:50.877Z"
+   "checkedAt": "2026-12-14T14:07:57.323Z"
   },
   {
    "deadline": null,
@@ -961,7 +961,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-13T21:38:50.877Z"
+   "checkedAt": "2026-12-14T14:07:57.323Z"
   },
   {
    "deadline": null,
@@ -985,7 +985,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-13T21:38:50.877Z"
+   "checkedAt": "2026-12-14T14:07:57.323Z"
   },
   {
    "deadline": null,
@@ -1009,7 +1009,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-13T21:38:50.877Z"
+   "checkedAt": "2026-12-14T14:07:57.323Z"
   },
   {
    "deadline": null,
@@ -1033,7 +1033,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-13T21:38:50.877Z"
+   "checkedAt": "2026-12-14T14:07:57.323Z"
   },
   {
    "category": "funding",
@@ -4344,6 +4344,31 @@
    "addedAt": "2026-11-17"
   },
   {
+   "category": "funding",
+   "remote": false,
+   "id": "f-15a58490d849",
+   "title": "AstraZeneca Young Health Programme 2027 AFS Youth Assembly Scholarships: International Opportunities for Young Leaders...",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/12/01/astrazeneca-young-health-programme-2027-afs-youth-assembly-scholarships-international-opportunities-for-young-leaders-advancing-health-equity-and-climate-action/",
+   "level": [
+    "masters",
+    "fellowship"
+   ],
+   "funding": "full",
+   "destination": "Varies",
+   "medical": "specific",
+   "deadline": "2026-12-15",
+   "window": "Deadline 2026-12-15",
+   "summary": "The AstraZeneca Young Health Programme (YHP) is offering scholarships for young leaders and changemakers to attend one of two AFS Youth Assemblies taking place in 2027. The opportunity is intended for people around the world who...",
+   "tags": [
+    "Check eligibility"
+   ],
+   "kind": "feed",
+   "score": 7,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-12-01"
+  },
+  {
    "id": "f-c9b1dbd631e4",
    "title": "Lund University PhD Positions in Political Science and Sustainability Science 2027 – Fully Funded 4-Year Doctoral...",
    "provider": "Listed on Opportunities for Youth",
@@ -5311,31 +5336,6 @@
    "addedAt": "2026-12-09"
   },
   {
-   "id": "f-15a58490d849",
-   "title": "AstraZeneca Young Health Programme 2027 AFS Youth Assembly Scholarships: International Opportunities for Young Leaders...",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/12/01/astrazeneca-young-health-programme-2027-afs-youth-assembly-scholarships-international-opportunities-for-young-leaders-advancing-health-equity-and-climate-action/",
-   "category": "funding",
-   "level": [
-    "masters",
-    "fellowship"
-   ],
-   "funding": "full",
-   "destination": "Varies",
-   "remote": false,
-   "medical": "specific",
-   "deadline": "2026-12-15",
-   "window": "Deadline 2026-12-15",
-   "summary": "The AstraZeneca Young Health Programme (YHP) is offering scholarships for young leaders and changemakers to attend one of two AFS Youth Assemblies taking place in 2027. The opportunity is intended for people around the world who...",
-   "tags": [
-    "Check eligibility"
-   ],
-   "kind": "feed",
-   "score": 7,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-12-01"
-  },
-  {
    "id": "f-0db2b9297e92",
    "title": "NipCA Fellowship Programs 2027 at University of Tsukuba, Japan Fully Funded Master's Scholarships for Central Asian and...",
    "provider": "Listed on Opportunities for Youth",
@@ -5504,6 +5504,30 @@
    "score": 6,
    "source": "Opportunities for Youth",
    "addedAt": "2026-08-27"
+  },
+  {
+   "id": "f-04c444517ee1",
+   "title": "American University of Beirut (AUB) Online Graduate Scholarships 2027–2028: Fully Funded Online Master’s Degrees for...",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/12/08/american-university-of-beirut-aub-online-graduate-scholarships-2027-2028-fully-funded-online-masters-degrees-for-african-students/",
+   "category": "funding",
+   "level": [
+    "masters"
+   ],
+   "funding": "full",
+   "destination": "United States",
+   "remote": false,
+   "medical": "specific",
+   "deadline": "2027-05-17",
+   "window": "Deadline 2027-05-17",
+   "summary": "The American University of Beirut (AUB) Online Graduate Scholarship Programme for the 2027–2028 academic year , is officially opened and is offering full scholarships to eligible African students seeking to pursue online master's...",
+   "tags": [
+    "Open to Africans"
+   ],
+   "kind": "feed",
+   "score": 4,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-12-08"
   },
   {
    "id": "f-2b6eee4f5650",
@@ -5727,30 +5751,6 @@
    "score": 4,
    "source": "Opportunities for Youth",
    "addedAt": "2026-12-10"
-  },
-  {
-   "id": "f-04c444517ee1",
-   "title": "American University of Beirut (AUB) Online Graduate Scholarships 2027–2028: Fully Funded Online Master’s Degrees for...",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/12/08/american-university-of-beirut-aub-online-graduate-scholarships-2027-2028-fully-funded-online-masters-degrees-for-african-students/",
-   "category": "funding",
-   "level": [
-    "masters"
-   ],
-   "funding": "full",
-   "destination": "United States",
-   "remote": false,
-   "medical": "specific",
-   "deadline": "2027-05-17",
-   "window": "Deadline 2027-05-17",
-   "summary": "The American University of Beirut (AUB) Online Graduate Scholarship Programme for the 2027–2028 academic year , is officially opened and is offering full scholarships to eligible African students seeking to pursue online master's...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 4,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-12-08"
   },
   {
    "id": "f-48677d430009",
