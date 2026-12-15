@@ -1,28 +1,28 @@
 {
  "meta": {
-  "generatedAt": "2026-12-14T14:11:52.998Z",
-  "total": 277,
+  "generatedAt": "2026-12-15T13:59:54.857Z",
+  "total": 266,
   "curated": 40,
   "sources": [
    {
     "name": "Opportunities for Africans",
     "ok": true,
     "scanned": 480,
-    "matched": 152,
+    "matched": 157,
     "failed": 0
    },
    {
     "name": "Opportunity Desk",
     "ok": true,
     "scanned": 460,
-    "matched": 42,
+    "matched": 43,
     "failed": 2
    },
    {
     "name": "Opportunities for Youth",
     "ok": true,
     "scanned": 379,
-    "matched": 158,
+    "matched": 155,
     "failed": 0
    },
    {
@@ -59,7 +59,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-14T14:07:57.323Z"
+   "checkedAt": "2026-12-15T13:57:05.458Z"
   },
   {
    "id": "commonwealth-masters",
@@ -84,7 +84,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-14T14:07:57.323Z"
+   "checkedAt": "2026-12-15T13:57:05.458Z"
   },
   {
    "id": "commonwealth-phd",
@@ -109,7 +109,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-14T14:07:57.323Z"
+   "checkedAt": "2026-12-15T13:57:05.458Z"
   },
   {
    "id": "mastercard-foundation-scholars",
@@ -135,7 +135,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-14T14:07:57.323Z"
+   "checkedAt": "2026-12-15T13:57:05.458Z"
   },
   {
    "id": "daad-epos",
@@ -161,7 +161,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-14T14:07:57.323Z"
+   "checkedAt": "2026-12-15T13:57:05.458Z"
   },
   {
    "id": "fulbright-foreign-student",
@@ -187,7 +187,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-14T14:07:57.323Z"
+   "checkedAt": "2026-12-15T13:57:05.458Z"
   },
   {
    "id": "gates-cambridge",
@@ -213,7 +213,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-14T14:07:57.323Z"
+   "checkedAt": "2026-12-15T13:57:05.458Z"
   },
   {
    "id": "clarendon-oxford",
@@ -239,7 +239,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-14T14:07:57.323Z"
+   "checkedAt": "2026-12-15T13:57:05.458Z"
   },
   {
    "id": "rotary-peace",
@@ -265,7 +265,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-14T14:07:57.323Z"
+   "checkedAt": "2026-12-15T13:57:05.458Z"
   },
   {
    "id": "jjwbgsp",
@@ -290,7 +290,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-14T14:07:57.323Z"
+   "checkedAt": "2026-12-15T13:57:05.458Z"
   },
   {
    "id": "si-global-professionals",
@@ -316,7 +316,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-14T14:07:57.323Z"
+   "checkedAt": "2026-12-15T13:57:05.458Z"
   },
   {
    "id": "australia-awards-africa",
@@ -341,7 +341,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-12-14T14:07:57.323Z"
+   "checkedAt": "2026-12-15T13:57:05.458Z"
   },
   {
    "id": "erasmus-mundus",
@@ -366,7 +366,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-14T14:07:57.323Z"
+   "checkedAt": "2026-12-15T13:57:05.458Z"
   },
   {
    "id": "turkiye-burslari",
@@ -392,7 +392,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-14T14:07:57.323Z"
+   "checkedAt": "2026-12-15T13:57:05.458Z"
   },
   {
    "id": "csc-china",
@@ -418,7 +418,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-14T14:07:57.323Z"
+   "checkedAt": "2026-12-15T13:57:05.458Z"
   },
   {
    "id": "mandela-rhodes",
@@ -444,7 +444,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-14T14:07:57.323Z"
+   "checkedAt": "2026-12-15T13:57:05.458Z"
   },
   {
    "id": "lstm-nigeria",
@@ -470,7 +470,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-14T14:07:57.323Z"
+   "checkedAt": "2026-12-15T13:57:05.458Z"
   },
   {
    "id": "edctp-fellowships",
@@ -497,7 +497,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-14T14:07:57.323Z"
+   "checkedAt": "2026-12-15T13:57:05.458Z"
   },
   {
    "id": "fleming-fellowship",
@@ -523,7 +523,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-14T14:07:57.323Z"
+   "checkedAt": "2026-12-15T13:57:05.458Z"
   },
   {
    "id": "tdr-training",
@@ -550,7 +550,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-14T14:07:57.323Z"
+   "checkedAt": "2026-12-15T13:57:05.458Z"
   },
   {
    "id": "nlng-postgrad",
@@ -575,7 +575,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-12-14T14:07:57.323Z"
+   "checkedAt": "2026-12-15T13:57:05.458Z"
   },
   {
    "id": "tetfund-postgrad",
@@ -601,7 +601,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-14T14:07:57.323Z"
+   "checkedAt": "2026-12-15T13:57:05.458Z"
   },
   {
    "deadline": null,
@@ -625,7 +625,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-12-14T14:07:57.323Z"
+   "checkedAt": "2026-12-15T13:57:05.458Z"
   },
   {
    "deadline": null,
@@ -649,7 +649,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-14T14:07:57.323Z"
+   "checkedAt": "2026-12-15T13:57:05.458Z"
   },
   {
    "deadline": null,
@@ -673,7 +673,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-14T14:07:57.323Z"
+   "checkedAt": "2026-12-15T13:57:05.458Z"
   },
   {
    "deadline": null,
@@ -697,7 +697,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-14T14:07:57.323Z"
+   "checkedAt": "2026-12-15T13:57:05.458Z"
   },
   {
    "deadline": null,
@@ -721,7 +721,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-14T14:07:57.323Z"
+   "checkedAt": "2026-12-15T13:57:05.458Z"
   },
   {
    "deadline": null,
@@ -745,7 +745,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-14T14:07:57.323Z"
+   "checkedAt": "2026-12-15T13:57:05.458Z"
   },
   {
    "deadline": null,
@@ -771,7 +771,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-14T14:07:57.323Z"
+   "checkedAt": "2026-12-15T13:57:05.458Z"
   },
   {
    "deadline": null,
@@ -794,7 +794,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-14T14:07:57.323Z"
+   "checkedAt": "2026-12-15T13:57:05.458Z"
   },
   {
    "deadline": null,
@@ -818,7 +818,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-14T14:07:57.323Z"
+   "checkedAt": "2026-12-15T13:57:05.458Z"
   },
   {
    "deadline": null,
@@ -841,7 +841,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-12-14T14:07:57.323Z"
+   "checkedAt": "2026-12-15T13:57:05.458Z"
   },
   {
    "deadline": null,
@@ -865,7 +865,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-14T14:07:57.323Z"
+   "checkedAt": "2026-12-15T13:57:05.458Z"
   },
   {
    "deadline": null,
@@ -889,7 +889,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-14T14:07:57.323Z"
+   "checkedAt": "2026-12-15T13:57:05.458Z"
   },
   {
    "deadline": null,
@@ -913,7 +913,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-14T14:07:57.323Z"
+   "checkedAt": "2026-12-15T13:57:05.458Z"
   },
   {
    "deadline": null,
@@ -937,7 +937,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-14T14:07:57.323Z"
+   "checkedAt": "2026-12-15T13:57:05.458Z"
   },
   {
    "deadline": null,
@@ -961,7 +961,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-14T14:07:57.323Z"
+   "checkedAt": "2026-12-15T13:57:05.458Z"
   },
   {
    "deadline": null,
@@ -985,7 +985,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-14T14:07:57.323Z"
+   "checkedAt": "2026-12-15T13:57:05.458Z"
   },
   {
    "deadline": null,
@@ -1009,7 +1009,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-14T14:07:57.323Z"
+   "checkedAt": "2026-12-15T13:57:05.458Z"
   },
   {
    "deadline": null,
@@ -1033,7 +1033,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-14T14:07:57.323Z"
+   "checkedAt": "2026-12-15T13:57:05.458Z"
   },
   {
    "category": "funding",
@@ -1112,31 +1112,6 @@
   {
    "category": "funding",
    "remote": false,
-   "id": "f-3e2e36dfb099",
-   "title": "ITU Gender Champions Programme 2027: Fully Supported Global Opportunity for Young Women Leading Digital Transformation",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/10/02/itu-gender-champions-programme-2027-fully-supported-global-opportunity-for-young-women-leading-digital-transformation/",
-   "level": [
-    "masters",
-    "phd"
-   ],
-   "funding": "unknown",
-   "destination": "Australia",
-   "medical": "specific",
-   "deadline": "2026-11-15",
-   "window": "Deadline 2026-11-15",
-   "summary": "Applications are now open for the ITU Gender Champions Programme 2027 , a global leadership opportunity for young women who are using technology and digital innovation to create meaningful change in their communities, countries...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 3,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-10-02"
-  },
-  {
-   "category": "funding",
-   "remote": false,
    "id": "f-3877e5a91fae",
    "title": "Durham University Transformative Humanities PhD Studentships 2027: Fully Funded PhD Opportunity for Home and Overseas...",
    "provider": "Listed on Opportunities for Youth",
@@ -1209,30 +1184,6 @@
    "score": 2,
    "source": "Opportunities for Youth",
    "addedAt": "2026-09-20"
-  },
-  {
-   "category": "research",
-   "remote": true,
-   "id": "f-558e21f7e472",
-   "title": "Public Health Digital Communication Fellowship: Six-Month Fellowship for Health Experts, Researchers, Clinicians and...",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/09/16/public-health-digital-communication-fellowship-six-month-fellowship-for-health-experts-researchers-clinicians-and-policy-leaders/",
-   "level": [
-    "fellowship"
-   ],
-   "funding": "full",
-   "destination": "Remote",
-   "medical": "specific",
-   "deadline": null,
-   "window": "Deadline not stated in the listing. Open the link to confirm.",
-   "summary": "Public health information plays an increasingly important role in how people understand their health, make decisions, access healthcare services, and respond to health-related issues. However, having strong expertise in public...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 6,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-09-16"
   },
   {
    "category": "funding",
@@ -1428,28 +1379,6 @@
    "score": 5,
    "source": "Opportunity Desk",
    "addedAt": "2026-10-05"
-  },
-  {
-   "category": "research",
-   "remote": true,
-   "id": "f-520158d0df79",
-   "title": "Climate and Health Catalyst Awards 2026: Apply for Up to USD 5,000 in Research Funding for Early Career Researchers in...",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/09/16/climate-and-health-catalyst-awards-2026-apply-for-up-to-usd-5000-in-research-funding-for-early-career-researchers-in-africa/",
-   "level": [],
-   "funding": "unknown",
-   "destination": "Remote",
-   "medical": "specific",
-   "deadline": null,
-   "window": "Deadline not stated in the listing. Open the link to confirm.",
-   "summary": "The Climate and Health Catalyst Awards 2026 provide catalytic research funding of up to USD 5,000 to support Early Career Researchers who are working at the intersection of climate change and health. The programme is designed for...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 7,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-09-16"
   },
   {
    "category": "funding",
@@ -1680,31 +1609,6 @@
   {
    "category": "funding",
    "remote": false,
-   "id": "f-29bb426b90c6",
-   "title": "Daejin University Scholarships in South Korea 2027 for East African Students: Undergraduate and Master’s Opportunities",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/10/15/daejin-university-iucea-scholarship-2026-fully-funded-study-opportunity-in-south-korea-for-east-african-students/",
-   "level": [
-    "masters",
-    "fellowship"
-   ],
-   "funding": "full",
-   "destination": "Varies",
-   "medical": "open",
-   "deadline": "2026-11-15",
-   "window": "Deadline 2026-11-15",
-   "summary": "The Daejin University Scholarships for East African Students 2027 offer eligible students from eight East African Community (EAC) Partner States an opportunity to pursue undergraduate and master’s degree programmes in South Korea...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 3,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-10-15"
-  },
-  {
-   "category": "funding",
-   "remote": false,
    "id": "f-2b89707d9ac1",
    "title": "TWAS Visiting Expert Programme 2026 for scientists in developing countries.",
    "provider": "Listed on Opportunities for Africans",
@@ -1749,57 +1653,6 @@
    "score": 2,
    "source": "Opportunities for Youth",
    "addedAt": "2026-10-18"
-  },
-  {
-   "category": "funding",
-   "remote": false,
-   "id": "f-86bc5314f595",
-   "title": "UNESCO Science for Crisis Response Solutions Research Continuity Grants for Africa 2026 (up to $2,000)",
-   "provider": "Listed on Opportunity Desk",
-   "url": "https://opportunitydesk.org/2026/10/21/unesco-scrs-grants-for-africa-2026/",
-   "level": [
-    "masters"
-   ],
-   "funding": "unknown",
-   "destination": "Varies",
-   "medical": "open",
-   "deadline": "2026-11-15",
-   "window": "Deadline 2026-11-15",
-   "summary": "Deadline: November 15, 2026 Applications are open for the UNESCO Science for Crisis Response Solutions Research Continuity Grants for Africa 2026. This is a new small-grants initiative supporting the continuity of natural-science...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 2,
-   "source": "Opportunity Desk",
-   "addedAt": "2026-10-21"
-  },
-  {
-   "category": "funding",
-   "remote": false,
-   "id": "f-7f737ea2aa40",
-   "title": "UNESCO Science for Crisis Response and Solutions Research Continuity Grants for Africa 2026: Apply for Up to US$2,000 in...",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/10/21/unesco-science-for-crisis-response-and-solutions-research-continuity-grants-for-africa-2026-apply-for-up-to-us2000-in-research-funding/",
-   "level": [
-    "masters",
-    "phd",
-    "fellowship",
-    "research"
-   ],
-   "funding": "unknown",
-   "destination": "Varies",
-   "medical": "open",
-   "deadline": "2026-11-15",
-   "window": "Deadline 2026-11-15",
-   "summary": "Are you an African researcher whose natural-science research has been interrupted by armed conflict, a natural disaster, or a biological hazard? The UNESCO Science for Crisis Response and Solutions (SCRS) Research Continuity...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 2,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-10-21"
   },
   {
    "category": "funding",
@@ -2170,30 +2023,6 @@
    "addedAt": "2026-10-26"
   },
   {
-   "category": "research",
-   "remote": true,
-   "id": "f-3c72eaca884a",
-   "title": "Harvard LEAD Fellowship 2027–2028: Fully Funded Global Health Leadership Fellowship for Professionals from Low- and...",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/10/06/harvard-lead-fellowship-2027-2028-fully-funded-global-health-leadership-fellowship-for-professionals-from-low-and-middle-income-countries/",
-   "level": [
-    "fellowship"
-   ],
-   "funding": "full",
-   "destination": "Remote",
-   "medical": "specific",
-   "deadline": "2026-11-15",
-   "window": "Deadline 2026-11-15",
-   "summary": "The 2027–2028 Harvard LEAD Fellowship for Promoting Women in Global Health is now accepting applications for professionals seeking to strengthen their leadership capacity and make a greater impact in global health. Offered by the...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 7,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-10-06"
-  },
-  {
    "category": "funding",
    "remote": false,
    "id": "f-76e5768360ba",
@@ -2363,30 +2192,6 @@
    "score": 2,
    "source": "Opportunity Desk",
    "addedAt": "2026-08-11"
-  },
-  {
-   "category": "research",
-   "remote": false,
-   "id": "f-858e94346225",
-   "title": "Harvard LEAD Fellowship for Promoting Women in Global Health 2027-2028 (Funded)",
-   "provider": "Listed on Opportunity Desk",
-   "url": "https://opportunitydesk.org/2026/10/09/harvard-lead-fellowship-for-promoting-women-in-global-health-2027-2028/",
-   "level": [
-    "fellowship"
-   ],
-   "funding": "unknown",
-   "destination": "United States",
-   "medical": "specific",
-   "deadline": "2026-11-15",
-   "window": "Deadline 2026-11-15",
-   "summary": "Deadline: November 15, 2026 Applications are open for the Harvard LEAD Fellowship for Promoting Women in Global Health 2027-2028. The LEAD Fellowship, a one-year fellowship designed to advance leadership skills among individuals...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 4,
-   "source": "Opportunity Desk",
-   "addedAt": "2026-10-09"
   },
   {
    "category": "funding",
@@ -2881,31 +2686,6 @@
   {
    "category": "funding",
    "remote": false,
-   "id": "f-ca1e54e8c6dc",
-   "title": "Female Science Talents Intensive Track 2027: Fully Funded Berlin Gatherings, International Mentorship and Career...",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/11/03/call-for-applications-falling-walls-foundations-intensive-track-2025-empowering-female-science-talents/",
-   "level": [
-    "phd",
-    "fellowship"
-   ],
-   "funding": "full",
-   "destination": "Varies",
-   "medical": "specific",
-   "deadline": "2026-11-15",
-   "window": "Deadline 2026-11-15",
-   "summary": "Applications are now open for the Female Science Talents Intensive Track 2027 , an international career development programme by the Falling Walls Foundation designed to support outstanding early-career women and gender-diverse...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 4,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-11-03"
-  },
-  {
-   "category": "funding",
-   "remote": false,
    "id": "f-084fb7dee1e4",
    "title": "SNSF SOR4D Transformation Accelerating Grants 2027: Apply for Research-to-Impact Funding Under the CHF 1.65 Million...",
    "provider": "Listed on Opportunities for Youth",
@@ -2950,30 +2730,6 @@
    "score": 4,
    "source": "Opportunities for Youth",
    "addedAt": "2026-11-16"
-  },
-  {
-   "category": "funding",
-   "remote": false,
-   "id": "f-9a7567ebe8f5",
-   "title": "The Joint ICTP-CCG Catalyst Facility Academic Writing Residency Program for Global South Scholars (Fully Funded)",
-   "provider": "Listed on Opportunities for Africans",
-   "url": "https://www.opportunitiesforafricans.com/the-joint-ictp-ccg-catalyst-facility-academic-writing-residency-program-for-global-south-scholars/",
-   "level": [
-    "fellowship"
-   ],
-   "funding": "full",
-   "destination": "Varies",
-   "medical": "open",
-   "deadline": "2026-11-15",
-   "window": "Deadline 2026-11-15",
-   "summary": "Application Deadline: November 15, 2026 Applications are now open for the Joint ICTP-CCG Catalyst Facility Academic Writing Residency Program. A residency supporting researchers from developing countries to complete a nearly The...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 2,
-   "source": "Opportunities for Africans",
-   "addedAt": "2026-10-19"
   },
   {
    "category": "funding",
@@ -3072,30 +2828,6 @@
    "score": 2,
    "source": "Opportunities for Africans",
    "addedAt": "2026-11-18"
-  },
-  {
-   "category": "research",
-   "remote": false,
-   "id": "f-dd6304fb7df5",
-   "title": "Harvard Global Health Institute LEAD Fellowship Program 2027/2028 for Promoting Women in Global Health. (Fully Funded)",
-   "provider": "Listed on Opportunities for Africans",
-   "url": "https://www.opportunitiesforafricans.com/harvard-global-health-institute-lead-fellowship-program-2027-2028/",
-   "level": [
-    "fellowship"
-   ],
-   "funding": "full",
-   "destination": "United States",
-   "medical": "specific",
-   "deadline": "2026-11-15",
-   "window": "Deadline 2026-11-15",
-   "summary": "Application Deadline: November 15, 2026. Applications are now open for the 2027/2028 Harvard Global Health Institute LEAD Fellowship Program. The LEAD Fellowship, a one-year fellowship designed to advance leadership skills The...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 5,
-   "source": "Opportunities for Africans",
-   "addedAt": "2026-10-09"
   },
   {
    "category": "funding",
@@ -3560,30 +3292,6 @@
    ],
    "kind": "feed",
    "score": 7,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-11-05"
-  },
-  {
-   "category": "funding",
-   "remote": false,
-   "id": "f-1b685375cda2",
-   "title": "The United Nations Population Fund (UNFPA) Tanzania Youth Advisory Panel (YAP) Membership 2027–2029: Call for...",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/11/05/the-united-nations-population-fund-unfpa-tanzania-youth-advisory-panel-yap-membership-2027-2029-call-for-applications-for-15-young-tanzanians-to-join-a-voluntary-youth-leadership-programm/",
-   "level": [
-    "fellowship"
-   ],
-   "funding": "unknown",
-   "destination": "Africa",
-   "medical": "specific",
-   "deadline": "2026-11-15",
-   "window": "Deadline 2026-11-15",
-   "summary": "The United Nations Population Fund (UNFPA) Tanzania has opened applications for its Youth Advisory Panel (YAP) Membership for the 2027–2029 term pplYouth Advisory Panel (YAP) Membership for the 2027–2029 term , inviting talented...",
-   "tags": [
-    "Check eligibility"
-   ],
-   "kind": "feed",
-   "score": 1,
    "source": "Opportunities for Youth",
    "addedAt": "2026-11-05"
   },
@@ -4369,18 +4077,18 @@
    "addedAt": "2026-12-01"
   },
   {
+   "category": "funding",
+   "remote": false,
    "id": "f-c9b1dbd631e4",
    "title": "Lund University PhD Positions in Political Science and Sustainability Science 2027 – Fully Funded 4-Year Doctoral...",
    "provider": "Listed on Opportunities for Youth",
    "url": "https://opportunitiesforyouth.org/2026/12/13/lund-university-phd-positions-in-political-science-and-sustainability-science-2027-fully-funded-4-year-doctoral-opportunities-in-sweden/",
-   "category": "funding",
    "level": [
     "masters",
     "phd"
    ],
    "funding": "full",
    "destination": "Sweden",
-   "remote": false,
    "medical": "specific",
    "deadline": "2027-02-07",
    "window": "Deadline 2027-02-07",
@@ -4392,6 +4100,33 @@
    "score": 7,
    "source": "Opportunities for Youth",
    "addedAt": "2026-12-13"
+  },
+  {
+   "category": "funding",
+   "remote": false,
+   "id": "f-ea2a31a94d4b",
+   "title": "University of Notre Dame Fully Funded PhD in Sustainable Development 2027: Full Tuition, 12-Month Stipend and Research...",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/11/05/notre-dame-funded-phd-2027/",
+   "level": [
+    "masters",
+    "phd",
+    "fellowship",
+    "research"
+   ],
+   "funding": "full",
+   "destination": "United States",
+   "medical": "specific",
+   "deadline": "2026-12-01",
+   "window": "Deadline 2026-12-01",
+   "summary": "Applications are now open for the University of Notre Dame Ph.D. in Sustainable Development for Fall 2027 , a fully funded, interdisciplinary doctoral programme designed for scholars seeking to address major global challenges...",
+   "tags": [
+    "Open to Africans"
+   ],
+   "kind": "feed",
+   "score": 4,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-11-05"
   },
   {
    "id": "f-845071d67b55",
@@ -4924,6 +4659,30 @@
    "addedAt": "2026-12-02"
   },
   {
+   "id": "f-73208e234552",
+   "title": "The University of Global Health Equity (UGHE) Mastercard Foundation Scholars Program 2028 for African healthcare...",
+   "provider": "Listed on Opportunities for Africans",
+   "url": "https://www.opportunitiesforafricans.com/the-university-of-global-health-equity-ughe-mastercard-foundation-scholars-program-2028/",
+   "category": "funding",
+   "level": [
+    "masters"
+   ],
+   "funding": "full",
+   "destination": "Varies",
+   "remote": false,
+   "medical": "specific",
+   "deadline": "2027-01-31",
+   "window": "Deadline 2027-01-31",
+   "summary": "Application Deadline: 31 January 2027, at 11:59 PM CAT. Applications are now open for the 2028 University of Global Health Equity (UGHE) Mastercard Foundation Scholars Program. The Master of Science The post The University of...",
+   "tags": [
+    "Open to Africans"
+   ],
+   "kind": "feed",
+   "score": 8,
+   "source": "Opportunities for Africans",
+   "addedAt": "2026-12-15"
+  },
+  {
    "id": "f-aa17d5d34644",
    "title": "The Queen Elizabeth Commonwealth Scholarships (QECS) 2027/2028 for Master’s degree study in a low or middle-income...",
    "provider": "Listed on Opportunities for Africans",
@@ -5166,30 +4925,6 @@
    "score": 2,
    "source": "Opportunity Desk",
    "addedAt": "2026-10-07"
-  },
-  {
-   "id": "f-fd967fe7e905",
-   "title": "30 Masters, Ph.D and Other Scholarship Opportunities Currently Open - September 16, 2026",
-   "provider": "Listed on Opportunity Desk",
-   "url": "https://opportunitydesk.org/2026/09/16/30-masters-ph-d-and-other-scholarship-opportunities-currently-open-september-16-2026/",
-   "category": "funding",
-   "level": [
-    "masters"
-   ],
-   "funding": "full",
-   "destination": "Varies",
-   "remote": false,
-   "medical": "open",
-   "deadline": null,
-   "window": "Deadline not stated in the listing. Open the link to confirm.",
-   "summary": "1. Mastercard Foundation Scholars Program at Arizona State University 2027-2028 (Fully-funded)The Mastercard Foundation Scholars Program at Arizona State University offers 30 graduate study opportunities for African students...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 3,
-   "source": "Opportunity Desk",
-   "addedAt": "2026-09-16"
   },
   {
    "id": "f-8f469dca6a35",
@@ -5753,6 +5488,60 @@
    "addedAt": "2026-12-10"
   },
   {
+   "id": "f-9cb5a6e17608",
+   "title": "2027 Dutch L’Oréal-UNESCO For Women in Science Fellowships: Research Fellowship in Amsterdam for Women Scientists with...",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/12/01/2027-dutch-loreal-unesco-for-women-in-science-fellowships-research-fellowship-in-amsterdam-for-women-scientists-with-3-10-years-of-post-phd-experience/",
+   "category": "funding",
+   "level": [
+    "masters",
+    "phd",
+    "fellowship",
+    "research"
+   ],
+   "funding": "unknown",
+   "destination": "Netherlands",
+   "remote": false,
+   "medical": "specific",
+   "deadline": "2027-03-15",
+   "window": "Deadline 2027-03-15",
+   "summary": "The 2027 Dutch L’Oréal-UNESCO For Women in Science Fellowships are offering an exciting opportunity for women researchers in the Life Sciences and Science, Technology, Engineering and Mathematics (STEM) disciplines to advance...",
+   "tags": [
+    "Check eligibility"
+   ],
+   "kind": "feed",
+   "score": 2,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-12-01"
+  },
+  {
+   "id": "f-c44ffd4a4792",
+   "title": "2027 University College Cork (UCC) Futures Scholars Programme: Fully Funded PhD Scholarships in Ireland for...",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/11/07/2027-university-college-cork-ucc-futures-scholars-programme-fully-funded-phd-scholarships-in-ireland-for-international-students-e25000-annual-stipend/",
+   "category": "funding",
+   "level": [
+    "masters",
+    "phd",
+    "fellowship",
+    "research"
+   ],
+   "funding": "full",
+   "destination": "Varies",
+   "remote": false,
+   "medical": "specific",
+   "deadline": "2026-12-11",
+   "window": "Deadline 2026-12-11",
+   "summary": "Overview of the UCC Futures Scholars Programme 2027 The UCC Futures Scholars Programme (GoI) is the flagship institutional doctoral scholarship programme of University College Cork, Ireland. Supported through the Research Ireland...",
+   "tags": [
+    "Open to Africans"
+   ],
+   "kind": "feed",
+   "score": 4,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-11-07"
+  },
+  {
    "id": "f-48677d430009",
    "title": "Fully Funded PhD Opportunities in the UK 2027: ENHANCE AI and Digital Health Fellowships and LIDo Doctoral Training...",
    "provider": "Listed on Opportunities for Youth",
@@ -6261,33 +6050,6 @@
    "addedAt": "2026-12-07"
   },
   {
-   "id": "f-ea2a31a94d4b",
-   "title": "University of Notre Dame Fully Funded PhD in Sustainable Development 2027: Full Tuition, 12-Month Stipend and Research...",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/11/05/notre-dame-funded-phd-2027/",
-   "category": "funding",
-   "level": [
-    "masters",
-    "phd",
-    "fellowship",
-    "research"
-   ],
-   "funding": "full",
-   "destination": "United States",
-   "remote": false,
-   "medical": "specific",
-   "deadline": "2026-12-01",
-   "window": "Deadline 2026-12-01",
-   "summary": "Applications are now open for the University of Notre Dame Ph.D. in Sustainable Development for Fall 2027 , a fully funded, interdisciplinary doctoral programme designed for scholars seeking to address major global challenges...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 4,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-11-05"
-  },
-  {
    "id": "f-003bace15e09",
    "title": "TechLeaders 2027: Fully Funded 7-Week Professional Exchange Programme in the USA for Emerging Technology Professionals –...",
    "provider": "Listed on Opportunities for Youth",
@@ -6384,31 +6146,29 @@
    "addedAt": "2026-12-03"
   },
   {
-   "id": "f-9cb5a6e17608",
-   "title": "2027 Dutch L’Oréal-UNESCO For Women in Science Fellowships: Research Fellowship in Amsterdam for Women Scientists with...",
+   "id": "f-94141bf0ab8c",
+   "title": "Stipendium Hungaricum Scholarship 2027/2028 in Hungary – Fully Funded Bachelor's, Master's and PhD Scholarships",
    "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/12/01/2027-dutch-loreal-unesco-for-women-in-science-fellowships-research-fellowship-in-amsterdam-for-women-scientists-with-3-10-years-of-post-phd-experience/",
+   "url": "https://opportunitiesforyouth.org/2026/12/15/stipendium-hungaricum-scholarship-2027-2028-in-hungary-fully-funded-bachelors-masters-and-phd-scholarships/",
    "category": "funding",
    "level": [
     "masters",
-    "phd",
-    "fellowship",
-    "research"
+    "phd"
    ],
-   "funding": "unknown",
-   "destination": "Netherlands",
+   "funding": "full",
+   "destination": "Varies",
    "remote": false,
    "medical": "specific",
-   "deadline": "2027-03-15",
-   "window": "Deadline 2027-03-15",
-   "summary": "The 2027 Dutch L’Oréal-UNESCO For Women in Science Fellowships are offering an exciting opportunity for women researchers in the Life Sciences and Science, Technology, Engineering and Mathematics (STEM) disciplines to advance...",
+   "deadline": "2027-01-15",
+   "window": "Deadline 2027-01-15",
+   "summary": "The Stipendium Hungaricum Scholarship Programme 2027/2028 is now accepting applications from international students who wish to pursue higher education in Hungary. This prestigious scholarship programme offers international...",
    "tags": [
     "Check eligibility"
    ],
    "kind": "feed",
-   "score": 2,
+   "score": 3,
    "source": "Opportunities for Youth",
-   "addedAt": "2026-12-01"
+   "addedAt": "2026-12-15"
   },
   {
    "id": "f-b69958a9b8af",
@@ -6674,33 +6434,6 @@
    "score": 2,
    "source": "Opportunities for Youth",
    "addedAt": "2026-11-11"
-  },
-  {
-   "id": "f-c44ffd4a4792",
-   "title": "2027 University College Cork (UCC) Futures Scholars Programme: Fully Funded PhD Scholarships in Ireland for...",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/11/07/2027-university-college-cork-ucc-futures-scholars-programme-fully-funded-phd-scholarships-in-ireland-for-international-students-e25000-annual-stipend/",
-   "category": "funding",
-   "level": [
-    "masters",
-    "phd",
-    "fellowship",
-    "research"
-   ],
-   "funding": "full",
-   "destination": "Varies",
-   "remote": false,
-   "medical": "specific",
-   "deadline": "2026-12-11",
-   "window": "Deadline 2026-12-11",
-   "summary": "Overview of the UCC Futures Scholars Programme 2027 The UCC Futures Scholars Programme (GoI) is the flagship institutional doctoral scholarship programme of University College Cork, Ireland. Supported through the Research Ireland...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 4,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-11-07"
   },
   {
    "id": "f-d77e2ca3f70b",
