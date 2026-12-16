@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generatedAt": "2026-12-16T08:38:24.523Z",
-  "total": 262,
+  "generatedAt": "2026-12-16T21:10:09.372Z",
+  "total": 265,
   "curated": 40,
   "sources": [
    {
@@ -14,16 +14,16 @@
    {
     "name": "Opportunity Desk",
     "ok": true,
-    "scanned": 460,
+    "scanned": 470,
     "matched": 43,
-    "failed": 2
+    "failed": 1
    },
    {
     "name": "Opportunities for Youth",
     "ok": true,
-    "scanned": 289,
-    "matched": 115,
-    "failed": 9
+    "scanned": 349,
+    "matched": 135,
+    "failed": 3
    },
    {
     "name": "Funds for NGOs",
@@ -58,8 +58,8 @@
    "kind": "curated",
    "source": "Official page",
    "addedAt": "2026-10-03",
-   "linkStatus": "ok",
-   "checkedAt": "2026-12-16T08:34:47.846Z"
+   "linkStatus": "unreachable",
+   "checkedAt": "2026-12-16T21:04:44.143Z"
   },
   {
    "id": "commonwealth-masters",
@@ -84,7 +84,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-16T08:34:47.846Z"
+   "checkedAt": "2026-12-16T21:04:44.143Z"
   },
   {
    "id": "commonwealth-phd",
@@ -109,7 +109,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-16T08:34:47.846Z"
+   "checkedAt": "2026-12-16T21:04:44.143Z"
   },
   {
    "id": "mastercard-foundation-scholars",
@@ -135,7 +135,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-16T08:34:47.846Z"
+   "checkedAt": "2026-12-16T21:04:44.143Z"
   },
   {
    "id": "daad-epos",
@@ -161,7 +161,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-16T08:34:47.846Z"
+   "checkedAt": "2026-12-16T21:04:44.143Z"
   },
   {
    "id": "fulbright-foreign-student",
@@ -187,7 +187,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-16T08:34:47.846Z"
+   "checkedAt": "2026-12-16T21:04:44.143Z"
   },
   {
    "id": "gates-cambridge",
@@ -213,7 +213,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-16T08:34:47.846Z"
+   "checkedAt": "2026-12-16T21:04:44.143Z"
   },
   {
    "id": "clarendon-oxford",
@@ -239,7 +239,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-16T08:34:47.846Z"
+   "checkedAt": "2026-12-16T21:04:44.143Z"
   },
   {
    "id": "rotary-peace",
@@ -265,7 +265,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-16T08:34:47.846Z"
+   "checkedAt": "2026-12-16T21:04:44.143Z"
   },
   {
    "id": "jjwbgsp",
@@ -290,7 +290,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-16T08:34:47.846Z"
+   "checkedAt": "2026-12-16T21:04:44.143Z"
   },
   {
    "id": "si-global-professionals",
@@ -316,7 +316,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-16T08:34:47.846Z"
+   "checkedAt": "2026-12-16T21:04:44.143Z"
   },
   {
    "id": "australia-awards-africa",
@@ -341,7 +341,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-12-16T08:34:47.846Z"
+   "checkedAt": "2026-12-16T21:04:44.143Z"
   },
   {
    "id": "erasmus-mundus",
@@ -366,7 +366,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-16T08:34:47.846Z"
+   "checkedAt": "2026-12-16T21:04:44.143Z"
   },
   {
    "id": "turkiye-burslari",
@@ -392,7 +392,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-16T08:34:47.846Z"
+   "checkedAt": "2026-12-16T21:04:44.143Z"
   },
   {
    "id": "csc-china",
@@ -418,7 +418,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-16T08:34:47.846Z"
+   "checkedAt": "2026-12-16T21:04:44.143Z"
   },
   {
    "id": "mandela-rhodes",
@@ -444,7 +444,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-16T08:34:47.846Z"
+   "checkedAt": "2026-12-16T21:04:44.143Z"
   },
   {
    "id": "lstm-nigeria",
@@ -470,7 +470,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-16T08:34:47.846Z"
+   "checkedAt": "2026-12-16T21:04:44.143Z"
   },
   {
    "id": "edctp-fellowships",
@@ -497,7 +497,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-16T08:34:47.846Z"
+   "checkedAt": "2026-12-16T21:04:44.143Z"
   },
   {
    "id": "fleming-fellowship",
@@ -523,7 +523,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-16T08:34:47.846Z"
+   "checkedAt": "2026-12-16T21:04:44.143Z"
   },
   {
    "id": "tdr-training",
@@ -550,7 +550,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-16T08:34:47.846Z"
+   "checkedAt": "2026-12-16T21:04:44.143Z"
   },
   {
    "id": "nlng-postgrad",
@@ -575,7 +575,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-12-16T08:34:47.846Z"
+   "checkedAt": "2026-12-16T21:04:44.143Z"
   },
   {
    "id": "tetfund-postgrad",
@@ -601,7 +601,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-16T08:34:47.846Z"
+   "checkedAt": "2026-12-16T21:04:44.143Z"
   },
   {
    "deadline": null,
@@ -625,7 +625,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-12-16T08:34:47.846Z"
+   "checkedAt": "2026-12-16T21:04:44.143Z"
   },
   {
    "deadline": null,
@@ -649,7 +649,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-16T08:34:47.846Z"
+   "checkedAt": "2026-12-16T21:04:44.143Z"
   },
   {
    "deadline": null,
@@ -673,7 +673,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-16T08:34:47.846Z"
+   "checkedAt": "2026-12-16T21:04:44.143Z"
   },
   {
    "deadline": null,
@@ -697,7 +697,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-16T08:34:47.846Z"
+   "checkedAt": "2026-12-16T21:04:44.143Z"
   },
   {
    "deadline": null,
@@ -721,7 +721,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-16T08:34:47.846Z"
+   "checkedAt": "2026-12-16T21:04:44.143Z"
   },
   {
    "deadline": null,
@@ -745,7 +745,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-16T08:34:47.846Z"
+   "checkedAt": "2026-12-16T21:04:44.143Z"
   },
   {
    "deadline": null,
@@ -771,7 +771,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-16T08:34:47.846Z"
+   "checkedAt": "2026-12-16T21:04:44.143Z"
   },
   {
    "deadline": null,
@@ -794,7 +794,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-16T08:34:47.846Z"
+   "checkedAt": "2026-12-16T21:04:44.143Z"
   },
   {
    "deadline": null,
@@ -818,7 +818,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-16T08:34:47.846Z"
+   "checkedAt": "2026-12-16T21:04:44.143Z"
   },
   {
    "deadline": null,
@@ -841,7 +841,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-12-16T08:34:47.846Z"
+   "checkedAt": "2026-12-16T21:04:44.143Z"
   },
   {
    "deadline": null,
@@ -865,7 +865,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-16T08:34:47.846Z"
+   "checkedAt": "2026-12-16T21:04:44.143Z"
   },
   {
    "deadline": null,
@@ -889,7 +889,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-16T08:34:47.846Z"
+   "checkedAt": "2026-12-16T21:04:44.143Z"
   },
   {
    "deadline": null,
@@ -913,7 +913,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-16T08:34:47.846Z"
+   "checkedAt": "2026-12-16T21:04:44.143Z"
   },
   {
    "deadline": null,
@@ -937,7 +937,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-16T08:34:47.846Z"
+   "checkedAt": "2026-12-16T21:04:44.143Z"
   },
   {
    "deadline": null,
@@ -961,7 +961,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-16T08:34:47.846Z"
+   "checkedAt": "2026-12-16T21:04:44.143Z"
   },
   {
    "deadline": null,
@@ -985,7 +985,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-16T08:34:47.846Z"
+   "checkedAt": "2026-12-16T21:04:44.143Z"
   },
   {
    "deadline": null,
@@ -1009,7 +1009,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-16T08:34:47.846Z"
+   "checkedAt": "2026-12-16T21:04:44.143Z"
   },
   {
    "deadline": null,
@@ -1033,7 +1033,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-16T08:34:47.846Z"
+   "checkedAt": "2026-12-16T21:04:44.143Z"
   },
   {
    "category": "funding",
@@ -4057,104 +4057,6 @@
   {
    "category": "funding",
    "remote": false,
-   "id": "f-04c444517ee1",
-   "title": "American University of Beirut (AUB) Online Graduate Scholarships 2027–2028: Fully Funded Online Master’s Degrees for...",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/12/08/american-university-of-beirut-aub-online-graduate-scholarships-2027-2028-fully-funded-online-masters-degrees-for-african-students/",
-   "level": [
-    "masters"
-   ],
-   "funding": "full",
-   "destination": "United States",
-   "medical": "specific",
-   "deadline": "2027-05-17",
-   "window": "Deadline 2027-05-17",
-   "summary": "The American University of Beirut (AUB) Online Graduate Scholarship Programme for the 2027–2028 academic year , is officially opened and is offering full scholarships to eligible African students seeking to pursue online master's...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 4,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-12-08"
-  },
-  {
-   "category": "funding",
-   "remote": false,
-   "id": "f-2b6eee4f5650",
-   "title": "DAAD In-Country/In-Region Scholarships 2027 for Sub-Saharan Africa Master’s and PhD Funding, Monthly Stipends and Study...",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/12/07/daad-in-country-in-region-scholarships-2027-for-sub-saharan-africa-masters-and-phd-funding-monthly-stipends-and-study-opportunities/",
-   "level": [
-    "masters",
-    "phd"
-   ],
-   "funding": "unknown",
-   "destination": "Germany",
-   "medical": "specific",
-   "deadline": "2026-12-21",
-   "window": "Deadline 2026-12-21",
-   "summary": "The German Academic Exchange Service (DAAD) is offering scholarship opportunities through its In-Country/In-Region Scholarship Programme for Sub-Saharan Africa , supporting talented graduates and postgraduate students who wish to...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 6,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-12-07"
-  },
-  {
-   "category": "funding",
-   "remote": false,
-   "id": "f-803f336e8e65",
-   "title": "Bloomberg Philanthropies Scholarship 2027/28 at LSE: Fully Funded Executive MSc in Cities for Public Sector...",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/12/06/bloomberg-philanthropies-scholarship-2027-28-at-lse-fully-funded-executive-msc-in-cities-for-public-sector-professionals-open-to-all-nationalities/",
-   "level": [
-    "masters",
-    "fellowship"
-   ],
-   "funding": "full",
-   "destination": "United Kingdom",
-   "medical": "open",
-   "deadline": "2027-03-24",
-   "window": "Deadline 2027-03-24",
-   "summary": "Experienced public sector professionals seeking to strengthen their leadership skills, improve public services and drive meaningful change in cities and communities can apply for the Bloomberg Philanthropies Scholarship for Public...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 3,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-12-06"
-  },
-  {
-   "category": "funding",
-   "remote": false,
-   "id": "f-6ca6e3d23316",
-   "title": "Intra-Africa Academic Mobility Scheme 2026: €24.75 Million EU Funding Call for African Universities and Higher Education...",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/12/01/intra-africa-academic-mobility-scheme-2026-e24-75-million-eu-funding-call-for-african-universities-and-higher-education-partnerships/",
-   "level": [
-    "masters"
-   ],
-   "funding": "unknown",
-   "destination": "Varies",
-   "medical": "open",
-   "deadline": "2027-02-02",
-   "window": "Deadline 2027-02-02",
-   "summary": "The European Union’s Intra-Africa Academic Mobility Scheme is a major initiative designed to strengthen higher education, skills development and academic cooperation across the African continent. Under the 2026 call for proposals...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 2,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-12-01"
-  },
-  {
-   "category": "funding",
-   "remote": false,
    "id": "f-aeee505f56d9",
    "title": "Google Student Researcher Program 2027: PhD Research Opportunity in the USA with Compensation of $118,000–$157,000",
    "provider": "Listed on Opportunities for Youth",
@@ -4175,31 +4077,6 @@
    "score": 2,
    "source": "Opportunities for Youth",
    "addedAt": "2026-12-06"
-  },
-  {
-   "category": "funding",
-   "remote": false,
-   "id": "f-ff37e459639a",
-   "title": "University of Bonn STIBET Degree Completion Scholarship 2027 for International Students in Germany",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/12/08/university-of-bonn-stibet-degree-completion-scholarship-2027-for-international-students-in-germany/",
-   "level": [
-    "masters",
-    "phd"
-   ],
-   "funding": "full",
-   "destination": "Germany",
-   "medical": "specific",
-   "deadline": "2027-01-31",
-   "window": "Deadline 2027-01-31",
-   "summary": "International students pursuing undergraduate or postgraduate degrees at the University of Bonn in Germany have an opportunity to apply for the STIBET Degree Completion Scholarship , a financial support programme designed to help...",
-   "tags": [
-    "Check eligibility"
-   ],
-   "kind": "feed",
-   "score": 3,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-12-08"
   },
   {
    "category": "funding",
@@ -4231,76 +4108,48 @@
   {
    "category": "funding",
    "remote": false,
-   "id": "f-21daaac29650",
-   "title": "University of Nebraska at Omaha PhD in Public Administration 2027: Admission Requirements, Fully Funded Graduate...",
+   "id": "f-59c0919e1852",
+   "title": "Erasmus Mundus Joint Master in Marine Biotechnology 2027/2028: Scholarships, Tuition Waivers and International Study...",
    "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/11/04/university-of-nebraska-at-omaha-phd-in-public-administration-2027-admission-requirements-fully-funded-graduate-assistantships-scholarships-and-application-deadlines/",
+   "url": "https://opportunitiesforyouth.org/2026/11/26/erasmus-mundus-joint-master-in-marine-biotechnology-2027-2028-scholarships-tuition-waivers-and-international-study-opportunities/",
    "level": [
-    "masters",
-    "phd",
-    "fellowship"
+    "masters"
    ],
    "funding": "full",
    "destination": "Varies",
    "medical": "specific",
-   "deadline": null,
-   "window": "Deadline not stated in the listing. Open the link to confirm.",
-   "summary": "The University of Nebraska at Omaha (UNO) invites prospective doctoral students to explore its Doctor of Philosophy (PhD) in Public Administration programme through the School of Public Administration. The programme is designed...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 7,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-11-04"
-  },
-  {
-   "category": "funding",
-   "remote": false,
-   "id": "f-abd408372164",
-   "title": "SMART Scholarship-for-Service Program 2027: Fully Funded STEM Scholarships in the USA with Annual Stipends of Up to...",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/10/26/smart-scholarship-for-service-program-2027/",
-   "level": [
-    "masters",
-    "phd",
-    "fellowship"
-   ],
-   "funding": "full",
-   "destination": "United States",
-   "medical": "specific",
-   "deadline": null,
-   "window": "Deadline not stated in the listing. Open the link to confirm.",
-   "summary": "The SMART Scholarship-for-Service Program offers a significant opportunity for students pursuing science, technology, engineering, and mathematics (STEM) degrees to receive fully funded education at accredited colleges and...",
+   "deadline": "2027-01-31",
+   "window": "Deadline 2027-01-31",
+   "summary": "The Joint Master Programme in Marine Biotechnology (JMPMB) is an international postgraduate study opportunity designed for graduates who want to develop advanced knowledge and professional skills in marine biotechnology, also...",
    "tags": [
     "Check eligibility"
    ],
    "kind": "feed",
    "score": 3,
    "source": "Opportunities for Youth",
-   "addedAt": "2026-10-26"
+   "addedAt": "2026-11-26"
   },
   {
-   "category": "training",
+   "category": "research",
    "remote": true,
-   "id": "f-46f93d6ab7dc",
-   "title": "WHO Europe Summer School 2027 in France: Free Public Health Training on Systems Thinking, NCD Prevention and Healthy...",
+   "id": "f-9354ecb2b33c",
+   "title": "WHO Call for Early-Career Professionals in Sexual and Reproductive Health and Rights 2026: Opportunity for Young...",
    "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/10/23/who-europe-summer-school-2027-in-france-free-public-health-training-on-systems-thinking-ncd-prevention-and-healthy-ageing/",
+   "url": "https://opportunitiesforyouth.org/2026/12/03/who-call-for-early-career-professionals-in-sexual-and-reproductive-health-and-rights-2026-opportunity-for-young-professionals-aged-18-30-to-join-hrp-advisory-bodies/",
    "level": [],
-   "funding": "full",
+   "funding": "unknown",
    "destination": "Remote",
    "medical": "specific",
-   "deadline": "2026-11-23",
-   "window": "Deadline 2026-11-23",
-   "summary": "The World Health Organization (WHO) Regional Office for Europe is inviting applications for its 2027 Summer School on Systems Thinking and Innovation for the Prevention of Noncommunicable Diseases and a Healthy Ageing Population...",
+   "deadline": "2026-12-08",
+   "window": "Deadline 2026-12-08",
+   "summary": "The World Health Organization (WHO), through the UNDP/UNFPA/UNICEF/WHO/World Bank Special Programme of Research, Development and Research Training in Human Reproduction (HRP), has announced a new opportunity for early-career...",
    "tags": [
     "Open to Africans"
    ],
    "kind": "feed",
    "score": 6,
    "source": "Opportunities for Youth",
-   "addedAt": "2026-10-23"
+   "addedAt": "2026-12-03"
   },
   {
    "id": "f-30c238f77b33",
@@ -5244,31 +5093,6 @@
    "addedAt": "2026-11-11"
   },
   {
-   "id": "f-94141bf0ab8c",
-   "title": "Stipendium Hungaricum Scholarship 2027/2028 in Hungary – Fully Funded Bachelor's, Master's and PhD Scholarships",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/12/15/stipendium-hungaricum-scholarship-2027-2028-in-hungary-fully-funded-bachelors-masters-and-phd-scholarships/",
-   "category": "funding",
-   "level": [
-    "masters",
-    "phd"
-   ],
-   "funding": "full",
-   "destination": "Varies",
-   "remote": false,
-   "medical": "specific",
-   "deadline": "2027-01-15",
-   "window": "Deadline 2027-01-15",
-   "summary": "The Stipendium Hungaricum Scholarship Programme 2027/2028 is now accepting applications from international students who wish to pursue higher education in Hungary. This prestigious scholarship programme offers international...",
-   "tags": [
-    "Check eligibility"
-   ],
-   "kind": "feed",
-   "score": 3,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-12-15"
-  },
-  {
    "id": "f-2f1f5b9ceec9",
    "title": "U.S. Department of State Foreign Service Consular Fellows Program 2027: Apply for Overseas Diplomatic Roles",
    "provider": "Listed on Opportunities for Youth",
@@ -5318,56 +5142,52 @@
    "addedAt": "2026-12-09"
   },
   {
-   "id": "f-adbfee004245",
-   "title": "University of Galway Government of Ireland PhD Scholarships 2027: Fully Funded Doctoral Scholarships in Ireland with...",
+   "id": "f-ff9a2169b70f",
+   "title": "ViiV Healthcare Positive Action Fund 2027: Momentum Paediatrics Grants of Up to £300,000 for Community-Based HIV...",
    "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/12/07/university-of-galway-government-of-ireland-phd-scholarships-2027-fully-funded-doctoral-scholarships-in-ireland-with-e25000-annual-stipend-full-tuition-fee-waiver-and-research-funding/",
+   "url": "https://opportunitiesforyouth.org/2026/12/10/viiv-healthcare-positive-action-fund-2027-momentum-paediatrics-grants-of-up-to-300000-for-community-based-hiv-programmes-in-africa/",
    "category": "funding",
    "level": [
-    "masters",
-    "phd",
-    "fellowship",
-    "research"
+    "masters"
    ],
-   "funding": "full",
-   "destination": "Varies",
+   "funding": "unknown",
+   "destination": "South Africa",
    "remote": false,
    "medical": "specific",
-   "deadline": "2026-12-02",
-   "window": "Deadline 2026-12-02",
-   "summary": "The University of Galway Government of Ireland Scholarships 2027 offer an exceptional opportunity for outstanding domestic and international graduates to pursue a fully funded PhD in Ireland. Funded through the Research Ireland...",
-   "tags": [
-    "Check eligibility"
-   ],
-   "kind": "feed",
-   "score": 7,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-12-07"
-  },
-  {
-   "id": "f-36a8d8772e7d",
-   "title": "University of Chinese Academy of Sciences (UCAS) Scholarships 2027 in China – Fully Funded Master’s and PhD Scholarships...",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/12/07/university-of-chinese-academy-of-sciences-ucas-scholarships-2027-in-china-fully-funded-masters-and-phd-scholarships-for-international-students/",
-   "category": "funding",
-   "level": [
-    "masters",
-    "phd"
-   ],
-   "funding": "full",
-   "destination": "China",
-   "remote": false,
-   "medical": "specific",
-   "deadline": "2027-04-15",
-   "window": "Deadline 2027-04-15",
-   "summary": "International students seeking fully funded postgraduate study opportunities in China can now explore the University of Chinese Academy of Sciences (UCAS) Scholarships 2027 . The university is accepting applications for its 2027...",
+   "deadline": "2026-12-24",
+   "window": "Deadline 2026-12-24",
+   "summary": "The ViiV Healthcare Positive Action Fund 2027 Momentum Paediatrics Call for Proposals is inviting eligible non-governmental and community-based organisations to apply for funding to scale up proven community-led approaches that...",
    "tags": [
     "Open to Africans"
    ],
    "kind": "feed",
-   "score": 3,
+   "score": 7,
    "source": "Opportunities for Youth",
-   "addedAt": "2026-12-07"
+   "addedAt": "2026-12-10"
+  },
+  {
+   "id": "f-c6cc8a17ebf7",
+   "title": "Pfizer 2027 Degree Apprenticeships in the UK: Earn £21,200 Annually While Studying for a Fully Funded Degree –...",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/12/10/pfizer-2027-degree-apprenticeships-in-the-uk-earn-21200-annually-while-studying-for-a-fully-funded-degree-applications-now-open/",
+   "category": "funding",
+   "level": [
+    "masters"
+   ],
+   "funding": "full",
+   "destination": "United Kingdom",
+   "remote": false,
+   "medical": "specific",
+   "deadline": "2027-02-26",
+   "window": "Deadline 2027-02-26",
+   "summary": "Pfizer , one of the world's leading biopharmaceutica companies, is offering exciting degree apprenticeship opportunities in the United Kingdom for 2027. The programme provides aspiring professionals with an opportunity to earn a...",
+   "tags": [
+    "Open to Africans"
+   ],
+   "kind": "feed",
+   "score": 4,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-12-10"
   },
   {
    "id": "f-0db2b9297e92",
@@ -5386,79 +5206,6 @@
    "deadline": "2027-01-15",
    "window": "Deadline 2027-01-15",
    "summary": "The Nippon Foundation Central Asia-Japan Human Resource Development Project (NipCA Project) at the University of Tsukuba, Japan, is inviting applications for its 2027 NipCA Fellowship Programs. These competitive fellowship...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 6,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-11-25"
-  },
-  {
-   "id": "f-d77e2ca3f70b",
-   "title": "VBC Summer School 2027 in Vienna, Austria: Fully Funded 9-Week and 3-Month Research Programs for Bachelor’s and Master’s...",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/11/20/vbc-summer-school-2027-in-vienna-austria-fully-funded-9-week-and-3-month-research-programs-for-bachelors-and-masters-students/",
-   "category": "funding",
-   "level": [
-    "masters",
-    "phd"
-   ],
-   "funding": "full",
-   "destination": "Varies",
-   "remote": false,
-   "medical": "specific",
-   "deadline": "2027-01-11",
-   "window": "Deadline 2027-01-11",
-   "summary": "The Vienna BioCenter (VBC) Summer School 2027 is now accepting applications from Bachelor’s and Master’s students interested in gaining hands-on research experience in a leading European life-sciences research environment. The...",
-   "tags": [
-    "Check eligibility"
-   ],
-   "kind": "feed",
-   "score": 3,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-11-20"
-  },
-  {
-   "id": "f-5be69728a62c",
-   "title": "Fully Funded PhD in Education at Queen’s University, Canada 2027: Receive at Least CAD $100,000 in Doctoral Funding",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/12/10/fully-funded-phd-in-education-at-queens-university-canada-2027-receive-at-least-cad-100000-in-doctoral-funding/",
-   "category": "funding",
-   "level": [
-    "masters",
-    "phd",
-    "fellowship"
-   ],
-   "funding": "full",
-   "destination": "Canada",
-   "remote": false,
-   "medical": "specific",
-   "deadline": "2027-01-15",
-   "window": "Deadline 2027-01-15",
-   "summary": "Queen’s University in Canada is inviting applications for its 2027 PhD in Education programme , offering eligible doctoral students a guaranteed minimum funding package of CAD $100,000 over four years . This opportunity is open to...",
-   "tags": [
-    "Check eligibility"
-   ],
-   "kind": "feed",
-   "score": 7,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-12-10"
-  },
-  {
-   "id": "f-512543da5ac4",
-   "title": "WHO Academy Offers 400+ Free Online Courses for Health Workers Worldwide in More Than 20 Languages",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/11/25/who-academy-offers-400-free-online-courses-for-health-workers-worldwide-in-more-than-20-languages/",
-   "category": "training",
-   "level": [],
-   "funding": "unknown",
-   "destination": "Remote",
-   "remote": true,
-   "medical": "specific",
-   "deadline": null,
-   "window": "Deadline not stated in the listing. Open the link to confirm.",
-   "summary": "Introduction Health professionals and healthcare workers around the world now have an opportunity to strengthen their professional knowledge, improve their skills, and access quality learning resources through the World Health...",
    "tags": [
     "Open to Africans"
    ],
@@ -5589,6 +5336,104 @@
    "addedAt": "2026-08-27"
   },
   {
+   "id": "f-04c444517ee1",
+   "title": "American University of Beirut (AUB) Online Graduate Scholarships 2027–2028: Fully Funded Online Master’s Degrees for...",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/12/08/american-university-of-beirut-aub-online-graduate-scholarships-2027-2028-fully-funded-online-masters-degrees-for-african-students/",
+   "category": "funding",
+   "level": [
+    "masters"
+   ],
+   "funding": "full",
+   "destination": "United States",
+   "remote": false,
+   "medical": "specific",
+   "deadline": "2027-05-17",
+   "window": "Deadline 2027-05-17",
+   "summary": "The American University of Beirut (AUB) Online Graduate Scholarship Programme for the 2027–2028 academic year , is officially opened and is offering full scholarships to eligible African students seeking to pursue online master's...",
+   "tags": [
+    "Open to Africans"
+   ],
+   "kind": "feed",
+   "score": 4,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-12-08"
+  },
+  {
+   "id": "f-2b6eee4f5650",
+   "title": "DAAD In-Country/In-Region Scholarships 2027 for Sub-Saharan Africa Master’s and PhD Funding, Monthly Stipends and Study...",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/12/07/daad-in-country-in-region-scholarships-2027-for-sub-saharan-africa-masters-and-phd-funding-monthly-stipends-and-study-opportunities/",
+   "category": "funding",
+   "level": [
+    "masters",
+    "phd"
+   ],
+   "funding": "unknown",
+   "destination": "Germany",
+   "remote": false,
+   "medical": "specific",
+   "deadline": "2026-12-21",
+   "window": "Deadline 2026-12-21",
+   "summary": "The German Academic Exchange Service (DAAD) is offering scholarship opportunities through its In-Country/In-Region Scholarship Programme for Sub-Saharan Africa , supporting talented graduates and postgraduate students who wish to...",
+   "tags": [
+    "Open to Africans"
+   ],
+   "kind": "feed",
+   "score": 6,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-12-07"
+  },
+  {
+   "id": "f-803f336e8e65",
+   "title": "Bloomberg Philanthropies Scholarship 2027/28 at LSE: Fully Funded Executive MSc in Cities for Public Sector...",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/12/06/bloomberg-philanthropies-scholarship-2027-28-at-lse-fully-funded-executive-msc-in-cities-for-public-sector-professionals-open-to-all-nationalities/",
+   "category": "funding",
+   "level": [
+    "masters",
+    "fellowship"
+   ],
+   "funding": "full",
+   "destination": "United Kingdom",
+   "remote": false,
+   "medical": "open",
+   "deadline": "2027-03-24",
+   "window": "Deadline 2027-03-24",
+   "summary": "Experienced public sector professionals seeking to strengthen their leadership skills, improve public services and drive meaningful change in cities and communities can apply for the Bloomberg Philanthropies Scholarship for Public...",
+   "tags": [
+    "Open to Africans"
+   ],
+   "kind": "feed",
+   "score": 3,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-12-06"
+  },
+  {
+   "id": "f-6ca6e3d23316",
+   "title": "Intra-Africa Academic Mobility Scheme 2026: €24.75 Million EU Funding Call for African Universities and Higher Education...",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/12/01/intra-africa-academic-mobility-scheme-2026-e24-75-million-eu-funding-call-for-african-universities-and-higher-education-partnerships/",
+   "category": "funding",
+   "level": [
+    "masters"
+   ],
+   "funding": "unknown",
+   "destination": "Varies",
+   "remote": false,
+   "medical": "open",
+   "deadline": "2027-02-02",
+   "window": "Deadline 2027-02-02",
+   "summary": "The European Union’s Intra-Africa Academic Mobility Scheme is a major initiative designed to strengthen higher education, skills development and academic cooperation across the African continent. Under the 2026 call for proposals...",
+   "tags": [
+    "Open to Africans"
+   ],
+   "kind": "feed",
+   "score": 2,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-12-01"
+  },
+  {
    "id": "f-e6dacff4fb4a",
    "title": "Oxford University Announces Fully Funded PhD Scholarship in Global Governance and Human Security for 2027/2028 – Covers...",
    "provider": "Listed on Opportunities for Youth",
@@ -5665,122 +5510,54 @@
    "addedAt": "2026-11-25"
   },
   {
-   "id": "f-d69de68c9048",
-   "title": "UNCCD Land Heroes 2027–2028: Global Call for Applications – USD 1,000 Grant, International Recognition and Leadership...",
+   "id": "f-a941c48e5028",
+   "title": "Austrian Development Agency (ADA) 2027 Grant Funding: €9 Million Available for Development Projects in Armenia...",
    "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/12/11/unccd-land-heroes-2027-2028-global-call-for-applications-usd-1000-grant-international-recognition-and-leadership-opportunities-for-young-people/",
+   "url": "https://opportunitiesforyouth.org/2026/12/16/austrian-development-agency-ada-2027-grant-funding-e9-million-available-for-development-projects-in-armenia-ethiopia-uganda-and-sub-saharan-africa/",
    "category": "funding",
    "level": [
     "masters"
+   ],
+   "funding": "unknown",
+   "destination": "Africa",
+   "remote": false,
+   "medical": "open",
+   "deadline": "2027-03-01",
+   "window": "Deadline 2027-03-01",
+   "summary": "The Austrian Development Agency (ADA) has announced a major 2027 Call for Proposals for the Implementation of Country and Regional Strategies , inviting eligible organisations to submit grant applications for development projects...",
+   "tags": [
+    "Open to Africans"
+   ],
+   "kind": "feed",
+   "score": 2,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-12-16"
+  },
+  {
+   "id": "f-619d5d0e2ed9",
+   "title": "OpenAlex Global Health Research Funding Opportunity 2027: Earn $25,000 USD to Conduct a Worldwide Health Research...",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/12/16/openalex-global-health-research-funding-opportunity-2027-earn-25000-usd-to-conduct-a-worldwide-health-research-funding-study/",
+   "category": "funding",
+   "level": [
+    "masters",
+    "phd",
+    "research"
    ],
    "funding": "unknown",
    "destination": "Varies",
    "remote": false,
-   "medical": "open",
-   "deadline": "2027-01-15",
-   "window": "Deadline 2027-01-15",
-   "summary": "The United Nations Convention to Combat Desertification (UNCCD) has announced a global call for applications for its UNCCD Land Heroes Initiative 2027–2028 , inviting young environmental leaders, individuals and youth-focused...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 5,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-12-11"
-  },
-  {
-   "id": "f-ff9a2169b70f",
-   "title": "ViiV Healthcare Positive Action Fund 2027: Momentum Paediatrics Grants of Up to £300,000 for Community-Based HIV...",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/12/10/viiv-healthcare-positive-action-fund-2027-momentum-paediatrics-grants-of-up-to-300000-for-community-based-hiv-programmes-in-africa/",
-   "category": "funding",
-   "level": [
-    "masters"
-   ],
-   "funding": "unknown",
-   "destination": "South Africa",
-   "remote": false,
    "medical": "specific",
-   "deadline": "2026-12-24",
-   "window": "Deadline 2026-12-24",
-   "summary": "The ViiV Healthcare Positive Action Fund 2027 Momentum Paediatrics Call for Proposals is inviting eligible non-governmental and community-based organisations to apply for funding to scale up proven community-led approaches that...",
+   "deadline": "2027-01-08",
+   "window": "Deadline 2027-01-08",
+   "summary": "Are you a master's student, PhD candidate, doctoral researcher, or graduate student interested in health research, data analysis, public health, research funding, or global development? Are you looking for an international...",
    "tags": [
     "Open to Africans"
    ],
    "kind": "feed",
    "score": 7,
    "source": "Opportunities for Youth",
-   "addedAt": "2026-12-10"
-  },
-  {
-   "id": "f-003bace15e09",
-   "title": "TechLeaders 2027: Fully Funded 7-Week Professional Exchange Programme in the USA for Emerging Technology Professionals –...",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/12/10/techleaders-2027-fully-funded-7-week-professional-exchange-programme-in-the-usa-for-emerging-technology-professionals-applications-now-open/",
-   "category": "funding",
-   "level": [
-    "masters"
-   ],
-   "funding": "full",
-   "destination": "United States",
-   "remote": false,
-   "medical": "specific",
-   "deadline": "2027-02-02",
-   "window": "Deadline 2027-02-02",
-   "summary": "Technology professionals looking to strengthen their expertise, develop leadership skills and build international professional networks have an exciting opportunity through the TechLeaders: Critical Emerging Technologies Exchange...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 7,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-12-10"
-  },
-  {
-   "id": "f-c6cc8a17ebf7",
-   "title": "Pfizer 2027 Degree Apprenticeships in the UK: Earn £21,200 Annually While Studying for a Fully Funded Degree –...",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/12/10/pfizer-2027-degree-apprenticeships-in-the-uk-earn-21200-annually-while-studying-for-a-fully-funded-degree-applications-now-open/",
-   "category": "funding",
-   "level": [
-    "masters"
-   ],
-   "funding": "full",
-   "destination": "United Kingdom",
-   "remote": false,
-   "medical": "specific",
-   "deadline": "2027-02-26",
-   "window": "Deadline 2027-02-26",
-   "summary": "Pfizer , one of the world's leading biopharmaceutica companies, is offering exciting degree apprenticeship opportunities in the United Kingdom for 2027. The programme provides aspiring professionals with an opportunity to earn a...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 4,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-12-10"
-  },
-  {
-   "id": "f-b69958a9b8af",
-   "title": "Free WHO Academy Online Course on Primary Health Care 2029: Enrol in the Short Course and Earn a WHO Award of Completion",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/12/11/free-who-academy-online-course-on-primary-health-care-2029-enrol-in-the-short-course-and-earn-a-who-award-of-completion/",
-   "category": "training",
-   "level": [],
-   "funding": "unknown",
-   "destination": "Remote",
-   "remote": true,
-   "medical": "specific",
-   "deadline": "2029-04-14",
-   "window": "Deadline 2029-04-14",
-   "summary": "The World Health Organization (WHO), through its WHO Academy, is offering an online learning opportunity titled The Primary Health Care Approach: A Short Course . This course is designed to equip health professionals, health...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 6,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-12-11"
+   "addedAt": "2026-12-16"
   },
   {
    "id": "f-9cb5a6e17608",
@@ -5861,99 +5638,28 @@
    "addedAt": "2026-10-30"
   },
   {
-   "id": "f-01c254e9e0d1",
-   "title": "Free IOM Online Courses with Certificates 2026: Explore Migration, Human Rights, Climate Change, Public Health and...",
+   "id": "f-e81f4dbd7d1f",
+   "title": "CERN Opportunities 2027-2 in Switzerland: Earn Up to CHF 3,907 Monthly Through Fully Funded Technical, Administrative...",
    "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/12/08/free-iom-online-courses-with-certificates-2026-explore-migration-human-rights-climate-change-public-health-and-global-development-training/",
-   "category": "training",
-   "level": [],
-   "funding": "unknown",
-   "destination": "Remote",
-   "remote": true,
-   "medical": "specific",
-   "deadline": null,
-   "window": "Deadline not stated in the listing. Open the link to confirm.",
-   "summary": "Are you looking for free online courses with certificates that can strengthen your professional knowledge, improve your career prospects and expand your understanding of global development issues? The International Organization...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 6,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-12-08"
-  },
-  {
-   "id": "f-59c0919e1852",
-   "title": "Erasmus Mundus Joint Master in Marine Biotechnology 2027/2028: Scholarships, Tuition Waivers and International Study...",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/11/26/erasmus-mundus-joint-master-in-marine-biotechnology-2027-2028-scholarships-tuition-waivers-and-international-study-opportunities/",
+   "url": "https://opportunitiesforyouth.org/2026/12/16/cern-opportunities-2027-2-in-switzerland-earn-up-to-chf-3907-monthly-through-fully-funded-technical-administrative-and-doctoral-student-programmes/",
    "category": "funding",
    "level": [
-    "masters"
+    "phd"
    ],
    "funding": "full",
-   "destination": "Varies",
-   "remote": false,
-   "medical": "specific",
-   "deadline": "2027-01-31",
-   "window": "Deadline 2027-01-31",
-   "summary": "The Joint Master Programme in Marine Biotechnology (JMPMB) is an international postgraduate study opportunity designed for graduates who want to develop advanced knowledge and professional skills in marine biotechnology, also...",
-   "tags": [
-    "Check eligibility"
-   ],
-   "kind": "feed",
-   "score": 3,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-11-26"
-  },
-  {
-   "id": "f-a8a7a67caf83",
-   "title": "NSF AccelPhD Funding Opportunity 2027: Up to $6 Million in Grants to Transform STEM Education Through Accelerated...",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/12/10/nsf-accelphd-funding-opportunity-2027-up-to-6-million-in-grants-to-transform-stem-education-through-accelerated-bachelors-to-phd-programmes/",
-   "category": "funding",
-   "level": [
-    "phd",
-    "fellowship"
-   ],
-   "funding": "unknown",
-   "destination": "United States",
+   "destination": "Switzerland",
    "remote": false,
    "medical": "specific",
    "deadline": "2027-03-03",
    "window": "Deadline 2027-03-03",
-   "summary": "The United States National Science Foundation (NSF) has announced a new funding opportunity under its Accelerated Bachelor’s to PhD (AccelPhD) programme, designed to transform how students are prepared for advanced scientific...",
+   "summary": "The European Organization for Nuclear Research (CERN) is inviting applications for its 2027-2 Technical Studentship, Administrative Student Programme, and Doctoral Student Programme in Geneva, Switzerland. These opportunities...",
    "tags": [
     "Check eligibility"
    ],
    "kind": "feed",
-   "score": 2,
+   "score": 7,
    "source": "Opportunities for Youth",
-   "addedAt": "2026-12-10"
-  },
-  {
-   "id": "f-23e7b225e32e",
-   "title": "Study in Europe with 23 Fully Funded Scholarships: Erasmus Mundus GLOBED Master's in Education Policies for Global...",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/12/05/study-in-europe-with-23-fully-funded-scholarships-erasmus-mundus-globed-masters-in-education-policies-for-global-development-2027-2029/",
-   "category": "funding",
-   "level": [
-    "masters"
-   ],
-   "funding": "full",
-   "destination": "Varies",
-   "remote": false,
-   "medical": "specific",
-   "deadline": "2027-02-12",
-   "window": "Deadline 2027-02-12",
-   "summary": "Are you passionate about education, international development, social justice and creating meaningful change through global education policies? The Erasmus Mundus Joint Master in Education Policies for Global Development (GLOBED)...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 4,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-12-05"
+   "addedAt": "2026-12-16"
   },
   {
    "id": "f-d31edecfc206",
@@ -6026,54 +5732,6 @@
    "score": 3,
    "source": "Opportunities for Youth",
    "addedAt": "2026-11-17"
-  },
-  {
-   "id": "f-0817d39ee28d",
-   "title": "UCLA Public Health Scholars Training Program 2027: $4,000 Stipend, Free Campus Housing and an 8-Week Public Health...",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/11/05/ucla-public-health-scholars-training-program-2027-4000-stipend-free-campus-housing-and-an-8-week-public-health-internship-in-the-usa/",
-   "category": "volunteer",
-   "level": [],
-   "funding": "full",
-   "destination": "Remote",
-   "remote": true,
-   "medical": "specific",
-   "deadline": "2027-01-31",
-   "window": "Deadline 2027-01-31",
-   "summary": "The UCLA Public Health Scholars Training Program 2027 is offering undergraduate students and eligible recent college graduates an opportunity to gain practical experience in public health through an intensive eight-week summer...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 6,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-11-05"
-  },
-  {
-   "id": "f-2fbb9283f3e1",
-   "title": "WAHO 36 Fully Funded Master's and PhD Scholarships in Public Health 2026-2027 Study in West Africa",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/12/09/waho-36-fully-funded-masters-and-phd-scholarships-in-public-health-2026-2027-study-in-west-africa/",
-   "category": "funding",
-   "level": [
-    "masters",
-    "phd",
-    "fellowship"
-   ],
-   "funding": "full",
-   "destination": "Varies",
-   "remote": false,
-   "medical": "specific",
-   "deadline": "2026-12-31",
-   "window": "Deadline 2026-12-31",
-   "summary": "The West African Health Organisation (WAHO), in collaboration with the Association Galien Africa (AGA), is inviting applications for its 2026–2027 Public Health Scholarship Programme. This initiative offers 36 fully funded...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 11,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-12-09"
   },
   {
    "id": "f-4a826efa19c0",
@@ -6186,28 +5844,6 @@
    "deadline": "2027-01-08",
    "window": "Deadline 2027-01-08",
    "summary": "Applications are now open for the 2027 Infectious Disease Sciences Summer Scholar Internship , an eight-week summer internship designed for students interested in infectious diseases, biomedical research, clinical sciences, and...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 6,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-11-26"
-  },
-  {
-   "id": "f-f4f2f059227d",
-   "title": "WHO Academy Free Online Courses 2026 – Enroll in Free WHO Training Courses and Gain Global Health Skills",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/11/26/who-academy-free-online-courses-2026-enroll-in-free-who-training-courses-and-gain-global-health-skills/",
-   "category": "training",
-   "level": [],
-   "funding": "unknown",
-   "destination": "Remote",
-   "remote": true,
-   "medical": "specific",
-   "deadline": null,
-   "window": "Deadline not stated in the listing. Open the link to confirm.",
-   "summary": "The World Health Organization (WHO) Academy provides an opportunity for learners and health professionals worldwide to develop their knowledge, strengthen their professional skills, and access high-quality educational resources...",
    "tags": [
     "Open to Africans"
    ],
@@ -6385,23 +6021,49 @@
    "addedAt": "2026-10-26"
   },
   {
-   "id": "f-4c8b4527a833",
-   "title": "Stanford King Center Predoctoral Research Fellowship 2027–2029: Fully Funded Two-Year Research Opportunity in Global...",
+   "id": "f-36a8d8772e7d",
+   "title": "University of Chinese Academy of Sciences (UCAS) Scholarships 2027 in China – Fully Funded Master’s and PhD Scholarships...",
    "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/12/07/stanford-king-center-predoctoral-research-fellowship-2027-2029-fully-funded-two-year-research-opportunity-in-global-development-usa/",
+   "url": "https://opportunitiesforyouth.org/2026/12/07/university-of-chinese-academy-of-sciences-ucas-scholarships-2027-in-china-fully-funded-masters-and-phd-scholarships-for-international-students/",
+   "category": "funding",
+   "level": [
+    "masters",
+    "phd"
+   ],
+   "funding": "full",
+   "destination": "China",
+   "remote": false,
+   "medical": "specific",
+   "deadline": "2027-04-15",
+   "window": "Deadline 2027-04-15",
+   "summary": "International students seeking fully funded postgraduate study opportunities in China can now explore the University of Chinese Academy of Sciences (UCAS) Scholarships 2027 . The university is accepting applications for its 2027...",
+   "tags": [
+    "Open to Africans"
+   ],
+   "kind": "feed",
+   "score": 3,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-12-07"
+  },
+  {
+   "id": "f-adbfee004245",
+   "title": "University of Galway Government of Ireland PhD Scholarships 2027: Fully Funded Doctoral Scholarships in Ireland with...",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/12/07/university-of-galway-government-of-ireland-phd-scholarships-2027-fully-funded-doctoral-scholarships-in-ireland-with-e25000-annual-stipend-full-tuition-fee-waiver-and-research-funding/",
    "category": "funding",
    "level": [
     "masters",
     "phd",
-    "fellowship"
+    "fellowship",
+    "research"
    ],
    "funding": "full",
-   "destination": "United States",
+   "destination": "Varies",
    "remote": false,
    "medical": "specific",
-   "deadline": "2027-01-04",
-   "window": "Deadline 2027-01-04",
-   "summary": "The Stanford King Center on Global Development Predoctoral Research Fellows Program is accepting applications for its 2027–2029 fellowship cycle. Recent graduates interested in academic research, international development, poverty...",
+   "deadline": "2026-12-02",
+   "window": "Deadline 2026-12-02",
+   "summary": "The University of Galway Government of Ireland Scholarships 2027 offer an exceptional opportunity for outstanding domestic and international graduates to pursue a fully funded PhD in Ireland. Funded through the Research Ireland...",
    "tags": [
     "Check eligibility"
    ],
@@ -6409,6 +6071,56 @@
    "score": 7,
    "source": "Opportunities for Youth",
    "addedAt": "2026-12-07"
+  },
+  {
+   "id": "f-003bace15e09",
+   "title": "TechLeaders 2027: Fully Funded 7-Week Professional Exchange Programme in the USA for Emerging Technology Professionals –...",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/12/10/techleaders-2027-fully-funded-7-week-professional-exchange-programme-in-the-usa-for-emerging-technology-professionals-applications-now-open/",
+   "category": "funding",
+   "level": [
+    "masters"
+   ],
+   "funding": "full",
+   "destination": "United States",
+   "remote": false,
+   "medical": "specific",
+   "deadline": "2027-02-02",
+   "window": "Deadline 2027-02-02",
+   "summary": "Technology professionals looking to strengthen their expertise, develop leadership skills and build international professional networks have an exciting opportunity through the TechLeaders: Critical Emerging Technologies Exchange...",
+   "tags": [
+    "Open to Africans"
+   ],
+   "kind": "feed",
+   "score": 7,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-12-10"
+  },
+  {
+   "id": "f-5be69728a62c",
+   "title": "Fully Funded PhD in Education at Queen’s University, Canada 2027: Receive at Least CAD $100,000 in Doctoral Funding",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/12/10/fully-funded-phd-in-education-at-queens-university-canada-2027-receive-at-least-cad-100000-in-doctoral-funding/",
+   "category": "funding",
+   "level": [
+    "masters",
+    "phd",
+    "fellowship"
+   ],
+   "funding": "full",
+   "destination": "Canada",
+   "remote": false,
+   "medical": "specific",
+   "deadline": "2027-01-15",
+   "window": "Deadline 2027-01-15",
+   "summary": "Queen’s University in Canada is inviting applications for its 2027 PhD in Education programme , offering eligible doctoral students a guaranteed minimum funding package of CAD $100,000 over four years . This opportunity is open to...",
+   "tags": [
+    "Check eligibility"
+   ],
+   "kind": "feed",
+   "score": 7,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-12-10"
   },
   {
    "id": "f-529bd67e14e4",
@@ -6435,26 +6147,388 @@
    "addedAt": "2026-12-07"
   },
   {
-   "id": "f-9354ecb2b33c",
-   "title": "WHO Call for Early-Career Professionals in Sexual and Reproductive Health and Rights 2026: Opportunity for Young...",
+   "id": "f-94141bf0ab8c",
+   "title": "Stipendium Hungaricum Scholarship 2027/2028 in Hungary – Fully Funded Bachelor's, Master's and PhD Scholarships",
    "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/12/03/who-call-for-early-career-professionals-in-sexual-and-reproductive-health-and-rights-2026-opportunity-for-young-professionals-aged-18-30-to-join-hrp-advisory-bodies/",
-   "category": "research",
+   "url": "https://opportunitiesforyouth.org/2026/12/15/stipendium-hungaricum-scholarship-2027-2028-in-hungary-fully-funded-bachelors-masters-and-phd-scholarships/",
+   "category": "funding",
+   "level": [
+    "masters",
+    "phd"
+   ],
+   "funding": "full",
+   "destination": "Varies",
+   "remote": false,
+   "medical": "specific",
+   "deadline": "2027-01-15",
+   "window": "Deadline 2027-01-15",
+   "summary": "The Stipendium Hungaricum Scholarship Programme 2027/2028 is now accepting applications from international students who wish to pursue higher education in Hungary. This prestigious scholarship programme offers international...",
+   "tags": [
+    "Check eligibility"
+   ],
+   "kind": "feed",
+   "score": 3,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-12-15"
+  },
+  {
+   "id": "f-b69958a9b8af",
+   "title": "Free WHO Academy Online Course on Primary Health Care 2029: Enrol in the Short Course and Earn a WHO Award of Completion",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/12/11/free-who-academy-online-course-on-primary-health-care-2029-enrol-in-the-short-course-and-earn-a-who-award-of-completion/",
+   "category": "training",
    "level": [],
    "funding": "unknown",
    "destination": "Remote",
    "remote": true,
    "medical": "specific",
-   "deadline": "2026-12-08",
-   "window": "Deadline 2026-12-08",
-   "summary": "The World Health Organization (WHO), through the UNDP/UNFPA/UNICEF/WHO/World Bank Special Programme of Research, Development and Research Training in Human Reproduction (HRP), has announced a new opportunity for early-career...",
+   "deadline": "2029-04-14",
+   "window": "Deadline 2029-04-14",
+   "summary": "The World Health Organization (WHO), through its WHO Academy, is offering an online learning opportunity titled The Primary Health Care Approach: A Short Course . This course is designed to equip health professionals, health...",
    "tags": [
     "Open to Africans"
    ],
    "kind": "feed",
    "score": 6,
    "source": "Opportunities for Youth",
-   "addedAt": "2026-12-03"
+   "addedAt": "2026-12-11"
+  },
+  {
+   "id": "f-01c254e9e0d1",
+   "title": "Free IOM Online Courses with Certificates 2026: Explore Migration, Human Rights, Climate Change, Public Health and...",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/12/08/free-iom-online-courses-with-certificates-2026-explore-migration-human-rights-climate-change-public-health-and-global-development-training/",
+   "category": "training",
+   "level": [],
+   "funding": "unknown",
+   "destination": "Remote",
+   "remote": true,
+   "medical": "specific",
+   "deadline": null,
+   "window": "Deadline not stated in the listing. Open the link to confirm.",
+   "summary": "Are you looking for free online courses with certificates that can strengthen your professional knowledge, improve your career prospects and expand your understanding of global development issues? The International Organization...",
+   "tags": [
+    "Open to Africans"
+   ],
+   "kind": "feed",
+   "score": 6,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-12-08"
+  },
+  {
+   "id": "f-ff37e459639a",
+   "title": "University of Bonn STIBET Degree Completion Scholarship 2027 for International Students in Germany",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/12/08/university-of-bonn-stibet-degree-completion-scholarship-2027-for-international-students-in-germany/",
+   "category": "funding",
+   "level": [
+    "masters",
+    "phd"
+   ],
+   "funding": "full",
+   "destination": "Germany",
+   "remote": false,
+   "medical": "specific",
+   "deadline": "2027-01-31",
+   "window": "Deadline 2027-01-31",
+   "summary": "International students pursuing undergraduate or postgraduate degrees at the University of Bonn in Germany have an opportunity to apply for the STIBET Degree Completion Scholarship , a financial support programme designed to help...",
+   "tags": [
+    "Check eligibility"
+   ],
+   "kind": "feed",
+   "score": 3,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-12-08"
+  },
+  {
+   "id": "f-4c8b4527a833",
+   "title": "Stanford King Center Predoctoral Research Fellowship 2027–2029: Fully Funded Two-Year Research Opportunity in Global...",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/12/07/stanford-king-center-predoctoral-research-fellowship-2027-2029-fully-funded-two-year-research-opportunity-in-global-development-usa/",
+   "category": "funding",
+   "level": [
+    "masters",
+    "phd",
+    "fellowship"
+   ],
+   "funding": "full",
+   "destination": "United States",
+   "remote": false,
+   "medical": "specific",
+   "deadline": "2027-01-04",
+   "window": "Deadline 2027-01-04",
+   "summary": "The Stanford King Center on Global Development Predoctoral Research Fellows Program is accepting applications for its 2027–2029 fellowship cycle. Recent graduates interested in academic research, international development, poverty...",
+   "tags": [
+    "Check eligibility"
+   ],
+   "kind": "feed",
+   "score": 7,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-12-07"
+  },
+  {
+   "id": "f-23e7b225e32e",
+   "title": "Study in Europe with 23 Fully Funded Scholarships: Erasmus Mundus GLOBED Master's in Education Policies for Global...",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/12/05/study-in-europe-with-23-fully-funded-scholarships-erasmus-mundus-globed-masters-in-education-policies-for-global-development-2027-2029/",
+   "category": "funding",
+   "level": [
+    "masters"
+   ],
+   "funding": "full",
+   "destination": "Varies",
+   "remote": false,
+   "medical": "specific",
+   "deadline": "2027-02-12",
+   "window": "Deadline 2027-02-12",
+   "summary": "Are you passionate about education, international development, social justice and creating meaningful change through global education policies? The Erasmus Mundus Joint Master in Education Policies for Global Development (GLOBED)...",
+   "tags": [
+    "Open to Africans"
+   ],
+   "kind": "feed",
+   "score": 4,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-12-05"
+  },
+  {
+   "id": "f-f4f2f059227d",
+   "title": "WHO Academy Free Online Courses 2026 – Enroll in Free WHO Training Courses and Gain Global Health Skills",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/11/26/who-academy-free-online-courses-2026-enroll-in-free-who-training-courses-and-gain-global-health-skills/",
+   "category": "training",
+   "level": [],
+   "funding": "unknown",
+   "destination": "Remote",
+   "remote": true,
+   "medical": "specific",
+   "deadline": null,
+   "window": "Deadline not stated in the listing. Open the link to confirm.",
+   "summary": "The World Health Organization (WHO) Academy provides an opportunity for learners and health professionals worldwide to develop their knowledge, strengthen their professional skills, and access high-quality educational resources...",
+   "tags": [
+    "Open to Africans"
+   ],
+   "kind": "feed",
+   "score": 6,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-11-26"
+  },
+  {
+   "id": "f-512543da5ac4",
+   "title": "WHO Academy Offers 400+ Free Online Courses for Health Workers Worldwide in More Than 20 Languages",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/11/25/who-academy-offers-400-free-online-courses-for-health-workers-worldwide-in-more-than-20-languages/",
+   "category": "training",
+   "level": [],
+   "funding": "unknown",
+   "destination": "Remote",
+   "remote": true,
+   "medical": "specific",
+   "deadline": null,
+   "window": "Deadline not stated in the listing. Open the link to confirm.",
+   "summary": "Introduction Health professionals and healthcare workers around the world now have an opportunity to strengthen their professional knowledge, improve their skills, and access quality learning resources through the World Health...",
+   "tags": [
+    "Open to Africans"
+   ],
+   "kind": "feed",
+   "score": 6,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-11-25"
+  },
+  {
+   "id": "f-d69de68c9048",
+   "title": "UNCCD Land Heroes 2027–2028: Global Call for Applications – USD 1,000 Grant, International Recognition and Leadership...",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/12/11/unccd-land-heroes-2027-2028-global-call-for-applications-usd-1000-grant-international-recognition-and-leadership-opportunities-for-young-people/",
+   "category": "funding",
+   "level": [
+    "masters"
+   ],
+   "funding": "unknown",
+   "destination": "Varies",
+   "remote": false,
+   "medical": "open",
+   "deadline": "2027-01-15",
+   "window": "Deadline 2027-01-15",
+   "summary": "The United Nations Convention to Combat Desertification (UNCCD) has announced a global call for applications for its UNCCD Land Heroes Initiative 2027–2028 , inviting young environmental leaders, individuals and youth-focused...",
+   "tags": [
+    "Open to Africans"
+   ],
+   "kind": "feed",
+   "score": 5,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-12-11"
+  },
+  {
+   "id": "f-a8a7a67caf83",
+   "title": "NSF AccelPhD Funding Opportunity 2027: Up to $6 Million in Grants to Transform STEM Education Through Accelerated...",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/12/10/nsf-accelphd-funding-opportunity-2027-up-to-6-million-in-grants-to-transform-stem-education-through-accelerated-bachelors-to-phd-programmes/",
+   "category": "funding",
+   "level": [
+    "phd",
+    "fellowship"
+   ],
+   "funding": "unknown",
+   "destination": "United States",
+   "remote": false,
+   "medical": "specific",
+   "deadline": "2027-03-03",
+   "window": "Deadline 2027-03-03",
+   "summary": "The United States National Science Foundation (NSF) has announced a new funding opportunity under its Accelerated Bachelor’s to PhD (AccelPhD) programme, designed to transform how students are prepared for advanced scientific...",
+   "tags": [
+    "Check eligibility"
+   ],
+   "kind": "feed",
+   "score": 2,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-12-10"
+  },
+  {
+   "id": "f-2fbb9283f3e1",
+   "title": "WAHO 36 Fully Funded Master's and PhD Scholarships in Public Health 2026-2027 Study in West Africa",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/12/09/waho-36-fully-funded-masters-and-phd-scholarships-in-public-health-2026-2027-study-in-west-africa/",
+   "category": "funding",
+   "level": [
+    "masters",
+    "phd",
+    "fellowship"
+   ],
+   "funding": "full",
+   "destination": "Varies",
+   "remote": false,
+   "medical": "specific",
+   "deadline": "2026-12-31",
+   "window": "Deadline 2026-12-31",
+   "summary": "The West African Health Organisation (WAHO), in collaboration with the Association Galien Africa (AGA), is inviting applications for its 2026–2027 Public Health Scholarship Programme. This initiative offers 36 fully funded...",
+   "tags": [
+    "Open to Africans"
+   ],
+   "kind": "feed",
+   "score": 11,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-12-09"
+  },
+  {
+   "id": "f-d77e2ca3f70b",
+   "title": "VBC Summer School 2027 in Vienna, Austria: Fully Funded 9-Week and 3-Month Research Programs for Bachelor’s and Master’s...",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/11/20/vbc-summer-school-2027-in-vienna-austria-fully-funded-9-week-and-3-month-research-programs-for-bachelors-and-masters-students/",
+   "category": "funding",
+   "level": [
+    "masters",
+    "phd"
+   ],
+   "funding": "full",
+   "destination": "Varies",
+   "remote": false,
+   "medical": "specific",
+   "deadline": "2027-01-11",
+   "window": "Deadline 2027-01-11",
+   "summary": "The Vienna BioCenter (VBC) Summer School 2027 is now accepting applications from Bachelor’s and Master’s students interested in gaining hands-on research experience in a leading European life-sciences research environment. The...",
+   "tags": [
+    "Check eligibility"
+   ],
+   "kind": "feed",
+   "score": 3,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-11-20"
+  },
+  {
+   "id": "f-0817d39ee28d",
+   "title": "UCLA Public Health Scholars Training Program 2027: $4,000 Stipend, Free Campus Housing and an 8-Week Public Health...",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/11/05/ucla-public-health-scholars-training-program-2027-4000-stipend-free-campus-housing-and-an-8-week-public-health-internship-in-the-usa/",
+   "category": "volunteer",
+   "level": [],
+   "funding": "full",
+   "destination": "Remote",
+   "remote": true,
+   "medical": "specific",
+   "deadline": "2027-01-31",
+   "window": "Deadline 2027-01-31",
+   "summary": "The UCLA Public Health Scholars Training Program 2027 is offering undergraduate students and eligible recent college graduates an opportunity to gain practical experience in public health through an intensive eight-week summer...",
+   "tags": [
+    "Open to Africans"
+   ],
+   "kind": "feed",
+   "score": 6,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-11-05"
+  },
+  {
+   "id": "f-21daaac29650",
+   "title": "University of Nebraska at Omaha PhD in Public Administration 2027: Admission Requirements, Fully Funded Graduate...",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/11/04/university-of-nebraska-at-omaha-phd-in-public-administration-2027-admission-requirements-fully-funded-graduate-assistantships-scholarships-and-application-deadlines/",
+   "category": "funding",
+   "level": [
+    "masters",
+    "phd",
+    "fellowship"
+   ],
+   "funding": "full",
+   "destination": "Varies",
+   "remote": false,
+   "medical": "specific",
+   "deadline": null,
+   "window": "Deadline not stated in the listing. Open the link to confirm.",
+   "summary": "The University of Nebraska at Omaha (UNO) invites prospective doctoral students to explore its Doctor of Philosophy (PhD) in Public Administration programme through the School of Public Administration. The programme is designed...",
+   "tags": [
+    "Open to Africans"
+   ],
+   "kind": "feed",
+   "score": 7,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-11-04"
+  },
+  {
+   "id": "f-abd408372164",
+   "title": "SMART Scholarship-for-Service Program 2027: Fully Funded STEM Scholarships in the USA with Annual Stipends of Up to...",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/10/26/smart-scholarship-for-service-program-2027/",
+   "category": "funding",
+   "level": [
+    "masters",
+    "phd",
+    "fellowship"
+   ],
+   "funding": "full",
+   "destination": "United States",
+   "remote": false,
+   "medical": "specific",
+   "deadline": null,
+   "window": "Deadline not stated in the listing. Open the link to confirm.",
+   "summary": "The SMART Scholarship-for-Service Program offers a significant opportunity for students pursuing science, technology, engineering, and mathematics (STEM) degrees to receive fully funded education at accredited colleges and...",
+   "tags": [
+    "Check eligibility"
+   ],
+   "kind": "feed",
+   "score": 3,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-10-26"
+  },
+  {
+   "id": "f-46f93d6ab7dc",
+   "title": "WHO Europe Summer School 2027 in France: Free Public Health Training on Systems Thinking, NCD Prevention and Healthy...",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/10/23/who-europe-summer-school-2027-in-france-free-public-health-training-on-systems-thinking-ncd-prevention-and-healthy-ageing/",
+   "category": "training",
+   "level": [],
+   "funding": "full",
+   "destination": "Remote",
+   "remote": true,
+   "medical": "specific",
+   "deadline": "2026-11-23",
+   "window": "Deadline 2026-11-23",
+   "summary": "The World Health Organization (WHO) Regional Office for Europe is inviting applications for its 2027 Summer School on Systems Thinking and Innovation for the Prevention of Noncommunicable Diseases and a Healthy Ageing Population...",
+   "tags": [
+    "Open to Africans"
+   ],
+   "kind": "feed",
+   "score": 6,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-10-23"
   }
  ]
 }
