@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generatedAt": "2026-12-16T21:10:09.372Z",
-  "total": 265,
+  "generatedAt": "2026-12-17T05:56:41.621Z",
+  "total": 261,
   "curated": 40,
   "sources": [
    {
@@ -14,16 +14,16 @@
    {
     "name": "Opportunity Desk",
     "ok": true,
-    "scanned": 470,
-    "matched": 43,
-    "failed": 1
+    "scanned": 460,
+    "matched": 42,
+    "failed": 2
    },
    {
     "name": "Opportunities for Youth",
     "ok": true,
-    "scanned": 349,
-    "matched": 135,
-    "failed": 3
+    "scanned": 379,
+    "matched": 137,
+    "failed": 0
    },
    {
     "name": "Funds for NGOs",
@@ -58,8 +58,8 @@
    "kind": "curated",
    "source": "Official page",
    "addedAt": "2026-10-03",
-   "linkStatus": "unreachable",
-   "checkedAt": "2026-12-16T21:04:44.143Z"
+   "linkStatus": "ok",
+   "checkedAt": "2026-12-17T05:53:22.573Z"
   },
   {
    "id": "commonwealth-masters",
@@ -84,7 +84,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-16T21:04:44.143Z"
+   "checkedAt": "2026-12-17T05:53:22.573Z"
   },
   {
    "id": "commonwealth-phd",
@@ -109,7 +109,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-16T21:04:44.143Z"
+   "checkedAt": "2026-12-17T05:53:22.573Z"
   },
   {
    "id": "mastercard-foundation-scholars",
@@ -135,7 +135,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-16T21:04:44.143Z"
+   "checkedAt": "2026-12-17T05:53:22.573Z"
   },
   {
    "id": "daad-epos",
@@ -161,7 +161,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-16T21:04:44.143Z"
+   "checkedAt": "2026-12-17T05:53:22.573Z"
   },
   {
    "id": "fulbright-foreign-student",
@@ -187,7 +187,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-16T21:04:44.143Z"
+   "checkedAt": "2026-12-17T05:53:22.573Z"
   },
   {
    "id": "gates-cambridge",
@@ -213,7 +213,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-16T21:04:44.143Z"
+   "checkedAt": "2026-12-17T05:53:22.573Z"
   },
   {
    "id": "clarendon-oxford",
@@ -239,7 +239,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-16T21:04:44.143Z"
+   "checkedAt": "2026-12-17T05:53:22.573Z"
   },
   {
    "id": "rotary-peace",
@@ -265,7 +265,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-16T21:04:44.143Z"
+   "checkedAt": "2026-12-17T05:53:22.573Z"
   },
   {
    "id": "jjwbgsp",
@@ -290,7 +290,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-16T21:04:44.143Z"
+   "checkedAt": "2026-12-17T05:53:22.573Z"
   },
   {
    "id": "si-global-professionals",
@@ -316,7 +316,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-16T21:04:44.143Z"
+   "checkedAt": "2026-12-17T05:53:22.573Z"
   },
   {
    "id": "australia-awards-africa",
@@ -341,7 +341,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-12-16T21:04:44.143Z"
+   "checkedAt": "2026-12-17T05:53:22.573Z"
   },
   {
    "id": "erasmus-mundus",
@@ -366,7 +366,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-16T21:04:44.143Z"
+   "checkedAt": "2026-12-17T05:53:22.573Z"
   },
   {
    "id": "turkiye-burslari",
@@ -392,7 +392,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-16T21:04:44.143Z"
+   "checkedAt": "2026-12-17T05:53:22.573Z"
   },
   {
    "id": "csc-china",
@@ -418,7 +418,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-16T21:04:44.143Z"
+   "checkedAt": "2026-12-17T05:53:22.573Z"
   },
   {
    "id": "mandela-rhodes",
@@ -444,7 +444,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-16T21:04:44.143Z"
+   "checkedAt": "2026-12-17T05:53:22.573Z"
   },
   {
    "id": "lstm-nigeria",
@@ -470,7 +470,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-16T21:04:44.143Z"
+   "checkedAt": "2026-12-17T05:53:22.573Z"
   },
   {
    "id": "edctp-fellowships",
@@ -497,7 +497,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-16T21:04:44.143Z"
+   "checkedAt": "2026-12-17T05:53:22.573Z"
   },
   {
    "id": "fleming-fellowship",
@@ -523,7 +523,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-16T21:04:44.143Z"
+   "checkedAt": "2026-12-17T05:53:22.573Z"
   },
   {
    "id": "tdr-training",
@@ -550,7 +550,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-16T21:04:44.143Z"
+   "checkedAt": "2026-12-17T05:53:22.573Z"
   },
   {
    "id": "nlng-postgrad",
@@ -575,7 +575,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-12-16T21:04:44.143Z"
+   "checkedAt": "2026-12-17T05:53:22.573Z"
   },
   {
    "id": "tetfund-postgrad",
@@ -601,7 +601,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-16T21:04:44.143Z"
+   "checkedAt": "2026-12-17T05:53:22.573Z"
   },
   {
    "deadline": null,
@@ -625,7 +625,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-12-16T21:04:44.143Z"
+   "checkedAt": "2026-12-17T05:53:22.573Z"
   },
   {
    "deadline": null,
@@ -649,7 +649,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-16T21:04:44.143Z"
+   "checkedAt": "2026-12-17T05:53:22.573Z"
   },
   {
    "deadline": null,
@@ -673,7 +673,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-16T21:04:44.143Z"
+   "checkedAt": "2026-12-17T05:53:22.573Z"
   },
   {
    "deadline": null,
@@ -697,7 +697,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-16T21:04:44.143Z"
+   "checkedAt": "2026-12-17T05:53:22.573Z"
   },
   {
    "deadline": null,
@@ -721,7 +721,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-16T21:04:44.143Z"
+   "checkedAt": "2026-12-17T05:53:22.573Z"
   },
   {
    "deadline": null,
@@ -745,7 +745,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-16T21:04:44.143Z"
+   "checkedAt": "2026-12-17T05:53:22.573Z"
   },
   {
    "deadline": null,
@@ -771,7 +771,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-16T21:04:44.143Z"
+   "checkedAt": "2026-12-17T05:53:22.573Z"
   },
   {
    "deadline": null,
@@ -794,7 +794,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-16T21:04:44.143Z"
+   "checkedAt": "2026-12-17T05:53:22.573Z"
   },
   {
    "deadline": null,
@@ -818,7 +818,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-16T21:04:44.143Z"
+   "checkedAt": "2026-12-17T05:53:22.573Z"
   },
   {
    "deadline": null,
@@ -841,7 +841,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-12-16T21:04:44.143Z"
+   "checkedAt": "2026-12-17T05:53:22.573Z"
   },
   {
    "deadline": null,
@@ -865,7 +865,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-16T21:04:44.143Z"
+   "checkedAt": "2026-12-17T05:53:22.573Z"
   },
   {
    "deadline": null,
@@ -889,7 +889,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-16T21:04:44.143Z"
+   "checkedAt": "2026-12-17T05:53:22.573Z"
   },
   {
    "deadline": null,
@@ -913,7 +913,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-16T21:04:44.143Z"
+   "checkedAt": "2026-12-17T05:53:22.573Z"
   },
   {
    "deadline": null,
@@ -937,7 +937,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-16T21:04:44.143Z"
+   "checkedAt": "2026-12-17T05:53:22.573Z"
   },
   {
    "deadline": null,
@@ -961,7 +961,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-16T21:04:44.143Z"
+   "checkedAt": "2026-12-17T05:53:22.573Z"
   },
   {
    "deadline": null,
@@ -985,7 +985,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-16T21:04:44.143Z"
+   "checkedAt": "2026-12-17T05:53:22.573Z"
   },
   {
    "deadline": null,
@@ -1009,7 +1009,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-16T21:04:44.143Z"
+   "checkedAt": "2026-12-17T05:53:22.573Z"
   },
   {
    "deadline": null,
@@ -1033,7 +1033,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-16T21:04:44.143Z"
+   "checkedAt": "2026-12-17T05:53:22.573Z"
   },
   {
    "category": "funding",
@@ -1584,31 +1584,6 @@
   {
    "category": "funding",
    "remote": false,
-   "id": "f-78a0f49929fe",
-   "title": "🇺🇸 Critical Language Scholarship (CLS) Program 2027",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/10/14/%f0%9f%87%ba%f0%9f%87%b8-critical-language-scholarship-cls-program-2027/",
-   "level": [
-    "masters",
-    "phd"
-   ],
-   "funding": "full",
-   "destination": "United States",
-   "medical": "open",
-   "deadline": "2026-11-17",
-   "window": "Deadline 2026-11-17",
-   "summary": "The Critical Language Scholarship (CLS) Program is now opened. In an increasingly interconnected world, language is more than a means of communication — it is a bridge that connects cultures, fosters diplomacy, and promotes mutual...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 3,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-10-14"
-  },
-  {
-   "category": "funding",
-   "remote": false,
    "id": "f-2b89707d9ac1",
    "title": "TWAS Visiting Expert Programme 2026 for scientists in developing countries.",
    "provider": "Listed on Opportunities for Africans",
@@ -1895,30 +1870,6 @@
    "score": 2,
    "source": "Opportunities for Youth",
    "addedAt": "2026-10-05"
-  },
-  {
-   "category": "funding",
-   "remote": false,
-   "id": "f-ed130966f93b",
-   "title": "British Council Green and Digital Employability and Enterprise Programme 2026: £150,000 Grant for UK–South Africa...",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/10/27/british-council-green-and-digital-employability-and-enterprise-programme-2026-150000-grant-for-uk-south-africa-education-and-industry-partnerships/",
-   "level": [
-    "masters"
-   ],
-   "funding": "unknown",
-   "destination": "United Kingdom",
-   "medical": "open",
-   "deadline": "2026-11-17",
-   "window": "Deadline 2026-11-17",
-   "summary": "The British Council is inviting eligible United Kingdom and South African higher education and Technical and Vocational Education and Training (TVET) institutions to apply for £150,000 in funding to lead a UK–South Africa...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 2,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-10-27"
   },
   {
    "category": "funding",
@@ -2439,55 +2390,6 @@
    "score": 5,
    "source": "Opportunity Desk",
    "addedAt": "2026-10-30"
-  },
-  {
-   "category": "funding",
-   "remote": false,
-   "id": "f-5866b572e74e",
-   "title": "2027 African Development Bank Group Shanghai Ocean University Scholarship Bachelor, Master's, and PhD Program (Funded...",
-   "provider": "Listed on Opportunities for Africans",
-   "url": "https://www.opportunitiesforafricans.com/2027-african-development-bank-group-shanghai-ocean-university-scholarship-bachelor-masters-and-phd-program/",
-   "level": [
-    "masters",
-    "phd"
-   ],
-   "funding": "unknown",
-   "destination": "China",
-   "medical": "open",
-   "deadline": "2026-11-17",
-   "window": "Deadline 2026-11-17",
-   "summary": "Application Deadline: November 17, 2026 Applications are now open for the 2027 African Development Bank Group Shanghai Ocean University Scholarship. The African Development Bank Group (AfDB) and the Shanghai Ocean The post 2027...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 2,
-   "source": "Opportunities for Africans",
-   "addedAt": "2026-11-09"
-  },
-  {
-   "category": "funding",
-   "remote": false,
-   "id": "f-17bbdf05d9da",
-   "title": "African Development Bank Group Shanghai Ocean University Scholarship Masters Degree Program 2027",
-   "provider": "Listed on Opportunity Desk",
-   "url": "https://opportunitydesk.org/2026/11/11/afdb-group-shou-scholarship-masters-degree-program-2027/",
-   "level": [
-    "masters"
-   ],
-   "funding": "unknown",
-   "destination": "Varies",
-   "medical": "open",
-   "deadline": "2026-11-17",
-   "window": "Deadline 2026-11-17",
-   "summary": "Deadline: November 17, 2026 Applications are open for the African Development Bank Group Shanghai Ocean University Scholarship Masters Degree Program 2027. In line with the Bank’s Ten-Year Strategy (2024-2033), the scholarship...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 2,
-   "source": "Opportunity Desk",
-   "addedAt": "2026-11-11"
   },
   {
    "category": "funding",
