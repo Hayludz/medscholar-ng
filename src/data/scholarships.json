@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generatedAt": "2026-12-21T15:29:05.488Z",
-  "total": 270,
+  "generatedAt": "2026-12-22T00:39:52.504Z",
+  "total": 269,
   "curated": 40,
   "sources": [
    {
@@ -14,23 +14,23 @@
    {
     "name": "Opportunity Desk",
     "ok": true,
-    "scanned": 202,
-    "matched": 90,
-    "failed": 20
+    "scanned": 272,
+    "matched": 92,
+    "failed": 13
    },
    {
     "name": "Opportunities for Youth",
     "ok": true,
-    "scanned": 349,
-    "matched": 155,
-    "failed": 3
+    "scanned": 379,
+    "matched": 169,
+    "failed": 0
    },
    {
     "name": "Funds for NGOs",
-    "ok": true,
-    "scanned": 25,
+    "ok": false,
+    "scanned": 0,
     "matched": 0,
-    "failed": 0
+    "failed": 1
    }
   ]
  },
@@ -58,8 +58,8 @@
    "kind": "curated",
    "source": "Official page",
    "addedAt": "2026-10-03",
-   "linkStatus": "ok",
-   "checkedAt": "2026-12-21T15:24:29.200Z"
+   "linkStatus": "blocked",
+   "checkedAt": "2026-12-22T00:37:29.004Z"
   },
   {
    "id": "commonwealth-masters",
@@ -84,7 +84,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-21T15:24:29.200Z"
+   "checkedAt": "2026-12-22T00:37:29.004Z"
   },
   {
    "id": "commonwealth-phd",
@@ -109,7 +109,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-21T15:24:29.200Z"
+   "checkedAt": "2026-12-22T00:37:29.004Z"
   },
   {
    "id": "mastercard-foundation-scholars",
@@ -135,7 +135,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-21T15:24:29.200Z"
+   "checkedAt": "2026-12-22T00:37:29.004Z"
   },
   {
    "id": "daad-epos",
@@ -160,8 +160,8 @@
    "kind": "curated",
    "source": "Official page",
    "addedAt": "2026-10-03",
-   "linkStatus": "blocked",
-   "checkedAt": "2026-12-21T15:24:29.200Z"
+   "linkStatus": "unreachable",
+   "checkedAt": "2026-12-22T00:37:29.004Z"
   },
   {
    "id": "fulbright-foreign-student",
@@ -187,7 +187,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-21T15:24:29.200Z"
+   "checkedAt": "2026-12-22T00:37:29.004Z"
   },
   {
    "id": "gates-cambridge",
@@ -213,7 +213,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-21T15:24:29.200Z"
+   "checkedAt": "2026-12-22T00:37:29.004Z"
   },
   {
    "id": "clarendon-oxford",
@@ -239,7 +239,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-21T15:24:29.200Z"
+   "checkedAt": "2026-12-22T00:37:29.004Z"
   },
   {
    "id": "rotary-peace",
@@ -265,7 +265,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-21T15:24:29.200Z"
+   "checkedAt": "2026-12-22T00:37:29.004Z"
   },
   {
    "id": "jjwbgsp",
@@ -290,7 +290,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-21T15:24:29.200Z"
+   "checkedAt": "2026-12-22T00:37:29.004Z"
   },
   {
    "id": "si-global-professionals",
@@ -316,7 +316,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-21T15:24:29.200Z"
+   "checkedAt": "2026-12-22T00:37:29.004Z"
   },
   {
    "id": "australia-awards-africa",
@@ -341,7 +341,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-12-21T15:24:29.200Z"
+   "checkedAt": "2026-12-22T00:37:29.004Z"
   },
   {
    "id": "erasmus-mundus",
@@ -366,7 +366,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-21T15:24:29.200Z"
+   "checkedAt": "2026-12-22T00:37:29.004Z"
   },
   {
    "id": "turkiye-burslari",
@@ -392,7 +392,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-21T15:24:29.200Z"
+   "checkedAt": "2026-12-22T00:37:29.004Z"
   },
   {
    "id": "csc-china",
@@ -418,7 +418,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-21T15:24:29.200Z"
+   "checkedAt": "2026-12-22T00:37:29.004Z"
   },
   {
    "id": "mandela-rhodes",
@@ -444,7 +444,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-21T15:24:29.200Z"
+   "checkedAt": "2026-12-22T00:37:29.004Z"
   },
   {
    "id": "lstm-nigeria",
@@ -470,7 +470,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-21T15:24:29.200Z"
+   "checkedAt": "2026-12-22T00:37:29.004Z"
   },
   {
    "id": "edctp-fellowships",
@@ -496,8 +496,8 @@
    "kind": "curated",
    "source": "Official page",
    "addedAt": "2026-10-03",
-   "linkStatus": "ok",
-   "checkedAt": "2026-12-21T15:24:29.200Z"
+   "linkStatus": "unreachable",
+   "checkedAt": "2026-12-22T00:37:29.004Z"
   },
   {
    "id": "fleming-fellowship",
@@ -522,8 +522,8 @@
    "kind": "curated",
    "source": "Official page",
    "addedAt": "2026-10-03",
-   "linkStatus": "blocked",
-   "checkedAt": "2026-12-21T15:24:29.200Z"
+   "linkStatus": "unreachable",
+   "checkedAt": "2026-12-22T00:37:29.004Z"
   },
   {
    "id": "tdr-training",
@@ -550,7 +550,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-21T15:24:29.200Z"
+   "checkedAt": "2026-12-22T00:37:29.004Z"
   },
   {
    "id": "nlng-postgrad",
@@ -575,7 +575,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-12-21T15:24:29.200Z"
+   "checkedAt": "2026-12-22T00:37:29.004Z"
   },
   {
    "id": "tetfund-postgrad",
@@ -601,7 +601,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-21T15:24:29.200Z"
+   "checkedAt": "2026-12-22T00:37:29.004Z"
   },
   {
    "deadline": null,
@@ -625,7 +625,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-12-21T15:24:29.200Z"
+   "checkedAt": "2026-12-22T00:37:29.004Z"
   },
   {
    "deadline": null,
@@ -649,7 +649,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-21T15:24:29.200Z"
+   "checkedAt": "2026-12-22T00:37:29.004Z"
   },
   {
    "deadline": null,
@@ -673,7 +673,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-21T15:24:29.200Z"
+   "checkedAt": "2026-12-22T00:37:29.004Z"
   },
   {
    "deadline": null,
@@ -697,7 +697,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-21T15:24:29.200Z"
+   "checkedAt": "2026-12-22T00:37:29.004Z"
   },
   {
    "deadline": null,
@@ -721,7 +721,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-21T15:24:29.200Z"
+   "checkedAt": "2026-12-22T00:37:29.004Z"
   },
   {
    "deadline": null,
@@ -744,8 +744,8 @@
    "kind": "curated",
    "source": "Official page",
    "addedAt": "2026-10-03",
-   "linkStatus": "ok",
-   "checkedAt": "2026-12-21T15:24:29.200Z"
+   "linkStatus": "unreachable",
+   "checkedAt": "2026-12-22T00:37:29.004Z"
   },
   {
    "deadline": null,
@@ -771,7 +771,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-21T15:24:29.200Z"
+   "checkedAt": "2026-12-22T00:37:29.004Z"
   },
   {
    "deadline": null,
@@ -794,7 +794,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-21T15:24:29.200Z"
+   "checkedAt": "2026-12-22T00:37:29.004Z"
   },
   {
    "deadline": null,
@@ -818,7 +818,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-21T15:24:29.200Z"
+   "checkedAt": "2026-12-22T00:37:29.004Z"
   },
   {
    "deadline": null,
@@ -841,7 +841,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-12-21T15:24:29.200Z"
+   "checkedAt": "2026-12-22T00:37:29.004Z"
   },
   {
    "deadline": null,
@@ -865,7 +865,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-21T15:24:29.200Z"
+   "checkedAt": "2026-12-22T00:37:29.004Z"
   },
   {
    "deadline": null,
@@ -889,7 +889,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-21T15:24:29.200Z"
+   "checkedAt": "2026-12-22T00:37:29.004Z"
   },
   {
    "deadline": null,
@@ -913,7 +913,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-21T15:24:29.200Z"
+   "checkedAt": "2026-12-22T00:37:29.004Z"
   },
   {
    "deadline": null,
@@ -937,7 +937,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-21T15:24:29.200Z"
+   "checkedAt": "2026-12-22T00:37:29.004Z"
   },
   {
    "deadline": null,
@@ -961,7 +961,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-21T15:24:29.200Z"
+   "checkedAt": "2026-12-22T00:37:29.004Z"
   },
   {
    "deadline": null,
@@ -985,7 +985,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-21T15:24:29.200Z"
+   "checkedAt": "2026-12-22T00:37:29.004Z"
   },
   {
    "deadline": null,
@@ -1009,7 +1009,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-21T15:24:29.200Z"
+   "checkedAt": "2026-12-22T00:37:29.004Z"
   },
   {
    "deadline": null,
@@ -1033,7 +1033,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-21T15:24:29.200Z"
+   "checkedAt": "2026-12-22T00:37:29.004Z"
   },
   {
    "category": "funding",
@@ -2511,32 +2511,6 @@
    "score": 2,
    "source": "Opportunities for Africans",
    "addedAt": "2026-11-18"
-  },
-  {
-   "category": "funding",
-   "remote": false,
-   "id": "f-a5667b8cec83",
-   "title": "CRG International PhD Programme 2027: Fully Funded Four-Year PhD Positions in Biomedical Sciences and Genomics in Spain",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/11/04/crg-international-phd-programme-2027/",
-   "level": [
-    "masters",
-    "phd",
-    "fellowship"
-   ],
-   "funding": "full",
-   "destination": "Varies",
-   "medical": "specific",
-   "deadline": "2026-11-22",
-   "window": "Deadline 2026-11-22",
-   "summary": "The CRG International PhD Programme 2027 is inviting applications from outstanding and motivated graduates from around the world interested in pursuing doctoral research at the Centre for Genomic Regulation (CRG) in Barcelona...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 7,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-11-04"
   },
   {
    "category": "funding",
@@ -4127,28 +4101,6 @@
    "addedAt": "2026-10-07"
   },
   {
-   "category": "training",
-   "remote": false,
-   "id": "f-8f469dca6a35",
-   "title": "African Migration Health Policy Dialogue and Training Workshop 2027 (Funded)",
-   "provider": "Listed on Opportunity Desk",
-   "url": "https://opportunitydesk.org/2026/12/07/african-migration-health-policy-dialogue-and-training-workshop-2027/",
-   "level": [],
-   "funding": "unknown",
-   "destination": "Varies",
-   "medical": "specific",
-   "deadline": "2026-12-30",
-   "window": "Deadline 2026-12-30",
-   "summary": "Deadline: December 30, 2026 Applications are open for the African Migration Health Policy Dialogue and Training Workshop 2027. Following the 2025 Winter School and the 2026 Spring School, the CoRE-MH is running an African...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 5,
-   "source": "Opportunity Desk",
-   "addedAt": "2026-12-07"
-  },
-  {
    "category": "research",
    "remote": false,
    "id": "f-53371778c9ae",
@@ -4222,12 +4174,11 @@
    "addedAt": "2026-12-09"
   },
   {
-   "category": "funding",
-   "remote": false,
    "id": "f-294eb8a4ec28",
    "title": "60 Master’s, PhD Scholarships and Fellowship Opportunities Currently Open - December 20, 2026.",
    "provider": "Listed on Opportunity Desk",
    "url": "https://opportunitydesk.org/2026/12/20/60-masters-phd-scholarships-and-fellowship-opportunities/",
+   "category": "funding",
    "level": [
     "masters",
     "phd",
@@ -4235,6 +4186,7 @@
    ],
    "funding": "unknown",
    "destination": "United Kingdom",
+   "remote": false,
    "medical": "open",
    "deadline": null,
    "window": "Deadline not stated in the listing. Open the link to confirm.",
@@ -4246,100 +4198,6 @@
    "score": 2,
    "source": "Opportunity Desk",
    "addedAt": "2026-12-20"
-  },
-  {
-   "category": "research",
-   "remote": true,
-   "id": "f-9cd05c6e0917",
-   "title": "2027–2028 CEGA Fellowship Program at UC Berkeley: Research Fellowship for East and West African Social Scientists",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/11/15/2027-2028-cega-fellowship-program-at-uc-berkeley-research-fellowship-for-east-and-west-african-social-scientists/",
-   "level": [
-    "fellowship"
-   ],
-   "funding": "full",
-   "destination": "Remote",
-   "medical": "specific",
-   "deadline": "2027-01-17",
-   "window": "Deadline 2027-01-17",
-   "summary": "The 2027–2028 Center for Effective Global Action (CEGA) Fellowship Program is inviting applications from qualified researchers and practitioners from East and West Africa who want to strengthen their expertise in impact...",
-   "tags": [
-    "Nigeria"
-   ],
-   "kind": "feed",
-   "score": 6,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-11-15"
-  },
-  {
-   "category": "training",
-   "remote": true,
-   "id": "f-94b94ac50b21",
-   "title": "CDC Using Data to Improve Child and Adolescent Mental Health (CAMH) Mini-Course 2026–2028: Free Online Training with...",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/11/09/cdc-using-data-to-improve-child-and-adolescent-mental-health-camh-mini-course-2026-2028-free-online-training-with-continuing-education-credits/",
-   "level": [],
-   "funding": "unknown",
-   "destination": "Remote",
-   "medical": "specific",
-   "deadline": "2028-07-30",
-   "window": "Deadline 2028-07-30",
-   "summary": "The Using Data to Improve Child and Adolescent Mental Health (CAMH) Mini-Course is a free, web-based professional development opportunity designed to help public health professionals and other relevant practitioners understand how...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 6,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-11-09"
-  },
-  {
-   "category": "research",
-   "remote": true,
-   "id": "f-750808faedce",
-   "title": "GBD Fellowship 2027 at the University of Washington: Applications Open for Early-Career Global Health Researchers",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/10/29/gbd-fellowship-2027-at-the-university-of-washington-applications-open-for-early-career-global-health-researchers/",
-   "level": [
-    "fellowship"
-   ],
-   "funding": "unknown",
-   "destination": "Remote",
-   "medical": "specific",
-   "deadline": "2026-12-21",
-   "window": "Deadline 2026-12-21",
-   "summary": "Applications are now open for the 2027 Global Burden of Disease (GBD) Fellowship at the Institute for Health Metrics and Evaluation (IHME), University of Washington, in the United States. This fellowship offers an opportunity for...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 7,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-10-29"
-  },
-  {
-   "category": "research",
-   "remote": false,
-   "id": "f-b86fd59ca3ef",
-   "title": "CDC Steven M. Teutsch Prevention Effectiveness Fellowship 2027: Apply for This Two-Year Public Health Fellowship",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/10/27/cdc-steven-m-teutsch-prevention-effectiveness-fellowship-2027-apply-for-this-two-year-public-health-fellowship/",
-   "level": [
-    "fellowship"
-   ],
-   "funding": "full",
-   "destination": "United States",
-   "medical": "specific",
-   "deadline": "2027-01-08",
-   "window": "Deadline 2027-01-08",
-   "summary": "Are you a public health professional with a strong interest in health economics, decision science, disease modelling, and evidence-based public health policy? The Steven M. Teutsch Prevention Effectiveness Fellowship at the U.S...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 5,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-10-27"
   },
   {
    "id": "f-b9f94ea7c386",
@@ -4485,6 +4343,28 @@
    "score": 6,
    "source": "Opportunities for Africans",
    "addedAt": "2026-11-27"
+  },
+  {
+   "id": "f-8f469dca6a35",
+   "title": "African Migration Health Policy Dialogue and Training Workshop 2027 (Funded)",
+   "provider": "Listed on Opportunity Desk",
+   "url": "https://opportunitydesk.org/2026/12/07/african-migration-health-policy-dialogue-and-training-workshop-2027/",
+   "category": "training",
+   "level": [],
+   "funding": "unknown",
+   "destination": "Varies",
+   "remote": false,
+   "medical": "specific",
+   "deadline": "2026-12-30",
+   "window": "Deadline 2026-12-30",
+   "summary": "Deadline: December 30, 2026 Applications are open for the African Migration Health Policy Dialogue and Training Workshop 2027. Following the 2025 Winter School and the 2026 Spring School, the CoRE-MH is running an African...",
+   "tags": [
+    "Open to Africans"
+   ],
+   "kind": "feed",
+   "score": 5,
+   "source": "Opportunity Desk",
+   "addedAt": "2026-12-07"
   },
   {
    "id": "f-fff3fdbff460",
@@ -5258,30 +5138,6 @@
    "addedAt": "2026-12-20"
   },
   {
-   "id": "f-8757d622e209",
-   "title": "Mastercard Foundation and Arizona State University 2027 Innovation and Technology Scholarship: Fully Funded Master’s...",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/10/28/asu-and-mastercard-foundation-scholars-program-announce-remote-africa-based-coordinator-position/",
-   "category": "funding",
-   "level": [
-    "masters"
-   ],
-   "funding": "full",
-   "destination": "Africa",
-   "remote": false,
-   "medical": "specific",
-   "deadline": "2026-11-22",
-   "window": "Deadline 2026-11-22",
-   "summary": "Are you a young African professional looking for a fully funded master’s degree in technology, business analytics, computer science, engineering, or user experience? The 2027 Innovation and Technology Scholarship Application...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 4,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-10-28"
-  },
-  {
    "id": "f-42d71eec3685",
    "title": "Mastercard Foundation Scholarship Program at the African Leadership University (ALU)",
    "provider": "Listed on Opportunities for Youth",
@@ -5304,32 +5160,6 @@
    "score": 3,
    "source": "Opportunities for Youth",
    "addedAt": "2026-10-25"
-  },
-  {
-   "id": "f-8ef9d3ff6442",
-   "title": "Oxford University Weidenfeld-Hoffmann Full Scholarship and Leadership Programme(Fully-funded)",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/10/30/oxford-university-weidenfeld-hoffmann-full-scholarship-and-leadership-programmefully-funded/",
-   "category": "funding",
-   "level": [
-    "masters",
-    "phd",
-    "fellowship"
-   ],
-   "funding": "full",
-   "destination": "United Kingdom",
-   "remote": false,
-   "medical": "specific",
-   "deadline": null,
-   "window": "Deadline not stated in the listing. Open the link to confirm.",
-   "summary": "Key Details Oxford-Weidenfeld and Hoffmann Scholarships 2027/2028 Host Institution: University of Oxford, United Kingdom Scholarship Provider: Weidenfeld-Hoffmann Trust and University of Oxford Scholarship Name: Oxford-Weidenfeld...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 7,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-10-30"
   },
   {
    "id": "f-1d1db3ddb8b7",
@@ -5604,28 +5434,6 @@
    "addedAt": "2026-12-21"
   },
   {
-   "id": "f-439cb67bbe4e",
-   "title": "DELTAS Africa Platform 2027: Apply for Up to US$6 Million in Research Grants to Advance African-Led Scientific...",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/12/21/deltas-africa-platform-2027-apply-for-up-to-us6-million-in-research-grants-to-advance-african-led-scientific-innovation-health-research-and-institutional-development/",
-   "category": "research",
-   "level": [],
-   "funding": "unknown",
-   "destination": "Remote",
-   "remote": true,
-   "medical": "specific",
-   "deadline": "2027-02-19",
-   "window": "Deadline 2027-02-19",
-   "summary": "1. Overview of the DELTAS Africa Platform Funding Opportunity The DELTAS Africa Platform is a major pan-African research funding initiative intended to expand African-led scientific research, strengthen institutional capacity and...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 7,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-12-21"
-  },
-  {
    "id": "f-a3b4f5df15ff",
    "title": "SOAS CAMHRA Master’s Scholarships 2027/2028: Fully Funded Tuition for MA and MRes Students in Medical Anthropology and...",
    "provider": "Listed on Opportunities for Youth",
@@ -5700,30 +5508,6 @@
    "score": 2,
    "source": "Opportunities for Youth",
    "addedAt": "2026-12-01"
-  },
-  {
-   "id": "f-d03092f9265e",
-   "title": "UCL Global Mental Health MSc 2027: One-Year Master’s Degree in London for UK and International Students",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/11/11/ucl-global-mental-health-msc-2027-one-year-masters-degree-in-london-for-uk-and-international-students/",
-   "category": "funding",
-   "level": [
-    "masters"
-   ],
-   "funding": "unknown",
-   "destination": "United Kingdom",
-   "remote": false,
-   "medical": "specific",
-   "deadline": "2027-06-25",
-   "window": "Deadline 2027-06-25",
-   "summary": "The Global Mental Health MSc at University College London (UCL) is a postgraduate degree designed for graduates and professionals who want to understand mental health challenges across different countries and develop practical...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 10,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-11-11"
   },
   {
    "id": "f-c44ffd4a4792",
@@ -6061,6 +5845,150 @@
    "addedAt": "2026-11-26"
   },
   {
+   "id": "f-9cd05c6e0917",
+   "title": "2027–2028 CEGA Fellowship Program at UC Berkeley: Research Fellowship for East and West African Social Scientists",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/11/15/2027-2028-cega-fellowship-program-at-uc-berkeley-research-fellowship-for-east-and-west-african-social-scientists/",
+   "category": "research",
+   "level": [
+    "fellowship"
+   ],
+   "funding": "full",
+   "destination": "Remote",
+   "remote": true,
+   "medical": "specific",
+   "deadline": "2027-01-17",
+   "window": "Deadline 2027-01-17",
+   "summary": "The 2027–2028 Center for Effective Global Action (CEGA) Fellowship Program is inviting applications from qualified researchers and practitioners from East and West Africa who want to strengthen their expertise in impact...",
+   "tags": [
+    "Nigeria"
+   ],
+   "kind": "feed",
+   "score": 6,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-11-15"
+  },
+  {
+   "id": "f-d03092f9265e",
+   "title": "UCL Global Mental Health MSc 2027: One-Year Master’s Degree in London for UK and International Students",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/11/11/ucl-global-mental-health-msc-2027-one-year-masters-degree-in-london-for-uk-and-international-students/",
+   "category": "funding",
+   "level": [
+    "masters"
+   ],
+   "funding": "unknown",
+   "destination": "United Kingdom",
+   "remote": false,
+   "medical": "specific",
+   "deadline": "2027-06-25",
+   "window": "Deadline 2027-06-25",
+   "summary": "The Global Mental Health MSc at University College London (UCL) is a postgraduate degree designed for graduates and professionals who want to understand mental health challenges across different countries and develop practical...",
+   "tags": [
+    "Open to Africans"
+   ],
+   "kind": "feed",
+   "score": 10,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-11-11"
+  },
+  {
+   "id": "f-94b94ac50b21",
+   "title": "CDC Using Data to Improve Child and Adolescent Mental Health (CAMH) Mini-Course 2026–2028: Free Online Training with...",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/11/09/cdc-using-data-to-improve-child-and-adolescent-mental-health-camh-mini-course-2026-2028-free-online-training-with-continuing-education-credits/",
+   "category": "training",
+   "level": [],
+   "funding": "unknown",
+   "destination": "Remote",
+   "remote": true,
+   "medical": "specific",
+   "deadline": "2028-07-30",
+   "window": "Deadline 2028-07-30",
+   "summary": "The Using Data to Improve Child and Adolescent Mental Health (CAMH) Mini-Course is a free, web-based professional development opportunity designed to help public health professionals and other relevant practitioners understand how...",
+   "tags": [
+    "Open to Africans"
+   ],
+   "kind": "feed",
+   "score": 6,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-11-09"
+  },
+  {
+   "id": "f-8ef9d3ff6442",
+   "title": "Oxford University Weidenfeld-Hoffmann Full Scholarship and Leadership Programme(Fully-funded)",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/10/30/oxford-university-weidenfeld-hoffmann-full-scholarship-and-leadership-programmefully-funded/",
+   "category": "funding",
+   "level": [
+    "masters",
+    "phd",
+    "fellowship"
+   ],
+   "funding": "full",
+   "destination": "United Kingdom",
+   "remote": false,
+   "medical": "specific",
+   "deadline": null,
+   "window": "Deadline not stated in the listing. Open the link to confirm.",
+   "summary": "Key Details Oxford-Weidenfeld and Hoffmann Scholarships 2027/2028 Host Institution: University of Oxford, United Kingdom Scholarship Provider: Weidenfeld-Hoffmann Trust and University of Oxford Scholarship Name: Oxford-Weidenfeld...",
+   "tags": [
+    "Open to Africans"
+   ],
+   "kind": "feed",
+   "score": 7,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-10-30"
+  },
+  {
+   "id": "f-750808faedce",
+   "title": "GBD Fellowship 2027 at the University of Washington: Applications Open for Early-Career Global Health Researchers",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/10/29/gbd-fellowship-2027-at-the-university-of-washington-applications-open-for-early-career-global-health-researchers/",
+   "category": "research",
+   "level": [
+    "fellowship"
+   ],
+   "funding": "unknown",
+   "destination": "Remote",
+   "remote": true,
+   "medical": "specific",
+   "deadline": "2026-12-21",
+   "window": "Deadline 2026-12-21",
+   "summary": "Applications are now open for the 2027 Global Burden of Disease (GBD) Fellowship at the Institute for Health Metrics and Evaluation (IHME), University of Washington, in the United States. This fellowship offers an opportunity for...",
+   "tags": [
+    "Open to Africans"
+   ],
+   "kind": "feed",
+   "score": 7,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-10-29"
+  },
+  {
+   "id": "f-b86fd59ca3ef",
+   "title": "CDC Steven M. Teutsch Prevention Effectiveness Fellowship 2027: Apply for This Two-Year Public Health Fellowship",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/10/27/cdc-steven-m-teutsch-prevention-effectiveness-fellowship-2027-apply-for-this-two-year-public-health-fellowship/",
+   "category": "research",
+   "level": [
+    "fellowship"
+   ],
+   "funding": "full",
+   "destination": "United States",
+   "remote": false,
+   "medical": "specific",
+   "deadline": "2027-01-08",
+   "window": "Deadline 2027-01-08",
+   "summary": "Are you a public health professional with a strong interest in health economics, decision science, disease modelling, and evidence-based public health policy? The Steven M. Teutsch Prevention Effectiveness Fellowship at the U.S...",
+   "tags": [
+    "Open to Africans"
+   ],
+   "kind": "feed",
+   "score": 5,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-10-27"
+  },
+  {
    "id": "f-36a8d8772e7d",
    "title": "University of Chinese Academy of Sciences (UCAS) Scholarships 2027 in China – Fully Funded Master’s and PhD Scholarships...",
    "provider": "Listed on Opportunities for Youth",
@@ -6111,6 +6039,52 @@
    "score": 7,
    "source": "Opportunities for Youth",
    "addedAt": "2026-12-07"
+  },
+  {
+   "id": "f-d34109fe85d5",
+   "title": "Sojourners Fellowship Program 2027–2028 in the USA: Fully Funded Fellowship Offering $700 Monthly Stipend, Free...",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/12/21/sojourners-fellowship-program-2027-2028-in-the-usa-fully-funded-fellowship-offering-700-monthly-stipend-free-accommodation-health-insurance-and-professional-development/",
+   "category": "research",
+   "level": [
+    "fellowship"
+   ],
+   "funding": "full",
+   "destination": "Remote",
+   "remote": true,
+   "medical": "specific",
+   "deadline": "2027-03-12",
+   "window": "Deadline 2027-03-12",
+   "summary": "Introduction Applications are now open for the Sojourners Fellowship Program 2027–2028 , an exciting year-long professional development and Christian community fellowship taking place in Washington, D.C., United States of America...",
+   "tags": [
+    "Open to Africans"
+   ],
+   "kind": "feed",
+   "score": 6,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-12-21"
+  },
+  {
+   "id": "f-439cb67bbe4e",
+   "title": "DELTAS Africa Platform 2027: Apply for Up to US$6 Million in Research Grants to Advance African-Led Scientific...",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/12/21/deltas-africa-platform-2027-apply-for-up-to-us6-million-in-research-grants-to-advance-african-led-scientific-innovation-health-research-and-institutional-development/",
+   "category": "research",
+   "level": [],
+   "funding": "unknown",
+   "destination": "Remote",
+   "remote": true,
+   "medical": "specific",
+   "deadline": "2027-02-19",
+   "window": "Deadline 2027-02-19",
+   "summary": "1. Overview of the DELTAS Africa Platform Funding Opportunity The DELTAS Africa Platform is a major pan-African research funding initiative intended to expand African-led scientific research, strengthen institutional capacity and...",
+   "tags": [
+    "Open to Africans"
+   ],
+   "kind": "feed",
+   "score": 7,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-12-21"
   },
   {
    "id": "f-003bace15e09",
