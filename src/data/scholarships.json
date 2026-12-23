@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generatedAt": "2026-12-22T23:15:29.359Z",
+  "generatedAt": "2026-12-23T06:08:01.598Z",
   "total": 272,
   "curated": 40,
   "sources": [
@@ -13,24 +13,24 @@
    },
    {
     "name": "Opportunity Desk",
-    "ok": false,
-    "scanned": 0,
+    "ok": true,
+    "scanned": 10,
     "matched": 0,
-    "failed": 48
+    "failed": 47
    },
    {
     "name": "Opportunities for Youth",
     "ok": true,
-    "scanned": 359,
-    "matched": 161,
-    "failed": 2
+    "scanned": 379,
+    "matched": 168,
+    "failed": 0
    },
    {
     "name": "Funds for NGOs",
-    "ok": false,
-    "scanned": 0,
+    "ok": true,
+    "scanned": 25,
     "matched": 0,
-    "failed": 1
+    "failed": 0
    }
   ]
  },
@@ -59,7 +59,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-22T23:08:31.508Z"
+   "checkedAt": "2026-12-23T06:01:26.954Z"
   },
   {
    "id": "commonwealth-masters",
@@ -84,7 +84,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-22T23:08:31.508Z"
+   "checkedAt": "2026-12-23T06:01:26.954Z"
   },
   {
    "id": "commonwealth-phd",
@@ -109,7 +109,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-22T23:08:31.508Z"
+   "checkedAt": "2026-12-23T06:01:26.954Z"
   },
   {
    "id": "mastercard-foundation-scholars",
@@ -135,7 +135,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-22T23:08:31.508Z"
+   "checkedAt": "2026-12-23T06:01:26.954Z"
   },
   {
    "id": "daad-epos",
@@ -160,8 +160,8 @@
    "kind": "curated",
    "source": "Official page",
    "addedAt": "2026-10-03",
-   "linkStatus": "unreachable",
-   "checkedAt": "2026-12-22T23:08:31.508Z"
+   "linkStatus": "ok",
+   "checkedAt": "2026-12-23T06:01:26.954Z"
   },
   {
    "id": "fulbright-foreign-student",
@@ -187,7 +187,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-22T23:08:31.508Z"
+   "checkedAt": "2026-12-23T06:01:26.954Z"
   },
   {
    "id": "gates-cambridge",
@@ -213,7 +213,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-22T23:08:31.508Z"
+   "checkedAt": "2026-12-23T06:01:26.954Z"
   },
   {
    "id": "clarendon-oxford",
@@ -239,7 +239,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-22T23:08:31.508Z"
+   "checkedAt": "2026-12-23T06:01:26.954Z"
   },
   {
    "id": "rotary-peace",
@@ -265,7 +265,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-22T23:08:31.508Z"
+   "checkedAt": "2026-12-23T06:01:26.954Z"
   },
   {
    "id": "jjwbgsp",
@@ -290,7 +290,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-22T23:08:31.508Z"
+   "checkedAt": "2026-12-23T06:01:26.954Z"
   },
   {
    "id": "si-global-professionals",
@@ -316,7 +316,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-22T23:08:31.508Z"
+   "checkedAt": "2026-12-23T06:01:26.954Z"
   },
   {
    "id": "australia-awards-africa",
@@ -341,7 +341,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-12-22T23:08:31.508Z"
+   "checkedAt": "2026-12-23T06:01:26.954Z"
   },
   {
    "id": "erasmus-mundus",
@@ -366,7 +366,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-22T23:08:31.508Z"
+   "checkedAt": "2026-12-23T06:01:26.954Z"
   },
   {
    "id": "turkiye-burslari",
@@ -392,7 +392,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-22T23:08:31.508Z"
+   "checkedAt": "2026-12-23T06:01:26.954Z"
   },
   {
    "id": "csc-china",
@@ -418,7 +418,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-22T23:08:31.508Z"
+   "checkedAt": "2026-12-23T06:01:26.954Z"
   },
   {
    "id": "mandela-rhodes",
@@ -444,7 +444,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-22T23:08:31.508Z"
+   "checkedAt": "2026-12-23T06:01:26.954Z"
   },
   {
    "id": "lstm-nigeria",
@@ -470,7 +470,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-22T23:08:31.508Z"
+   "checkedAt": "2026-12-23T06:01:26.954Z"
   },
   {
    "id": "edctp-fellowships",
@@ -496,8 +496,8 @@
    "kind": "curated",
    "source": "Official page",
    "addedAt": "2026-10-03",
-   "linkStatus": "unreachable",
-   "checkedAt": "2026-12-22T23:08:31.508Z"
+   "linkStatus": "ok",
+   "checkedAt": "2026-12-23T06:01:26.954Z"
   },
   {
    "id": "fleming-fellowship",
@@ -523,7 +523,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-22T23:08:31.508Z"
+   "checkedAt": "2026-12-23T06:01:26.954Z"
   },
   {
    "id": "tdr-training",
@@ -550,7 +550,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-22T23:08:31.508Z"
+   "checkedAt": "2026-12-23T06:01:26.954Z"
   },
   {
    "id": "nlng-postgrad",
@@ -575,7 +575,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-12-22T23:08:31.508Z"
+   "checkedAt": "2026-12-23T06:01:26.954Z"
   },
   {
    "id": "tetfund-postgrad",
@@ -601,7 +601,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-22T23:08:31.508Z"
+   "checkedAt": "2026-12-23T06:01:26.954Z"
   },
   {
    "deadline": null,
@@ -625,7 +625,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-12-22T23:08:31.508Z"
+   "checkedAt": "2026-12-23T06:01:26.954Z"
   },
   {
    "deadline": null,
@@ -649,7 +649,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-22T23:08:31.508Z"
+   "checkedAt": "2026-12-23T06:01:26.954Z"
   },
   {
    "deadline": null,
@@ -673,7 +673,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-22T23:08:31.508Z"
+   "checkedAt": "2026-12-23T06:01:26.954Z"
   },
   {
    "deadline": null,
@@ -697,7 +697,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-22T23:08:31.508Z"
+   "checkedAt": "2026-12-23T06:01:26.954Z"
   },
   {
    "deadline": null,
@@ -721,7 +721,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-22T23:08:31.508Z"
+   "checkedAt": "2026-12-23T06:01:26.954Z"
   },
   {
    "deadline": null,
@@ -744,8 +744,8 @@
    "kind": "curated",
    "source": "Official page",
    "addedAt": "2026-10-03",
-   "linkStatus": "unreachable",
-   "checkedAt": "2026-12-22T23:08:31.508Z"
+   "linkStatus": "ok",
+   "checkedAt": "2026-12-23T06:01:26.954Z"
   },
   {
    "deadline": null,
@@ -771,7 +771,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-22T23:08:31.508Z"
+   "checkedAt": "2026-12-23T06:01:26.954Z"
   },
   {
    "deadline": null,
@@ -794,7 +794,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-22T23:08:31.508Z"
+   "checkedAt": "2026-12-23T06:01:26.954Z"
   },
   {
    "deadline": null,
@@ -818,7 +818,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-22T23:08:31.508Z"
+   "checkedAt": "2026-12-23T06:01:26.954Z"
   },
   {
    "deadline": null,
@@ -841,7 +841,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-12-22T23:08:31.508Z"
+   "checkedAt": "2026-12-23T06:01:26.954Z"
   },
   {
    "deadline": null,
@@ -865,7 +865,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-22T23:08:31.508Z"
+   "checkedAt": "2026-12-23T06:01:26.954Z"
   },
   {
    "deadline": null,
@@ -889,7 +889,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-22T23:08:31.508Z"
+   "checkedAt": "2026-12-23T06:01:26.954Z"
   },
   {
    "deadline": null,
@@ -913,7 +913,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-22T23:08:31.508Z"
+   "checkedAt": "2026-12-23T06:01:26.954Z"
   },
   {
    "deadline": null,
@@ -937,7 +937,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-22T23:08:31.508Z"
+   "checkedAt": "2026-12-23T06:01:26.954Z"
   },
   {
    "deadline": null,
@@ -961,7 +961,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-22T23:08:31.508Z"
+   "checkedAt": "2026-12-23T06:01:26.954Z"
   },
   {
    "deadline": null,
@@ -985,7 +985,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-22T23:08:31.508Z"
+   "checkedAt": "2026-12-23T06:01:26.954Z"
   },
   {
    "deadline": null,
@@ -1009,7 +1009,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-22T23:08:31.508Z"
+   "checkedAt": "2026-12-23T06:01:26.954Z"
   },
   {
    "deadline": null,
@@ -1033,7 +1033,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-22T23:08:31.508Z"
+   "checkedAt": "2026-12-23T06:01:26.954Z"
   },
   {
    "category": "funding",
@@ -1507,30 +1507,6 @@
    "score": 6,
    "source": "Opportunities for Youth",
    "addedAt": "2026-10-19"
-  },
-  {
-   "category": "funding",
-   "remote": false,
-   "id": "f-2b89707d9ac1",
-   "title": "TWAS Visiting Expert Programme 2026 for scientists in developing countries.",
-   "provider": "Listed on Opportunities for Africans",
-   "url": "https://www.opportunitiesforafricans.com/twas-visiting-expert-programme-2026-for-scientists-in-developing-countries/",
-   "level": [
-    "masters"
-   ],
-   "funding": "unknown",
-   "destination": "Varies",
-   "medical": "open",
-   "deadline": "2026-11-23",
-   "window": "Deadline 2026-11-23",
-   "summary": "Application Deadline: 23 November 2026 Applications are now open for the 2026 TWAS Visiting Expert Programme. This programme provides institutions and research groups in developing countries, especially the Least Developed The...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 2,
-   "source": "Opportunities for Africans",
-   "addedAt": "2026-09-30"
   },
   {
    "category": "funding",
@@ -4344,55 +4320,6 @@
   {
    "category": "funding",
    "remote": false,
-   "id": "f-d69de68c9048",
-   "title": "UNCCD Land Heroes 2027–2028: Global Call for Applications – USD 1,000 Grant, International Recognition and Leadership...",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/12/11/unccd-land-heroes-2027-2028-global-call-for-applications-usd-1000-grant-international-recognition-and-leadership-opportunities-for-young-people/",
-   "level": [
-    "masters"
-   ],
-   "funding": "unknown",
-   "destination": "Varies",
-   "medical": "open",
-   "deadline": "2027-01-15",
-   "window": "Deadline 2027-01-15",
-   "summary": "The United Nations Convention to Combat Desertification (UNCCD) has announced a global call for applications for its UNCCD Land Heroes Initiative 2027–2028 , inviting young environmental leaders, individuals and youth-focused...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 5,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-12-11"
-  },
-  {
-   "category": "funding",
-   "remote": false,
-   "id": "f-a8a7a67caf83",
-   "title": "NSF AccelPhD Funding Opportunity 2027: Up to $6 Million in Grants to Transform STEM Education Through Accelerated...",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/12/10/nsf-accelphd-funding-opportunity-2027-up-to-6-million-in-grants-to-transform-stem-education-through-accelerated-bachelors-to-phd-programmes/",
-   "level": [
-    "phd",
-    "fellowship"
-   ],
-   "funding": "unknown",
-   "destination": "United States",
-   "medical": "specific",
-   "deadline": "2027-03-03",
-   "window": "Deadline 2027-03-03",
-   "summary": "The United States National Science Foundation (NSF) has announced a new funding opportunity under its Accelerated Bachelor’s to PhD (AccelPhD) programme, designed to transform how students are prepared for advanced scientific...",
-   "tags": [
-    "Check eligibility"
-   ],
-   "kind": "feed",
-   "score": 2,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-12-10"
-  },
-  {
-   "category": "funding",
-   "remote": false,
    "id": "f-c6a2bfead4c6",
    "title": "The UNIQLO Global Management Program 2027 for undergraduates and postgraduates worldwide (Fully Funded to Tokyo, Japan)",
    "provider": "Listed on Opportunities for Africans",
@@ -4438,6 +4365,30 @@
    "score": 3,
    "source": "Opportunities for Africans",
    "addedAt": "2026-10-16"
+  },
+  {
+   "category": "funding",
+   "remote": false,
+   "id": "f-5c260952edad",
+   "title": "Master of Global Challenges 2027 in the Netherlands with Scholarships of Up to €6,200 for East African Professionals",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/11/25/master-of-global-challenges-2027-in-the-netherlands-with-scholarships-of-up-to-e6200-for-east-african-professionals/",
+   "level": [
+    "masters"
+   ],
+   "funding": "unknown",
+   "destination": "Netherlands",
+   "medical": "specific",
+   "deadline": "2026-11-30",
+   "window": "Deadline 2026-11-30",
+   "summary": "The Master of Global Challenges 2027 offers an exciting opportunity for professionals working in international development to advance their academic qualifications, strengthen their leadership capabilities and develop practical...",
+   "tags": [
+    "Open to Africans"
+   ],
+   "kind": "feed",
+   "score": 3,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-11-25"
   },
   {
    "id": "f-d418b4976892",
@@ -5067,31 +5018,6 @@
    "addedAt": "2026-11-26"
   },
   {
-   "id": "f-94141bf0ab8c",
-   "title": "Stipendium Hungaricum Scholarship 2027/2028 in Hungary – Fully Funded Bachelor's, Master's and PhD Scholarships",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/12/15/stipendium-hungaricum-scholarship-2027-2028-in-hungary-fully-funded-bachelors-masters-and-phd-scholarships/",
-   "category": "funding",
-   "level": [
-    "masters",
-    "phd"
-   ],
-   "funding": "full",
-   "destination": "Varies",
-   "remote": false,
-   "medical": "specific",
-   "deadline": "2027-01-15",
-   "window": "Deadline 2027-01-15",
-   "summary": "The Stipendium Hungaricum Scholarship Programme 2027/2028 is now accepting applications from international students who wish to pursue higher education in Hungary. This prestigious scholarship programme offers international...",
-   "tags": [
-    "Check eligibility"
-   ],
-   "kind": "feed",
-   "score": 3,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-12-15"
-  },
-  {
    "id": "f-619d5d0e2ed9",
    "title": "OpenAlex Global Health Research Funding Opportunity 2027: Earn $25,000 USD to Conduct a Worldwide Health Research...",
    "provider": "Listed on Opportunities for Youth",
@@ -5164,6 +5090,31 @@
    "score": 4,
    "source": "Opportunities for Youth",
    "addedAt": "2026-12-10"
+  },
+  {
+   "id": "f-14e6d5bf265d",
+   "title": "Fully Funded PhD Studentship in Public Leadership and Social Enterprise at The Open University, UK – 2027/2028",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/12/23/fully-funded-phd-studentship-in-public-leadership-and-social-enterprise-at-the-open-university-uk-2027-2028/",
+   "category": "funding",
+   "level": [
+    "masters",
+    "phd"
+   ],
+   "funding": "full",
+   "destination": "United Kingdom",
+   "remote": false,
+   "medical": "specific",
+   "deadline": "2027-01-31",
+   "window": "Deadline 2027-01-31",
+   "summary": "Are you an aspiring researcher interested in public leadership, social entrepreneurship, inclusion, entrepreneurial identity, and the role of business in addressing social inequalities? The Open University in the United Kingdom is...",
+   "tags": [
+    "Check eligibility"
+   ],
+   "kind": "feed",
+   "score": 3,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-12-23"
   },
   {
    "id": "f-512543da5ac4",
@@ -5484,28 +5435,28 @@
    "addedAt": "2026-11-26"
   },
   {
-   "id": "f-5c260952edad",
-   "title": "Master of Global Challenges 2027 in the Netherlands with Scholarships of Up to €6,200 for East African Professionals",
+   "id": "f-e74cea8c4ebc",
+   "title": "EMILDAI 2027–2029 Scholarships: Study for a Master’s Degree in Europe with a Fully Funded Erasmus Mundus Scholarship...",
    "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/11/25/master-of-global-challenges-2027-in-the-netherlands-with-scholarships-of-up-to-e6200-for-east-african-professionals/",
+   "url": "https://opportunitiesforyouth.org/2026/12/23/emildai-2027-2029-scholarships-study-for-a-masters-degree-in-europe-with-a-fully-funded-erasmus-mundus-scholarship-worth-e1400-monthly/",
    "category": "funding",
    "level": [
     "masters"
    ],
-   "funding": "unknown",
-   "destination": "Netherlands",
+   "funding": "full",
+   "destination": "Varies",
    "remote": false,
-   "medical": "specific",
-   "deadline": "2026-11-30",
-   "window": "Deadline 2026-11-30",
-   "summary": "The Master of Global Challenges 2027 offers an exciting opportunity for professionals working in international development to advance their academic qualifications, strengthen their leadership capabilities and develop practical...",
+   "medical": "open",
+   "deadline": "2027-01-17",
+   "window": "Deadline 2027-01-17",
+   "summary": "Are you an ambitious graduate looking to pursue an international master's degree in Europe, develop advanced expertise in digital technologies, data governance or cybersecurity, and gain exposure to different European academic...",
    "tags": [
     "Open to Africans"
    ],
    "kind": "feed",
    "score": 3,
    "source": "Opportunities for Youth",
-   "addedAt": "2026-11-25"
+   "addedAt": "2026-12-23"
   },
   {
    "id": "f-47ad68cbf733",
@@ -5555,28 +5506,6 @@
    "score": 7,
    "source": "Opportunities for Youth",
    "addedAt": "2026-12-17"
-  },
-  {
-   "id": "f-b69958a9b8af",
-   "title": "Free WHO Academy Online Course on Primary Health Care 2029: Enrol in the Short Course and Earn a WHO Award of Completion",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/12/11/free-who-academy-online-course-on-primary-health-care-2029-enrol-in-the-short-course-and-earn-a-who-award-of-completion/",
-   "category": "training",
-   "level": [],
-   "funding": "unknown",
-   "destination": "Remote",
-   "remote": true,
-   "medical": "specific",
-   "deadline": "2029-04-14",
-   "window": "Deadline 2029-04-14",
-   "summary": "The World Health Organization (WHO), through its WHO Academy, is offering an online learning opportunity titled The Primary Health Care Approach: A Short Course . This course is designed to equip health professionals, health...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 6,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-12-11"
   },
   {
    "id": "f-529bd67e14e4",
@@ -5752,28 +5681,6 @@
    "addedAt": "2026-12-16"
   },
   {
-   "id": "f-c49fd3d30843",
-   "title": "WHO Internship 2027 in Switzerland: Performance, Financing and Delivery – A 24-Week Opportunity in Global Health Policy...",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/12/17/who-internship-2027-in-switzerland-performance-financing-and-delivery-a-24-week-opportunity-in-global-health-policy-and-health-economics/",
-   "category": "volunteer",
-   "level": [],
-   "funding": "full",
-   "destination": "Remote",
-   "remote": true,
-   "medical": "specific",
-   "deadline": "2026-12-22",
-   "window": "Deadline 2026-12-22",
-   "summary": "Are you a university student or recent graduate interested in global health, health economics, public health policy, healthcare financing, and international development? The World Health Organization (WHO) is offering an exciting...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 6,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-12-17"
-  },
-  {
    "id": "f-d31edecfc206",
    "title": "UNIDIR Graduate Professional Programme 2027: Two Paid Opportunities in Weapons of Mass Destruction Research, Disarmament...",
    "provider": "Listed on Opportunities for Youth",
@@ -5868,32 +5775,6 @@
    "score": 7,
    "source": "Opportunities for Youth",
    "addedAt": "2026-12-17"
-  },
-  {
-   "id": "f-2fbb9283f3e1",
-   "title": "WAHO 36 Fully Funded Master's and PhD Scholarships in Public Health 2026-2027 Study in West Africa",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/12/09/waho-36-fully-funded-masters-and-phd-scholarships-in-public-health-2026-2027-study-in-west-africa/",
-   "category": "funding",
-   "level": [
-    "masters",
-    "phd",
-    "fellowship"
-   ],
-   "funding": "full",
-   "destination": "Varies",
-   "remote": false,
-   "medical": "specific",
-   "deadline": "2026-12-31",
-   "window": "Deadline 2026-12-31",
-   "summary": "The West African Health Organisation (WAHO), in collaboration with the Association Galien Africa (AGA), is inviting applications for its 2026–2027 Public Health Scholarship Programme. This initiative offers 36 fully funded...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 11,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-12-09"
   },
   {
    "id": "f-4a826efa19c0",
@@ -6329,6 +6210,52 @@
    "addedAt": "2026-12-21"
   },
   {
+   "id": "f-003bace15e09",
+   "title": "TechLeaders 2027: Fully Funded 7-Week Professional Exchange Programme in the USA for Emerging Technology Professionals –...",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/12/10/techleaders-2027-fully-funded-7-week-professional-exchange-programme-in-the-usa-for-emerging-technology-professionals-applications-now-open/",
+   "category": "funding",
+   "level": [
+    "masters"
+   ],
+   "funding": "full",
+   "destination": "United States",
+   "remote": false,
+   "medical": "specific",
+   "deadline": "2027-02-02",
+   "window": "Deadline 2027-02-02",
+   "summary": "Technology professionals looking to strengthen their expertise, develop leadership skills and build international professional networks have an exciting opportunity through the TechLeaders: Critical Emerging Technologies Exchange...",
+   "tags": [
+    "Open to Africans"
+   ],
+   "kind": "feed",
+   "score": 7,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-12-10"
+  },
+  {
+   "id": "f-c49fd3d30843",
+   "title": "WHO Internship 2027 in Switzerland: Performance, Financing and Delivery – A 24-Week Opportunity in Global Health Policy...",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/12/17/who-internship-2027-in-switzerland-performance-financing-and-delivery-a-24-week-opportunity-in-global-health-policy-and-health-economics/",
+   "category": "volunteer",
+   "level": [],
+   "funding": "full",
+   "destination": "Remote",
+   "remote": true,
+   "medical": "specific",
+   "deadline": "2026-12-22",
+   "window": "Deadline 2026-12-22",
+   "summary": "Are you a university student or recent graduate interested in global health, health economics, public health policy, healthcare financing, and international development? The World Health Organization (WHO) is offering an exciting...",
+   "tags": [
+    "Open to Africans"
+   ],
+   "kind": "feed",
+   "score": 6,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-12-17"
+  },
+  {
    "id": "f-e516c7312ced",
    "title": "Columbia University SPS CUNY Fellowship 2027: Fully Funded Master’s Scholarship in the United States for Recent CUNY...",
    "provider": "Listed on Opportunities for Youth",
@@ -6354,28 +6281,51 @@
    "addedAt": "2026-12-17"
   },
   {
-   "id": "f-003bace15e09",
-   "title": "TechLeaders 2027: Fully Funded 7-Week Professional Exchange Programme in the USA for Emerging Technology Professionals –...",
+   "id": "f-94141bf0ab8c",
+   "title": "Stipendium Hungaricum Scholarship 2027/2028 in Hungary – Fully Funded Bachelor's, Master's and PhD Scholarships",
    "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/12/10/techleaders-2027-fully-funded-7-week-professional-exchange-programme-in-the-usa-for-emerging-technology-professionals-applications-now-open/",
+   "url": "https://opportunitiesforyouth.org/2026/12/15/stipendium-hungaricum-scholarship-2027-2028-in-hungary-fully-funded-bachelors-masters-and-phd-scholarships/",
    "category": "funding",
    "level": [
-    "masters"
+    "masters",
+    "phd"
    ],
    "funding": "full",
-   "destination": "United States",
+   "destination": "Varies",
    "remote": false,
    "medical": "specific",
-   "deadline": "2027-02-02",
-   "window": "Deadline 2027-02-02",
-   "summary": "Technology professionals looking to strengthen their expertise, develop leadership skills and build international professional networks have an exciting opportunity through the TechLeaders: Critical Emerging Technologies Exchange...",
+   "deadline": "2027-01-15",
+   "window": "Deadline 2027-01-15",
+   "summary": "The Stipendium Hungaricum Scholarship Programme 2027/2028 is now accepting applications from international students who wish to pursue higher education in Hungary. This prestigious scholarship programme offers international...",
+   "tags": [
+    "Check eligibility"
+   ],
+   "kind": "feed",
+   "score": 3,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-12-15"
+  },
+  {
+   "id": "f-b69958a9b8af",
+   "title": "Free WHO Academy Online Course on Primary Health Care 2029: Enrol in the Short Course and Earn a WHO Award of Completion",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/12/11/free-who-academy-online-course-on-primary-health-care-2029-enrol-in-the-short-course-and-earn-a-who-award-of-completion/",
+   "category": "training",
+   "level": [],
+   "funding": "unknown",
+   "destination": "Remote",
+   "remote": true,
+   "medical": "specific",
+   "deadline": "2029-04-14",
+   "window": "Deadline 2029-04-14",
+   "summary": "The World Health Organization (WHO), through its WHO Academy, is offering an online learning opportunity titled The Primary Health Care Approach: A Short Course . This course is designed to equip health professionals, health...",
    "tags": [
     "Open to Africans"
    ],
    "kind": "feed",
-   "score": 7,
+   "score": 6,
    "source": "Opportunities for Youth",
-   "addedAt": "2026-12-10"
+   "addedAt": "2026-12-11"
   },
   {
    "id": "f-01c254e9e0d1",
@@ -6499,6 +6449,81 @@
    "score": 9,
    "source": "Opportunities for Youth",
    "addedAt": "2026-12-17"
+  },
+  {
+   "id": "f-d69de68c9048",
+   "title": "UNCCD Land Heroes 2027–2028: Global Call for Applications – USD 1,000 Grant, International Recognition and Leadership...",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/12/11/unccd-land-heroes-2027-2028-global-call-for-applications-usd-1000-grant-international-recognition-and-leadership-opportunities-for-young-people/",
+   "category": "funding",
+   "level": [
+    "masters"
+   ],
+   "funding": "unknown",
+   "destination": "Varies",
+   "remote": false,
+   "medical": "open",
+   "deadline": "2027-01-15",
+   "window": "Deadline 2027-01-15",
+   "summary": "The United Nations Convention to Combat Desertification (UNCCD) has announced a global call for applications for its UNCCD Land Heroes Initiative 2027–2028 , inviting young environmental leaders, individuals and youth-focused...",
+   "tags": [
+    "Open to Africans"
+   ],
+   "kind": "feed",
+   "score": 5,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-12-11"
+  },
+  {
+   "id": "f-a8a7a67caf83",
+   "title": "NSF AccelPhD Funding Opportunity 2027: Up to $6 Million in Grants to Transform STEM Education Through Accelerated...",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/12/10/nsf-accelphd-funding-opportunity-2027-up-to-6-million-in-grants-to-transform-stem-education-through-accelerated-bachelors-to-phd-programmes/",
+   "category": "funding",
+   "level": [
+    "phd",
+    "fellowship"
+   ],
+   "funding": "unknown",
+   "destination": "United States",
+   "remote": false,
+   "medical": "specific",
+   "deadline": "2027-03-03",
+   "window": "Deadline 2027-03-03",
+   "summary": "The United States National Science Foundation (NSF) has announced a new funding opportunity under its Accelerated Bachelor’s to PhD (AccelPhD) programme, designed to transform how students are prepared for advanced scientific...",
+   "tags": [
+    "Check eligibility"
+   ],
+   "kind": "feed",
+   "score": 2,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-12-10"
+  },
+  {
+   "id": "f-2fbb9283f3e1",
+   "title": "WAHO 36 Fully Funded Master's and PhD Scholarships in Public Health 2026-2027 Study in West Africa",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/12/09/waho-36-fully-funded-masters-and-phd-scholarships-in-public-health-2026-2027-study-in-west-africa/",
+   "category": "funding",
+   "level": [
+    "masters",
+    "phd",
+    "fellowship"
+   ],
+   "funding": "full",
+   "destination": "Varies",
+   "remote": false,
+   "medical": "specific",
+   "deadline": "2026-12-31",
+   "window": "Deadline 2026-12-31",
+   "summary": "The West African Health Organisation (WAHO), in collaboration with the Association Galien Africa (AGA), is inviting applications for its 2026–2027 Public Health Scholarship Programme. This initiative offers 36 fully funded...",
+   "tags": [
+    "Open to Africans"
+   ],
+   "kind": "feed",
+   "score": 11,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-12-09"
   },
   {
    "id": "f-5a5b08a41cb7",
@@ -6671,28 +6696,6 @@
    "score": 3,
    "source": "Opportunities for Youth",
    "addedAt": "2026-10-26"
-  },
-  {
-   "id": "f-46f93d6ab7dc",
-   "title": "WHO Europe Summer School 2027 in France: Free Public Health Training on Systems Thinking, NCD Prevention and Healthy...",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/10/23/who-europe-summer-school-2027-in-france-free-public-health-training-on-systems-thinking-ncd-prevention-and-healthy-ageing/",
-   "category": "training",
-   "level": [],
-   "funding": "full",
-   "destination": "Remote",
-   "remote": true,
-   "medical": "specific",
-   "deadline": "2026-11-23",
-   "window": "Deadline 2026-11-23",
-   "summary": "The World Health Organization (WHO) Regional Office for Europe is inviting applications for its 2027 Summer School on Systems Thinking and Innovation for the Prevention of Noncommunicable Diseases and a Healthy Ageing Population...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 6,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-10-23"
   }
  ]
 }
