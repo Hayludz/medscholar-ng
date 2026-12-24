@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generatedAt": "2026-12-24T13:56:18.497Z",
-  "total": 270,
+  "generatedAt": "2026-12-24T22:58:32.321Z",
+  "total": 271,
   "curated": 40,
   "sources": [
    {
@@ -22,7 +22,7 @@
     "name": "Opportunities for Youth",
     "ok": true,
     "scanned": 379,
-    "matched": 168,
+    "matched": 169,
     "failed": 0
    },
    {
@@ -59,7 +59,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-24T13:54:26.282Z"
+   "checkedAt": "2026-12-24T22:56:30.890Z"
   },
   {
    "id": "commonwealth-masters",
@@ -84,7 +84,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-24T13:54:26.282Z"
+   "checkedAt": "2026-12-24T22:56:30.890Z"
   },
   {
    "id": "commonwealth-phd",
@@ -109,7 +109,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-24T13:54:26.282Z"
+   "checkedAt": "2026-12-24T22:56:30.890Z"
   },
   {
    "id": "mastercard-foundation-scholars",
@@ -135,7 +135,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-24T13:54:26.282Z"
+   "checkedAt": "2026-12-24T22:56:30.890Z"
   },
   {
    "id": "daad-epos",
@@ -160,8 +160,8 @@
    "kind": "curated",
    "source": "Official page",
    "addedAt": "2026-10-03",
-   "linkStatus": "ok",
-   "checkedAt": "2026-12-24T13:54:26.282Z"
+   "linkStatus": "unreachable",
+   "checkedAt": "2026-12-24T22:56:30.890Z"
   },
   {
    "id": "fulbright-foreign-student",
@@ -187,7 +187,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-24T13:54:26.282Z"
+   "checkedAt": "2026-12-24T22:56:30.890Z"
   },
   {
    "id": "gates-cambridge",
@@ -213,7 +213,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-24T13:54:26.282Z"
+   "checkedAt": "2026-12-24T22:56:30.890Z"
   },
   {
    "id": "clarendon-oxford",
@@ -239,7 +239,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-24T13:54:26.282Z"
+   "checkedAt": "2026-12-24T22:56:30.890Z"
   },
   {
    "id": "rotary-peace",
@@ -265,7 +265,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-24T13:54:26.282Z"
+   "checkedAt": "2026-12-24T22:56:30.890Z"
   },
   {
    "id": "jjwbgsp",
@@ -290,7 +290,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-24T13:54:26.282Z"
+   "checkedAt": "2026-12-24T22:56:30.890Z"
   },
   {
    "id": "si-global-professionals",
@@ -316,7 +316,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-24T13:54:26.282Z"
+   "checkedAt": "2026-12-24T22:56:30.890Z"
   },
   {
    "id": "australia-awards-africa",
@@ -341,7 +341,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-12-24T13:54:26.282Z"
+   "checkedAt": "2026-12-24T22:56:30.890Z"
   },
   {
    "id": "erasmus-mundus",
@@ -366,7 +366,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-24T13:54:26.282Z"
+   "checkedAt": "2026-12-24T22:56:30.890Z"
   },
   {
    "id": "turkiye-burslari",
@@ -392,7 +392,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-24T13:54:26.282Z"
+   "checkedAt": "2026-12-24T22:56:30.890Z"
   },
   {
    "id": "csc-china",
@@ -418,7 +418,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-24T13:54:26.282Z"
+   "checkedAt": "2026-12-24T22:56:30.890Z"
   },
   {
    "id": "mandela-rhodes",
@@ -444,7 +444,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-24T13:54:26.282Z"
+   "checkedAt": "2026-12-24T22:56:30.890Z"
   },
   {
    "id": "lstm-nigeria",
@@ -470,7 +470,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-24T13:54:26.282Z"
+   "checkedAt": "2026-12-24T22:56:30.890Z"
   },
   {
    "id": "edctp-fellowships",
@@ -496,8 +496,8 @@
    "kind": "curated",
    "source": "Official page",
    "addedAt": "2026-10-03",
-   "linkStatus": "ok",
-   "checkedAt": "2026-12-24T13:54:26.282Z"
+   "linkStatus": "unreachable",
+   "checkedAt": "2026-12-24T22:56:30.890Z"
   },
   {
    "id": "fleming-fellowship",
@@ -523,7 +523,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-24T13:54:26.282Z"
+   "checkedAt": "2026-12-24T22:56:30.890Z"
   },
   {
    "id": "tdr-training",
@@ -550,7 +550,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-24T13:54:26.282Z"
+   "checkedAt": "2026-12-24T22:56:30.890Z"
   },
   {
    "id": "nlng-postgrad",
@@ -575,7 +575,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-12-24T13:54:26.282Z"
+   "checkedAt": "2026-12-24T22:56:30.890Z"
   },
   {
    "id": "tetfund-postgrad",
@@ -601,7 +601,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-24T13:54:26.282Z"
+   "checkedAt": "2026-12-24T22:56:30.890Z"
   },
   {
    "deadline": null,
@@ -625,7 +625,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-12-24T13:54:26.282Z"
+   "checkedAt": "2026-12-24T22:56:30.890Z"
   },
   {
    "deadline": null,
@@ -649,7 +649,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-24T13:54:26.282Z"
+   "checkedAt": "2026-12-24T22:56:30.890Z"
   },
   {
    "deadline": null,
@@ -673,7 +673,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-24T13:54:26.282Z"
+   "checkedAt": "2026-12-24T22:56:30.890Z"
   },
   {
    "deadline": null,
@@ -697,7 +697,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-24T13:54:26.282Z"
+   "checkedAt": "2026-12-24T22:56:30.890Z"
   },
   {
    "deadline": null,
@@ -721,7 +721,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-24T13:54:26.282Z"
+   "checkedAt": "2026-12-24T22:56:30.890Z"
   },
   {
    "deadline": null,
@@ -744,8 +744,8 @@
    "kind": "curated",
    "source": "Official page",
    "addedAt": "2026-10-03",
-   "linkStatus": "ok",
-   "checkedAt": "2026-12-24T13:54:26.282Z"
+   "linkStatus": "unreachable",
+   "checkedAt": "2026-12-24T22:56:30.890Z"
   },
   {
    "deadline": null,
@@ -771,7 +771,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-24T13:54:26.282Z"
+   "checkedAt": "2026-12-24T22:56:30.890Z"
   },
   {
    "deadline": null,
@@ -794,7 +794,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-24T13:54:26.282Z"
+   "checkedAt": "2026-12-24T22:56:30.890Z"
   },
   {
    "deadline": null,
@@ -818,7 +818,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-24T13:54:26.282Z"
+   "checkedAt": "2026-12-24T22:56:30.890Z"
   },
   {
    "deadline": null,
@@ -841,7 +841,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-12-24T13:54:26.282Z"
+   "checkedAt": "2026-12-24T22:56:30.890Z"
   },
   {
    "deadline": null,
@@ -865,7 +865,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-24T13:54:26.282Z"
+   "checkedAt": "2026-12-24T22:56:30.890Z"
   },
   {
    "deadline": null,
@@ -889,7 +889,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-24T13:54:26.282Z"
+   "checkedAt": "2026-12-24T22:56:30.890Z"
   },
   {
    "deadline": null,
@@ -913,7 +913,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-24T13:54:26.282Z"
+   "checkedAt": "2026-12-24T22:56:30.890Z"
   },
   {
    "deadline": null,
@@ -937,7 +937,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-24T13:54:26.282Z"
+   "checkedAt": "2026-12-24T22:56:30.890Z"
   },
   {
    "deadline": null,
@@ -961,7 +961,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-24T13:54:26.282Z"
+   "checkedAt": "2026-12-24T22:56:30.890Z"
   },
   {
    "deadline": null,
@@ -985,7 +985,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-24T13:54:26.282Z"
+   "checkedAt": "2026-12-24T22:56:30.890Z"
   },
   {
    "deadline": null,
@@ -1009,7 +1009,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-24T13:54:26.282Z"
+   "checkedAt": "2026-12-24T22:56:30.890Z"
   },
   {
    "deadline": null,
@@ -1033,7 +1033,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-24T13:54:26.282Z"
+   "checkedAt": "2026-12-24T22:56:30.890Z"
   },
   {
    "category": "funding",
@@ -4224,6 +4224,57 @@
    "addedAt": "2026-12-20"
   },
   {
+   "category": "funding",
+   "remote": false,
+   "id": "f-2044668b3e08",
+   "title": "INTERACT-Africa Scholarships 2026/2027: Fully Funded Postgraduate Research Opportunities in Kenya, Uganda, Tanzania and...",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/11/26/interact-africa-scholarships-2026-2027-fully-funded-postgraduate-research-opportunities-in-kenya-uganda-tanzania-and-ethiopia-apply-for-msc-and-phd-mobility-grants-worth-up-to-e1230-per/",
+   "level": [
+    "masters",
+    "phd",
+    "fellowship",
+    "research"
+   ],
+   "funding": "full",
+   "destination": "Africa",
+   "medical": "specific",
+   "deadline": "2027-01-01",
+   "window": "Deadline 2027-01-01",
+   "summary": "African postgraduate students seeking international academic exposure, advanced research opportunities and financial support for their studies have a new opportunity through the INTERACT-Africa Project. The project has announced...",
+   "tags": [
+    "Open to Africans"
+   ],
+   "kind": "feed",
+   "score": 4,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-11-26"
+  },
+  {
+   "category": "funding",
+   "remote": false,
+   "id": "f-e81f4dbd7d1f",
+   "title": "CERN Opportunities 2027-2 in Switzerland: Earn Up to CHF 3,907 Monthly Through Fully Funded Technical, Administrative...",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/12/16/cern-opportunities-2027-2-in-switzerland-earn-up-to-chf-3907-monthly-through-fully-funded-technical-administrative-and-doctoral-student-programmes/",
+   "level": [
+    "phd"
+   ],
+   "funding": "full",
+   "destination": "Switzerland",
+   "medical": "specific",
+   "deadline": "2027-03-03",
+   "window": "Deadline 2027-03-03",
+   "summary": "The European Organization for Nuclear Research (CERN) is inviting applications for its 2027-2 Technical Studentship, Administrative Student Programme, and Doctoral Student Programme in Geneva, Switzerland. These opportunities...",
+   "tags": [
+    "Check eligibility"
+   ],
+   "kind": "feed",
+   "score": 7,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-12-16"
+  },
+  {
    "id": "f-d418b4976892",
    "title": "The International Monetary Fund (IMF) Research Analyst Program (RAP) 2027 for young professionals",
    "provider": "Listed on Opportunities for Africans",
@@ -5359,33 +5410,6 @@
    "addedAt": "2026-11-30"
   },
   {
-   "id": "f-2044668b3e08",
-   "title": "INTERACT-Africa Scholarships 2026/2027: Fully Funded Postgraduate Research Opportunities in Kenya, Uganda, Tanzania and...",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/11/26/interact-africa-scholarships-2026-2027-fully-funded-postgraduate-research-opportunities-in-kenya-uganda-tanzania-and-ethiopia-apply-for-msc-and-phd-mobility-grants-worth-up-to-e1230-per/",
-   "category": "funding",
-   "level": [
-    "masters",
-    "phd",
-    "fellowship",
-    "research"
-   ],
-   "funding": "full",
-   "destination": "Africa",
-   "remote": false,
-   "medical": "specific",
-   "deadline": "2027-01-01",
-   "window": "Deadline 2027-01-01",
-   "summary": "African postgraduate students seeking international academic exposure, advanced research opportunities and financial support for their studies have a new opportunity through the INTERACT-Africa Project. The project has announced...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 4,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-11-26"
-  },
-  {
    "id": "f-e74cea8c4ebc",
    "title": "EMILDAI 2027–2029 Scholarships: Study for a Master’s Degree in Europe with a Fully Funded Erasmus Mundus Scholarship...",
    "provider": "Listed on Opportunities for Youth",
@@ -5606,30 +5630,6 @@
    "score": 3,
    "source": "Opportunities for Youth",
    "addedAt": "2026-12-17"
-  },
-  {
-   "id": "f-e81f4dbd7d1f",
-   "title": "CERN Opportunities 2027-2 in Switzerland: Earn Up to CHF 3,907 Monthly Through Fully Funded Technical, Administrative...",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/12/16/cern-opportunities-2027-2-in-switzerland-earn-up-to-chf-3907-monthly-through-fully-funded-technical-administrative-and-doctoral-student-programmes/",
-   "category": "funding",
-   "level": [
-    "phd"
-   ],
-   "funding": "full",
-   "destination": "Switzerland",
-   "remote": false,
-   "medical": "specific",
-   "deadline": "2027-03-03",
-   "window": "Deadline 2027-03-03",
-   "summary": "The European Organization for Nuclear Research (CERN) is inviting applications for its 2027-2 Technical Studentship, Administrative Student Programme, and Doctoral Student Programme in Geneva, Switzerland. These opportunities...",
-   "tags": [
-    "Check eligibility"
-   ],
-   "kind": "feed",
-   "score": 7,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-12-16"
   },
   {
    "id": "f-d31edecfc206",
@@ -6374,6 +6374,31 @@
    "score": 4,
    "source": "Opportunities for Youth",
    "addedAt": "2026-12-05"
+  },
+  {
+   "id": "f-c88125ff7cfe",
+   "title": "UNU-IAS Scholarships 2027 in Japan: Apply for MSc and PhD Programmes in Sustainability at United Nations University",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/12/24/unu-ias-scholarships-2027-in-japan-apply-for-msc-and-phd-programmes-in-sustainability-at-united-nations-university/",
+   "category": "funding",
+   "level": [
+    "masters",
+    "phd"
+   ],
+   "funding": "full",
+   "destination": "Varies",
+   "remote": false,
+   "medical": "specific",
+   "deadline": "2027-01-18",
+   "window": "Deadline 2027-01-18",
+   "summary": "Applications are now open for the September 2027 intake of the postgraduate degree programmes offered by the United Nations University Institute for the Advanced Study of Sustainability (UNU-IAS) in Tokyo, Japan. The admissions...",
+   "tags": [
+    "Open to Africans"
+   ],
+   "kind": "feed",
+   "score": 4,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-12-24"
   },
   {
    "id": "f-43bdaf17b9dd",
