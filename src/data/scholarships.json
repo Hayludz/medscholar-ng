@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generatedAt": "2026-12-23T22:59:08.825Z",
-  "total": 272,
+  "generatedAt": "2026-12-24T06:08:57.501Z",
+  "total": 270,
   "curated": 40,
   "sources": [
    {
@@ -15,15 +15,15 @@
     "name": "Opportunity Desk",
     "ok": true,
     "scanned": 282,
-    "matched": 92,
+    "matched": 91,
     "failed": 12
    },
    {
     "name": "Opportunities for Youth",
     "ok": true,
-    "scanned": 379,
-    "matched": 168,
-    "failed": 0
+    "scanned": 369,
+    "matched": 162,
+    "failed": 1
    },
    {
     "name": "Funds for NGOs",
@@ -59,7 +59,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-23T22:57:21.294Z"
+   "checkedAt": "2026-12-24T06:06:47.374Z"
   },
   {
    "id": "commonwealth-masters",
@@ -84,7 +84,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-23T22:57:21.294Z"
+   "checkedAt": "2026-12-24T06:06:47.374Z"
   },
   {
    "id": "commonwealth-phd",
@@ -109,7 +109,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-23T22:57:21.294Z"
+   "checkedAt": "2026-12-24T06:06:47.374Z"
   },
   {
    "id": "mastercard-foundation-scholars",
@@ -135,7 +135,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-23T22:57:21.294Z"
+   "checkedAt": "2026-12-24T06:06:47.374Z"
   },
   {
    "id": "daad-epos",
@@ -161,7 +161,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-23T22:57:21.294Z"
+   "checkedAt": "2026-12-24T06:06:47.374Z"
   },
   {
    "id": "fulbright-foreign-student",
@@ -187,7 +187,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-23T22:57:21.294Z"
+   "checkedAt": "2026-12-24T06:06:47.374Z"
   },
   {
    "id": "gates-cambridge",
@@ -213,7 +213,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-23T22:57:21.294Z"
+   "checkedAt": "2026-12-24T06:06:47.374Z"
   },
   {
    "id": "clarendon-oxford",
@@ -239,7 +239,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-23T22:57:21.294Z"
+   "checkedAt": "2026-12-24T06:06:47.374Z"
   },
   {
    "id": "rotary-peace",
@@ -265,7 +265,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-23T22:57:21.294Z"
+   "checkedAt": "2026-12-24T06:06:47.374Z"
   },
   {
    "id": "jjwbgsp",
@@ -290,7 +290,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-23T22:57:21.294Z"
+   "checkedAt": "2026-12-24T06:06:47.374Z"
   },
   {
    "id": "si-global-professionals",
@@ -316,7 +316,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-23T22:57:21.294Z"
+   "checkedAt": "2026-12-24T06:06:47.374Z"
   },
   {
    "id": "australia-awards-africa",
@@ -341,7 +341,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-12-23T22:57:21.294Z"
+   "checkedAt": "2026-12-24T06:06:47.374Z"
   },
   {
    "id": "erasmus-mundus",
@@ -366,7 +366,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-23T22:57:21.294Z"
+   "checkedAt": "2026-12-24T06:06:47.374Z"
   },
   {
    "id": "turkiye-burslari",
@@ -392,7 +392,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-23T22:57:21.294Z"
+   "checkedAt": "2026-12-24T06:06:47.374Z"
   },
   {
    "id": "csc-china",
@@ -417,8 +417,8 @@
    "kind": "curated",
    "source": "Official page",
    "addedAt": "2026-10-03",
-   "linkStatus": "blocked",
-   "checkedAt": "2026-12-23T22:57:21.294Z"
+   "linkStatus": "unreachable",
+   "checkedAt": "2026-12-24T06:06:47.374Z"
   },
   {
    "id": "mandela-rhodes",
@@ -444,7 +444,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-23T22:57:21.294Z"
+   "checkedAt": "2026-12-24T06:06:47.374Z"
   },
   {
    "id": "lstm-nigeria",
@@ -470,7 +470,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-23T22:57:21.294Z"
+   "checkedAt": "2026-12-24T06:06:47.374Z"
   },
   {
    "id": "edctp-fellowships",
@@ -497,7 +497,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-23T22:57:21.294Z"
+   "checkedAt": "2026-12-24T06:06:47.374Z"
   },
   {
    "id": "fleming-fellowship",
@@ -523,7 +523,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-23T22:57:21.294Z"
+   "checkedAt": "2026-12-24T06:06:47.374Z"
   },
   {
    "id": "tdr-training",
@@ -550,7 +550,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-23T22:57:21.294Z"
+   "checkedAt": "2026-12-24T06:06:47.374Z"
   },
   {
    "id": "nlng-postgrad",
@@ -575,7 +575,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-12-23T22:57:21.294Z"
+   "checkedAt": "2026-12-24T06:06:47.374Z"
   },
   {
    "id": "tetfund-postgrad",
@@ -601,7 +601,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-23T22:57:21.294Z"
+   "checkedAt": "2026-12-24T06:06:47.374Z"
   },
   {
    "deadline": null,
@@ -625,7 +625,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-12-23T22:57:21.294Z"
+   "checkedAt": "2026-12-24T06:06:47.374Z"
   },
   {
    "deadline": null,
@@ -649,7 +649,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-23T22:57:21.294Z"
+   "checkedAt": "2026-12-24T06:06:47.374Z"
   },
   {
    "deadline": null,
@@ -673,7 +673,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-23T22:57:21.294Z"
+   "checkedAt": "2026-12-24T06:06:47.374Z"
   },
   {
    "deadline": null,
@@ -697,7 +697,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-23T22:57:21.294Z"
+   "checkedAt": "2026-12-24T06:06:47.374Z"
   },
   {
    "deadline": null,
@@ -721,7 +721,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-23T22:57:21.294Z"
+   "checkedAt": "2026-12-24T06:06:47.374Z"
   },
   {
    "deadline": null,
@@ -745,7 +745,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-23T22:57:21.294Z"
+   "checkedAt": "2026-12-24T06:06:47.374Z"
   },
   {
    "deadline": null,
@@ -771,7 +771,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-23T22:57:21.294Z"
+   "checkedAt": "2026-12-24T06:06:47.374Z"
   },
   {
    "deadline": null,
@@ -794,7 +794,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-23T22:57:21.294Z"
+   "checkedAt": "2026-12-24T06:06:47.374Z"
   },
   {
    "deadline": null,
@@ -818,7 +818,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-23T22:57:21.294Z"
+   "checkedAt": "2026-12-24T06:06:47.374Z"
   },
   {
    "deadline": null,
@@ -841,7 +841,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-12-23T22:57:21.294Z"
+   "checkedAt": "2026-12-24T06:06:47.374Z"
   },
   {
    "deadline": null,
@@ -865,7 +865,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-23T22:57:21.294Z"
+   "checkedAt": "2026-12-24T06:06:47.374Z"
   },
   {
    "deadline": null,
@@ -889,7 +889,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-23T22:57:21.294Z"
+   "checkedAt": "2026-12-24T06:06:47.374Z"
   },
   {
    "deadline": null,
@@ -913,7 +913,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-23T22:57:21.294Z"
+   "checkedAt": "2026-12-24T06:06:47.374Z"
   },
   {
    "deadline": null,
@@ -937,7 +937,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-23T22:57:21.294Z"
+   "checkedAt": "2026-12-24T06:06:47.374Z"
   },
   {
    "deadline": null,
@@ -961,7 +961,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-23T22:57:21.294Z"
+   "checkedAt": "2026-12-24T06:06:47.374Z"
   },
   {
    "deadline": null,
@@ -985,7 +985,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-23T22:57:21.294Z"
+   "checkedAt": "2026-12-24T06:06:47.374Z"
   },
   {
    "deadline": null,
@@ -1009,7 +1009,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-23T22:57:21.294Z"
+   "checkedAt": "2026-12-24T06:06:47.374Z"
   },
   {
    "deadline": null,
@@ -1033,32 +1033,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-23T22:57:21.294Z"
-  },
-  {
-   "category": "funding",
-   "remote": false,
-   "id": "f-8853bbb0f4c6",
-   "title": "University of Erfurt CEREB PhD Scholarships 2027 in Germany: Fully Funded Doctoral Research Opportunity in Economics and...",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/09/25/university-of-erfurt-cereb-phd-scholarships-2027-in-germany-fully-funded-doctoral-research-opportunity-in-economics-and-behavioral-sciences/",
-   "level": [
-    "masters",
-    "phd"
-   ],
-   "funding": "full",
-   "destination": "Germany",
-   "medical": "specific",
-   "deadline": "2026-11-24",
-   "window": "Deadline 2026-11-24",
-   "summary": "The Center for Empirical Research in Economics and Behavioral Sciences (CEREB) at the University of Erfurt, Germany , is inviting applications from outstanding prospective doctoral researchers for PhD scholarships beginning in...",
-   "tags": [
-    "Check eligibility"
-   ],
-   "kind": "feed",
-   "score": 7,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-09-25"
+   "checkedAt": "2026-12-24T06:06:47.374Z"
   },
   {
    "category": "funding",
@@ -3860,30 +3835,6 @@
   {
    "category": "funding",
    "remote": false,
-   "id": "f-ad5534216948",
-   "title": "Fund for Innovation in Development (FID) Open Call for Proposals 2026: Development Grants for Innovative Solutions in 12...",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/10/30/fund-for-innovation-in-development-fid-open-call-for-proposals-2026-development-grants-for-innovative-solutions-in-12-countries/",
-   "level": [
-    "masters"
-   ],
-   "funding": "unknown",
-   "destination": "Varies",
-   "medical": "specific",
-   "deadline": "2026-11-24",
-   "window": "Deadline 2026-11-24",
-   "summary": "The Fund for Innovation in Development (FID) Open Call for Proposals 2026 offers an opportunity for organizations and innovators working in development to seek funding for solutions that address important social and economic...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 3,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-10-30"
-  },
-  {
-   "category": "funding",
-   "remote": false,
    "id": "f-309abc814abe",
    "title": "VLIR-UOS ICP Connect Scholarships 2027–2028 in Belgium: Fully Funded Study Opportunities for International Students",
    "provider": "Listed on Opportunities for Youth",
@@ -4247,11 +4198,12 @@
    "addedAt": "2026-11-25"
   },
   {
+   "category": "funding",
+   "remote": false,
    "id": "f-294eb8a4ec28",
    "title": "60 Master’s, PhD Scholarships and Fellowship Opportunities Currently Open - December 20, 2026.",
    "provider": "Listed on Opportunity Desk",
    "url": "https://opportunitydesk.org/2026/12/20/60-masters-phd-scholarships-and-fellowship-opportunities/",
-   "category": "funding",
    "level": [
     "masters",
     "phd",
@@ -4259,7 +4211,6 @@
    ],
    "funding": "unknown",
    "destination": "United Kingdom",
-   "remote": false,
    "medical": "open",
    "deadline": null,
    "window": "Deadline not stated in the listing. Open the link to confirm.",
@@ -4271,6 +4222,60 @@
    "score": 2,
    "source": "Opportunity Desk",
    "addedAt": "2026-12-20"
+  },
+  {
+   "category": "funding",
+   "remote": false,
+   "id": "f-9cb5a6e17608",
+   "title": "2027 Dutch L’Oréal-UNESCO For Women in Science Fellowships: Research Fellowship in Amsterdam for Women Scientists with...",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/12/01/2027-dutch-loreal-unesco-for-women-in-science-fellowships-research-fellowship-in-amsterdam-for-women-scientists-with-3-10-years-of-post-phd-experience/",
+   "level": [
+    "masters",
+    "phd",
+    "fellowship",
+    "research"
+   ],
+   "funding": "unknown",
+   "destination": "Netherlands",
+   "medical": "specific",
+   "deadline": "2027-03-15",
+   "window": "Deadline 2027-03-15",
+   "summary": "The 2027 Dutch L’Oréal-UNESCO For Women in Science Fellowships are offering an exciting opportunity for women researchers in the Life Sciences and Science, Technology, Engineering and Mathematics (STEM) disciplines to advance...",
+   "tags": [
+    "Check eligibility"
+   ],
+   "kind": "feed",
+   "score": 2,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-12-01"
+  },
+  {
+   "category": "funding",
+   "remote": false,
+   "id": "f-c44ffd4a4792",
+   "title": "2027 University College Cork (UCC) Futures Scholars Programme: Fully Funded PhD Scholarships in Ireland for...",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/11/07/2027-university-college-cork-ucc-futures-scholars-programme-fully-funded-phd-scholarships-in-ireland-for-international-students-e25000-annual-stipend/",
+   "level": [
+    "masters",
+    "phd",
+    "fellowship",
+    "research"
+   ],
+   "funding": "full",
+   "destination": "Varies",
+   "medical": "specific",
+   "deadline": "2026-12-11",
+   "window": "Deadline 2026-12-11",
+   "summary": "Overview of the UCC Futures Scholars Programme 2027 The UCC Futures Scholars Programme (GoI) is the flagship institutional doctoral scholarship programme of University College Cork, Ireland. Supported through the Research Ireland...",
+   "tags": [
+    "Open to Africans"
+   ],
+   "kind": "feed",
+   "score": 4,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-11-07"
   },
   {
    "id": "f-d418b4976892",
@@ -5530,60 +5535,6 @@
    "score": 6,
    "source": "Opportunities for Youth",
    "addedAt": "2026-12-07"
-  },
-  {
-   "id": "f-9cb5a6e17608",
-   "title": "2027 Dutch L’Oréal-UNESCO For Women in Science Fellowships: Research Fellowship in Amsterdam for Women Scientists with...",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/12/01/2027-dutch-loreal-unesco-for-women-in-science-fellowships-research-fellowship-in-amsterdam-for-women-scientists-with-3-10-years-of-post-phd-experience/",
-   "category": "funding",
-   "level": [
-    "masters",
-    "phd",
-    "fellowship",
-    "research"
-   ],
-   "funding": "unknown",
-   "destination": "Netherlands",
-   "remote": false,
-   "medical": "specific",
-   "deadline": "2027-03-15",
-   "window": "Deadline 2027-03-15",
-   "summary": "The 2027 Dutch L’Oréal-UNESCO For Women in Science Fellowships are offering an exciting opportunity for women researchers in the Life Sciences and Science, Technology, Engineering and Mathematics (STEM) disciplines to advance...",
-   "tags": [
-    "Check eligibility"
-   ],
-   "kind": "feed",
-   "score": 2,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-12-01"
-  },
-  {
-   "id": "f-c44ffd4a4792",
-   "title": "2027 University College Cork (UCC) Futures Scholars Programme: Fully Funded PhD Scholarships in Ireland for...",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/11/07/2027-university-college-cork-ucc-futures-scholars-programme-fully-funded-phd-scholarships-in-ireland-for-international-students-e25000-annual-stipend/",
-   "category": "funding",
-   "level": [
-    "masters",
-    "phd",
-    "fellowship",
-    "research"
-   ],
-   "funding": "full",
-   "destination": "Varies",
-   "remote": false,
-   "medical": "specific",
-   "deadline": "2026-12-11",
-   "window": "Deadline 2026-12-11",
-   "summary": "Overview of the UCC Futures Scholars Programme 2027 The UCC Futures Scholars Programme (GoI) is the flagship institutional doctoral scholarship programme of University College Cork, Ireland. Supported through the Research Ireland...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 4,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-11-07"
   },
   {
    "id": "f-7267b33134f4",
