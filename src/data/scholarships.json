@@ -1,22 +1,22 @@
 {
  "meta": {
-  "generatedAt": "2026-12-26T05:56:10.613Z",
-  "total": 270,
+  "generatedAt": "2026-12-26T13:06:49.729Z",
+  "total": 271,
   "curated": 40,
   "sources": [
    {
     "name": "Opportunities for Africans",
     "ok": true,
     "scanned": 480,
-    "matched": 158,
+    "matched": 159,
     "failed": 0
    },
    {
     "name": "Opportunity Desk",
     "ok": true,
-    "scanned": 272,
+    "scanned": 282,
     "matched": 91,
-    "failed": 13
+    "failed": 12
    },
    {
     "name": "Opportunities for Youth",
@@ -59,7 +59,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-26T05:54:32.905Z"
+   "checkedAt": "2026-12-26T13:05:17.524Z"
   },
   {
    "id": "commonwealth-masters",
@@ -84,7 +84,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-26T05:54:32.905Z"
+   "checkedAt": "2026-12-26T13:05:17.524Z"
   },
   {
    "id": "commonwealth-phd",
@@ -109,7 +109,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-26T05:54:32.905Z"
+   "checkedAt": "2026-12-26T13:05:17.524Z"
   },
   {
    "id": "mastercard-foundation-scholars",
@@ -135,7 +135,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-26T05:54:32.905Z"
+   "checkedAt": "2026-12-26T13:05:17.524Z"
   },
   {
    "id": "daad-epos",
@@ -160,8 +160,8 @@
    "kind": "curated",
    "source": "Official page",
    "addedAt": "2026-10-03",
-   "linkStatus": "blocked",
-   "checkedAt": "2026-12-26T05:54:32.905Z"
+   "linkStatus": "ok",
+   "checkedAt": "2026-12-26T13:05:17.524Z"
   },
   {
    "id": "fulbright-foreign-student",
@@ -187,7 +187,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-26T05:54:32.905Z"
+   "checkedAt": "2026-12-26T13:05:17.524Z"
   },
   {
    "id": "gates-cambridge",
@@ -213,7 +213,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-26T05:54:32.905Z"
+   "checkedAt": "2026-12-26T13:05:17.524Z"
   },
   {
    "id": "clarendon-oxford",
@@ -239,7 +239,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-26T05:54:32.905Z"
+   "checkedAt": "2026-12-26T13:05:17.524Z"
   },
   {
    "id": "rotary-peace",
@@ -265,7 +265,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-26T05:54:32.905Z"
+   "checkedAt": "2026-12-26T13:05:17.524Z"
   },
   {
    "id": "jjwbgsp",
@@ -290,7 +290,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-26T05:54:32.905Z"
+   "checkedAt": "2026-12-26T13:05:17.524Z"
   },
   {
    "id": "si-global-professionals",
@@ -316,7 +316,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-26T05:54:32.905Z"
+   "checkedAt": "2026-12-26T13:05:17.524Z"
   },
   {
    "id": "australia-awards-africa",
@@ -341,7 +341,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-12-26T05:54:32.905Z"
+   "checkedAt": "2026-12-26T13:05:17.524Z"
   },
   {
    "id": "erasmus-mundus",
@@ -366,7 +366,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-26T05:54:32.905Z"
+   "checkedAt": "2026-12-26T13:05:17.524Z"
   },
   {
    "id": "turkiye-burslari",
@@ -392,7 +392,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-26T05:54:32.905Z"
+   "checkedAt": "2026-12-26T13:05:17.524Z"
   },
   {
    "id": "csc-china",
@@ -418,7 +418,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-26T05:54:32.905Z"
+   "checkedAt": "2026-12-26T13:05:17.524Z"
   },
   {
    "id": "mandela-rhodes",
@@ -444,7 +444,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-26T05:54:32.905Z"
+   "checkedAt": "2026-12-26T13:05:17.524Z"
   },
   {
    "id": "lstm-nigeria",
@@ -470,7 +470,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-26T05:54:32.905Z"
+   "checkedAt": "2026-12-26T13:05:17.524Z"
   },
   {
    "id": "edctp-fellowships",
@@ -497,7 +497,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-26T05:54:32.905Z"
+   "checkedAt": "2026-12-26T13:05:17.524Z"
   },
   {
    "id": "fleming-fellowship",
@@ -523,7 +523,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-26T05:54:32.905Z"
+   "checkedAt": "2026-12-26T13:05:17.524Z"
   },
   {
    "id": "tdr-training",
@@ -550,7 +550,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-26T05:54:32.905Z"
+   "checkedAt": "2026-12-26T13:05:17.524Z"
   },
   {
    "id": "nlng-postgrad",
@@ -575,7 +575,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-12-26T05:54:32.905Z"
+   "checkedAt": "2026-12-26T13:05:17.524Z"
   },
   {
    "id": "tetfund-postgrad",
@@ -601,7 +601,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-26T05:54:32.905Z"
+   "checkedAt": "2026-12-26T13:05:17.524Z"
   },
   {
    "deadline": null,
@@ -625,7 +625,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-12-26T05:54:32.905Z"
+   "checkedAt": "2026-12-26T13:05:17.524Z"
   },
   {
    "deadline": null,
@@ -649,7 +649,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-26T05:54:32.905Z"
+   "checkedAt": "2026-12-26T13:05:17.524Z"
   },
   {
    "deadline": null,
@@ -673,7 +673,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-26T05:54:32.905Z"
+   "checkedAt": "2026-12-26T13:05:17.524Z"
   },
   {
    "deadline": null,
@@ -697,7 +697,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-26T05:54:32.905Z"
+   "checkedAt": "2026-12-26T13:05:17.524Z"
   },
   {
    "deadline": null,
@@ -721,7 +721,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-26T05:54:32.905Z"
+   "checkedAt": "2026-12-26T13:05:17.524Z"
   },
   {
    "deadline": null,
@@ -745,7 +745,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-26T05:54:32.905Z"
+   "checkedAt": "2026-12-26T13:05:17.524Z"
   },
   {
    "deadline": null,
@@ -771,7 +771,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-26T05:54:32.905Z"
+   "checkedAt": "2026-12-26T13:05:17.524Z"
   },
   {
    "deadline": null,
@@ -794,7 +794,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-26T05:54:32.905Z"
+   "checkedAt": "2026-12-26T13:05:17.524Z"
   },
   {
    "deadline": null,
@@ -818,7 +818,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-26T05:54:32.905Z"
+   "checkedAt": "2026-12-26T13:05:17.524Z"
   },
   {
    "deadline": null,
@@ -841,7 +841,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-12-26T05:54:32.905Z"
+   "checkedAt": "2026-12-26T13:05:17.524Z"
   },
   {
    "deadline": null,
@@ -865,7 +865,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-26T05:54:32.905Z"
+   "checkedAt": "2026-12-26T13:05:17.524Z"
   },
   {
    "deadline": null,
@@ -889,7 +889,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-26T05:54:32.905Z"
+   "checkedAt": "2026-12-26T13:05:17.524Z"
   },
   {
    "deadline": null,
@@ -913,7 +913,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-26T05:54:32.905Z"
+   "checkedAt": "2026-12-26T13:05:17.524Z"
   },
   {
    "deadline": null,
@@ -937,7 +937,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-26T05:54:32.905Z"
+   "checkedAt": "2026-12-26T13:05:17.524Z"
   },
   {
    "deadline": null,
@@ -961,7 +961,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-26T05:54:32.905Z"
+   "checkedAt": "2026-12-26T13:05:17.524Z"
   },
   {
    "deadline": null,
@@ -985,7 +985,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-26T05:54:32.905Z"
+   "checkedAt": "2026-12-26T13:05:17.524Z"
   },
   {
    "deadline": null,
@@ -1009,7 +1009,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-26T05:54:32.905Z"
+   "checkedAt": "2026-12-26T13:05:17.524Z"
   },
   {
    "deadline": null,
@@ -1033,7 +1033,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-26T05:54:32.905Z"
+   "checkedAt": "2026-12-26T13:05:17.524Z"
   },
   {
    "category": "funding",
@@ -4751,6 +4751,30 @@
    "score": 3,
    "source": "Opportunities for Africans",
    "addedAt": "2026-12-02"
+  },
+  {
+   "id": "f-1699c5a35427",
+   "title": "The Public Health Emergency Preparedness, Response and Recovery (PHEPRR) Fellowship Program 2027 for public health...",
+   "provider": "Listed on Opportunities for Africans",
+   "url": "https://www.opportunitiesforafricans.com/the-public-health-emergency-preparedness-response-and-recovery-pheprr-fellowship-program-2027/",
+   "category": "research",
+   "level": [
+    "fellowship"
+   ],
+   "funding": "full",
+   "destination": "Varies",
+   "remote": false,
+   "medical": "specific",
+   "deadline": "2027-01-31",
+   "window": "Deadline 2027-01-31",
+   "summary": "Application Deadline: 31 January 2027 Applications are now open for the 2027 Public Health Emergency Preparedness, Response and Recovery (PHEPRR) Fellowship Program. The PHEPRR Fellowship is a 6-month training program The post The...",
+   "tags": [
+    "Open to Africans"
+   ],
+   "kind": "feed",
+   "score": 5,
+   "source": "Opportunities for Africans",
+   "addedAt": "2026-12-26"
   },
   {
    "id": "f-73208e234552",
