@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generatedAt": "2026-12-27T13:20:50.572Z",
-  "total": 267,
+  "generatedAt": "2026-12-27T22:19:21.381Z",
+  "total": 268,
   "curated": 40,
   "sources": [
    {
@@ -14,15 +14,15 @@
    {
     "name": "Opportunity Desk",
     "ok": true,
-    "scanned": 282,
+    "scanned": 272,
     "matched": 91,
-    "failed": 12
+    "failed": 13
    },
    {
     "name": "Opportunities for Youth",
     "ok": true,
     "scanned": 379,
-    "matched": 169,
+    "matched": 170,
     "failed": 0
    },
    {
@@ -59,7 +59,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-27T13:18:57.303Z"
+   "checkedAt": "2026-12-27T22:17:18.459Z"
   },
   {
    "id": "commonwealth-masters",
@@ -84,7 +84,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-27T13:18:57.303Z"
+   "checkedAt": "2026-12-27T22:17:18.459Z"
   },
   {
    "id": "commonwealth-phd",
@@ -109,7 +109,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-27T13:18:57.303Z"
+   "checkedAt": "2026-12-27T22:17:18.459Z"
   },
   {
    "id": "mastercard-foundation-scholars",
@@ -135,7 +135,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-27T13:18:57.303Z"
+   "checkedAt": "2026-12-27T22:17:18.459Z"
   },
   {
    "id": "daad-epos",
@@ -160,8 +160,8 @@
    "kind": "curated",
    "source": "Official page",
    "addedAt": "2026-10-03",
-   "linkStatus": "blocked",
-   "checkedAt": "2026-12-27T13:18:57.303Z"
+   "linkStatus": "unreachable",
+   "checkedAt": "2026-12-27T22:17:18.459Z"
   },
   {
    "id": "fulbright-foreign-student",
@@ -187,7 +187,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-27T13:18:57.303Z"
+   "checkedAt": "2026-12-27T22:17:18.459Z"
   },
   {
    "id": "gates-cambridge",
@@ -213,7 +213,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-27T13:18:57.303Z"
+   "checkedAt": "2026-12-27T22:17:18.459Z"
   },
   {
    "id": "clarendon-oxford",
@@ -239,7 +239,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-27T13:18:57.303Z"
+   "checkedAt": "2026-12-27T22:17:18.459Z"
   },
   {
    "id": "rotary-peace",
@@ -265,7 +265,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-27T13:18:57.303Z"
+   "checkedAt": "2026-12-27T22:17:18.459Z"
   },
   {
    "id": "jjwbgsp",
@@ -290,7 +290,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-27T13:18:57.303Z"
+   "checkedAt": "2026-12-27T22:17:18.459Z"
   },
   {
    "id": "si-global-professionals",
@@ -316,7 +316,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-27T13:18:57.303Z"
+   "checkedAt": "2026-12-27T22:17:18.459Z"
   },
   {
    "id": "australia-awards-africa",
@@ -341,7 +341,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-12-27T13:18:57.303Z"
+   "checkedAt": "2026-12-27T22:17:18.459Z"
   },
   {
    "id": "erasmus-mundus",
@@ -366,7 +366,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-27T13:18:57.303Z"
+   "checkedAt": "2026-12-27T22:17:18.459Z"
   },
   {
    "id": "turkiye-burslari",
@@ -392,7 +392,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-27T13:18:57.303Z"
+   "checkedAt": "2026-12-27T22:17:18.459Z"
   },
   {
    "id": "csc-china",
@@ -418,7 +418,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-27T13:18:57.303Z"
+   "checkedAt": "2026-12-27T22:17:18.459Z"
   },
   {
    "id": "mandela-rhodes",
@@ -444,7 +444,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-27T13:18:57.303Z"
+   "checkedAt": "2026-12-27T22:17:18.459Z"
   },
   {
    "id": "lstm-nigeria",
@@ -470,7 +470,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-27T13:18:57.303Z"
+   "checkedAt": "2026-12-27T22:17:18.459Z"
   },
   {
    "id": "edctp-fellowships",
@@ -496,8 +496,8 @@
    "kind": "curated",
    "source": "Official page",
    "addedAt": "2026-10-03",
-   "linkStatus": "ok",
-   "checkedAt": "2026-12-27T13:18:57.303Z"
+   "linkStatus": "unreachable",
+   "checkedAt": "2026-12-27T22:17:18.459Z"
   },
   {
    "id": "fleming-fellowship",
@@ -523,7 +523,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-27T13:18:57.303Z"
+   "checkedAt": "2026-12-27T22:17:18.459Z"
   },
   {
    "id": "tdr-training",
@@ -550,7 +550,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-27T13:18:57.303Z"
+   "checkedAt": "2026-12-27T22:17:18.459Z"
   },
   {
    "id": "nlng-postgrad",
@@ -575,7 +575,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-12-27T13:18:57.303Z"
+   "checkedAt": "2026-12-27T22:17:18.459Z"
   },
   {
    "id": "tetfund-postgrad",
@@ -601,7 +601,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-27T13:18:57.303Z"
+   "checkedAt": "2026-12-27T22:17:18.459Z"
   },
   {
    "deadline": null,
@@ -625,7 +625,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-12-27T13:18:57.303Z"
+   "checkedAt": "2026-12-27T22:17:18.459Z"
   },
   {
    "deadline": null,
@@ -649,7 +649,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-27T13:18:57.303Z"
+   "checkedAt": "2026-12-27T22:17:18.459Z"
   },
   {
    "deadline": null,
@@ -673,7 +673,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-27T13:18:57.303Z"
+   "checkedAt": "2026-12-27T22:17:18.459Z"
   },
   {
    "deadline": null,
@@ -697,7 +697,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-27T13:18:57.303Z"
+   "checkedAt": "2026-12-27T22:17:18.459Z"
   },
   {
    "deadline": null,
@@ -721,7 +721,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-27T13:18:57.303Z"
+   "checkedAt": "2026-12-27T22:17:18.459Z"
   },
   {
    "deadline": null,
@@ -744,8 +744,8 @@
    "kind": "curated",
    "source": "Official page",
    "addedAt": "2026-10-03",
-   "linkStatus": "ok",
-   "checkedAt": "2026-12-27T13:18:57.303Z"
+   "linkStatus": "unreachable",
+   "checkedAt": "2026-12-27T22:17:18.459Z"
   },
   {
    "deadline": null,
@@ -771,7 +771,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-27T13:18:57.303Z"
+   "checkedAt": "2026-12-27T22:17:18.459Z"
   },
   {
    "deadline": null,
@@ -794,7 +794,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-27T13:18:57.303Z"
+   "checkedAt": "2026-12-27T22:17:18.459Z"
   },
   {
    "deadline": null,
@@ -818,7 +818,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-27T13:18:57.303Z"
+   "checkedAt": "2026-12-27T22:17:18.459Z"
   },
   {
    "deadline": null,
@@ -841,7 +841,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-12-27T13:18:57.303Z"
+   "checkedAt": "2026-12-27T22:17:18.459Z"
   },
   {
    "deadline": null,
@@ -865,7 +865,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-27T13:18:57.303Z"
+   "checkedAt": "2026-12-27T22:17:18.459Z"
   },
   {
    "deadline": null,
@@ -889,7 +889,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-27T13:18:57.303Z"
+   "checkedAt": "2026-12-27T22:17:18.459Z"
   },
   {
    "deadline": null,
@@ -913,7 +913,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-27T13:18:57.303Z"
+   "checkedAt": "2026-12-27T22:17:18.459Z"
   },
   {
    "deadline": null,
@@ -937,7 +937,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-27T13:18:57.303Z"
+   "checkedAt": "2026-12-27T22:17:18.459Z"
   },
   {
    "deadline": null,
@@ -961,7 +961,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-27T13:18:57.303Z"
+   "checkedAt": "2026-12-27T22:17:18.459Z"
   },
   {
    "deadline": null,
@@ -985,7 +985,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-27T13:18:57.303Z"
+   "checkedAt": "2026-12-27T22:17:18.459Z"
   },
   {
    "deadline": null,
@@ -1009,7 +1009,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-27T13:18:57.303Z"
+   "checkedAt": "2026-12-27T22:17:18.459Z"
   },
   {
    "deadline": null,
@@ -1033,7 +1033,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-27T13:18:57.303Z"
+   "checkedAt": "2026-12-27T22:17:18.459Z"
   },
   {
    "category": "funding",
@@ -4198,6 +4198,30 @@
    "score": 7,
    "source": "Opportunities for Youth",
    "addedAt": "2026-12-16"
+  },
+  {
+   "id": "f-8e1a07150b04",
+   "title": "The British Council GREAT Scholarships 2027-28: Fully Funded Study in the UK",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/12/27/the-british-council-great-scholarships-2025-26-fully-funded-study-in-the-uk/",
+   "category": "funding",
+   "level": [
+    "masters"
+   ],
+   "funding": "full",
+   "destination": "United Kingdom",
+   "remote": false,
+   "medical": "open",
+   "deadline": null,
+   "window": "Deadline not stated in the listing. Open the link to confirm.",
+   "summary": "The British Council GREAT Scholarships 2027-28 offer outstanding international students the opportunity to pursue postgraduate studies at top universities in the United Kingdom. These scholarships, available across multiple...",
+   "tags": [
+    "Open to Africans"
+   ],
+   "kind": "feed",
+   "score": 5,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-12-27"
   },
   {
    "id": "f-d418b4976892",
