@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generatedAt": "2026-12-26T21:52:33.782Z",
-  "total": 272,
+  "generatedAt": "2026-12-27T05:48:58.531Z",
+  "total": 267,
   "curated": 40,
   "sources": [
    {
@@ -59,7 +59,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-26T21:50:50.507Z"
+   "checkedAt": "2026-12-27T05:47:07.672Z"
   },
   {
    "id": "commonwealth-masters",
@@ -84,7 +84,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-26T21:50:50.507Z"
+   "checkedAt": "2026-12-27T05:47:07.672Z"
   },
   {
    "id": "commonwealth-phd",
@@ -109,7 +109,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-26T21:50:50.507Z"
+   "checkedAt": "2026-12-27T05:47:07.672Z"
   },
   {
    "id": "mastercard-foundation-scholars",
@@ -135,7 +135,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-26T21:50:50.507Z"
+   "checkedAt": "2026-12-27T05:47:07.672Z"
   },
   {
    "id": "daad-epos",
@@ -160,8 +160,8 @@
    "kind": "curated",
    "source": "Official page",
    "addedAt": "2026-10-03",
-   "linkStatus": "blocked",
-   "checkedAt": "2026-12-26T21:50:50.507Z"
+   "linkStatus": "unreachable",
+   "checkedAt": "2026-12-27T05:47:07.672Z"
   },
   {
    "id": "fulbright-foreign-student",
@@ -187,7 +187,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-26T21:50:50.507Z"
+   "checkedAt": "2026-12-27T05:47:07.672Z"
   },
   {
    "id": "gates-cambridge",
@@ -213,7 +213,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-26T21:50:50.507Z"
+   "checkedAt": "2026-12-27T05:47:07.672Z"
   },
   {
    "id": "clarendon-oxford",
@@ -239,7 +239,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-26T21:50:50.507Z"
+   "checkedAt": "2026-12-27T05:47:07.672Z"
   },
   {
    "id": "rotary-peace",
@@ -265,7 +265,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-26T21:50:50.507Z"
+   "checkedAt": "2026-12-27T05:47:07.672Z"
   },
   {
    "id": "jjwbgsp",
@@ -290,7 +290,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-26T21:50:50.507Z"
+   "checkedAt": "2026-12-27T05:47:07.672Z"
   },
   {
    "id": "si-global-professionals",
@@ -316,7 +316,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-26T21:50:50.507Z"
+   "checkedAt": "2026-12-27T05:47:07.672Z"
   },
   {
    "id": "australia-awards-africa",
@@ -341,7 +341,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-12-26T21:50:50.507Z"
+   "checkedAt": "2026-12-27T05:47:07.672Z"
   },
   {
    "id": "erasmus-mundus",
@@ -366,7 +366,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-26T21:50:50.507Z"
+   "checkedAt": "2026-12-27T05:47:07.672Z"
   },
   {
    "id": "turkiye-burslari",
@@ -392,7 +392,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-26T21:50:50.507Z"
+   "checkedAt": "2026-12-27T05:47:07.672Z"
   },
   {
    "id": "csc-china",
@@ -418,7 +418,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-26T21:50:50.507Z"
+   "checkedAt": "2026-12-27T05:47:07.672Z"
   },
   {
    "id": "mandela-rhodes",
@@ -444,7 +444,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-26T21:50:50.507Z"
+   "checkedAt": "2026-12-27T05:47:07.672Z"
   },
   {
    "id": "lstm-nigeria",
@@ -470,7 +470,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-26T21:50:50.507Z"
+   "checkedAt": "2026-12-27T05:47:07.672Z"
   },
   {
    "id": "edctp-fellowships",
@@ -497,7 +497,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-26T21:50:50.507Z"
+   "checkedAt": "2026-12-27T05:47:07.672Z"
   },
   {
    "id": "fleming-fellowship",
@@ -523,7 +523,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-26T21:50:50.507Z"
+   "checkedAt": "2026-12-27T05:47:07.672Z"
   },
   {
    "id": "tdr-training",
@@ -550,7 +550,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-26T21:50:50.507Z"
+   "checkedAt": "2026-12-27T05:47:07.672Z"
   },
   {
    "id": "nlng-postgrad",
@@ -575,7 +575,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-12-26T21:50:50.507Z"
+   "checkedAt": "2026-12-27T05:47:07.672Z"
   },
   {
    "id": "tetfund-postgrad",
@@ -601,7 +601,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-26T21:50:50.507Z"
+   "checkedAt": "2026-12-27T05:47:07.672Z"
   },
   {
    "deadline": null,
@@ -625,7 +625,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-12-26T21:50:50.507Z"
+   "checkedAt": "2026-12-27T05:47:07.672Z"
   },
   {
    "deadline": null,
@@ -649,7 +649,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-26T21:50:50.507Z"
+   "checkedAt": "2026-12-27T05:47:07.672Z"
   },
   {
    "deadline": null,
@@ -673,7 +673,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-26T21:50:50.507Z"
+   "checkedAt": "2026-12-27T05:47:07.672Z"
   },
   {
    "deadline": null,
@@ -697,7 +697,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-26T21:50:50.507Z"
+   "checkedAt": "2026-12-27T05:47:07.672Z"
   },
   {
    "deadline": null,
@@ -721,7 +721,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-26T21:50:50.507Z"
+   "checkedAt": "2026-12-27T05:47:07.672Z"
   },
   {
    "deadline": null,
@@ -745,7 +745,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-26T21:50:50.507Z"
+   "checkedAt": "2026-12-27T05:47:07.672Z"
   },
   {
    "deadline": null,
@@ -771,7 +771,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-26T21:50:50.507Z"
+   "checkedAt": "2026-12-27T05:47:07.672Z"
   },
   {
    "deadline": null,
@@ -794,7 +794,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-26T21:50:50.507Z"
+   "checkedAt": "2026-12-27T05:47:07.672Z"
   },
   {
    "deadline": null,
@@ -818,7 +818,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-26T21:50:50.507Z"
+   "checkedAt": "2026-12-27T05:47:07.672Z"
   },
   {
    "deadline": null,
@@ -841,7 +841,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-12-26T21:50:50.507Z"
+   "checkedAt": "2026-12-27T05:47:07.672Z"
   },
   {
    "deadline": null,
@@ -865,7 +865,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-26T21:50:50.507Z"
+   "checkedAt": "2026-12-27T05:47:07.672Z"
   },
   {
    "deadline": null,
@@ -889,7 +889,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-26T21:50:50.507Z"
+   "checkedAt": "2026-12-27T05:47:07.672Z"
   },
   {
    "deadline": null,
@@ -913,7 +913,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-26T21:50:50.507Z"
+   "checkedAt": "2026-12-27T05:47:07.672Z"
   },
   {
    "deadline": null,
@@ -937,7 +937,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-26T21:50:50.507Z"
+   "checkedAt": "2026-12-27T05:47:07.672Z"
   },
   {
    "deadline": null,
@@ -961,7 +961,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-26T21:50:50.507Z"
+   "checkedAt": "2026-12-27T05:47:07.672Z"
   },
   {
    "deadline": null,
@@ -985,7 +985,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-26T21:50:50.507Z"
+   "checkedAt": "2026-12-27T05:47:07.672Z"
   },
   {
    "deadline": null,
@@ -1009,7 +1009,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-26T21:50:50.507Z"
+   "checkedAt": "2026-12-27T05:47:07.672Z"
   },
   {
    "deadline": null,
@@ -1033,32 +1033,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-26T21:50:50.507Z"
-  },
-  {
-   "category": "funding",
-   "remote": false,
-   "id": "f-3cc3c91a39c9",
-   "title": "Doctoral Programme in Economics and Finance: Advanced Research Opportunities in Economics, Finance, Business and Law",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/09/28/doctoral-programme-in-economics-and-finance-advanced-research-opportunities-in-economics-finance-business-and-law/",
-   "level": [
-    "phd",
-    "fellowship"
-   ],
-   "funding": "unknown",
-   "destination": "Varies",
-   "medical": "specific",
-   "deadline": null,
-   "window": "Deadline not stated in the listing. Open the link to confirm.",
-   "summary": "Introduction The Doctoral Programme in Economics and Finance offers an opportunity for students seeking advanced specialisation and research training in economics, finance, law and business. The programme is designed for...",
-   "tags": [
-    "Check eligibility"
-   ],
-   "kind": "feed",
-   "score": 6,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-09-28"
+   "checkedAt": "2026-12-27T05:47:07.672Z"
   },
   {
    "category": "funding",
@@ -1482,32 +1457,6 @@
    "score": 2,
    "source": "Opportunities for Youth",
    "addedAt": "2026-10-18"
-  },
-  {
-   "category": "funding",
-   "remote": false,
-   "id": "f-d6220872da08",
-   "title": "Denmark Scholarships for International Students: Erasmus Mundus, Danish Government Scholarships, Fulbright and Other...",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/09/28/scholarships-in-denmark-for-international-students-danish-government-scholarships-erasmus-mundus-fulbright-and-more/",
-   "level": [
-    "masters",
-    "phd",
-    "research"
-   ],
-   "funding": "full",
-   "destination": "Varies",
-   "medical": "open",
-   "deadline": null,
-   "window": "Deadline not stated in the listing. Open the link to confirm.",
-   "summary": "Denmark offers a range of scholarship and funding opportunities for international students who want to pursue higher education, participate in student exchanges, or undertake research at Danish institutions. Funding opportunities...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 3,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-09-28"
   },
   {
    "category": "funding",
@@ -4729,30 +4678,6 @@
    "addedAt": "2026-11-17"
   },
   {
-   "id": "f-bef57a7f961b",
-   "title": "Deloitte Nigeria’s 2026 Africa Consulting Services (ACS) Academy for young Nigerian graduates.",
-   "provider": "Listed on Opportunities for Africans",
-   "url": "https://www.opportunitiesforafricans.com/deloitte-nigerias-2026-africa-consulting-services-acs-academy-for-young-nigerian-graduates/",
-   "category": "funding",
-   "level": [
-    "masters"
-   ],
-   "funding": "unknown",
-   "destination": "Varies",
-   "remote": false,
-   "medical": "open",
-   "deadline": "2026-11-27",
-   "window": "Deadline 2026-11-27",
-   "summary": "Application Deadline: November 27, 2026 Applications are now open for the 2026 Deloitte Nigeria’s Africa Consulting Services (ACS) Academy. Through this skill development programme, we aim to equip and empower The post Deloitte...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 5,
-   "source": "Opportunities for Africans",
-   "addedAt": "2026-11-21"
-  },
-  {
    "id": "f-5042101a391c",
    "title": "The Beit Trust Postgraduate Scholarships 2027/2028 for study in South Africa the United Kingdom (Fully Funded)",
    "provider": "Listed on Opportunities for Africans",
@@ -5163,30 +5088,6 @@
    "score": 6,
    "source": "Opportunities for Youth",
    "addedAt": "2026-11-25"
-  },
-  {
-   "id": "f-02a5c8ad23d3",
-   "title": "Nuffield Medical Fellowships 2026 at the University of Oxford: Fully Funded Medical Research Fellowship for Early-Career...",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/09/28/nuffield-medical-fellowships-2026-at-the-university-of-oxford-fully-funded-medical-research-fellowship-for-early-career-researchers/",
-   "category": "research",
-   "level": [
-    "fellowship"
-   ],
-   "funding": "full",
-   "destination": "United Kingdom",
-   "remote": false,
-   "medical": "specific",
-   "deadline": null,
-   "window": "Deadline not stated in the listing. Open the link to confirm.",
-   "summary": "The University of Oxford has launched the Nuffield Medical Fellowships , a new research fellowship programme designed to support exceptional early-career researchers who are transitioning to independent research careers or who...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 5,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-09-28"
   },
   {
    "id": "f-f7a24d951694",
@@ -5704,28 +5605,6 @@
    "score": 2,
    "source": "Opportunities for Youth",
    "addedAt": "2026-11-27"
-  },
-  {
-   "id": "f-9b95ead6ca23",
-   "title": "UNDP Internship 2026 in Italy: Programme Management and Operations Support Internship in Rome",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/11/17/undp-internship-2026-in-italy-programme-management-and-operations-support-internship-in-rome/",
-   "category": "volunteer",
-   "level": [],
-   "funding": "full",
-   "destination": "Remote",
-   "remote": true,
-   "medical": "specific",
-   "deadline": "2026-11-27",
-   "window": "Deadline 2026-11-27",
-   "summary": "The United Nations Development Programme (UNDP) Internship Programme 2026 is offering an opportunity for eligible university students and recent graduates to gain practical professional experience through its Programme Management...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 3,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-11-17"
   },
   {
    "id": "f-adebb095fe50",
