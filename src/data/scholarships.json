@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generatedAt": "2026-12-27T22:19:21.381Z",
-  "total": 268,
+  "generatedAt": "2026-12-28T06:38:28.476Z",
+  "total": 267,
   "curated": 40,
   "sources": [
    {
@@ -14,16 +14,16 @@
    {
     "name": "Opportunity Desk",
     "ok": true,
-    "scanned": 272,
+    "scanned": 282,
     "matched": 91,
-    "failed": 13
+    "failed": 12
    },
    {
     "name": "Opportunities for Youth",
     "ok": true,
-    "scanned": 379,
-    "matched": 170,
-    "failed": 0
+    "scanned": 359,
+    "matched": 163,
+    "failed": 2
    },
    {
     "name": "Funds for NGOs",
@@ -59,7 +59,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-27T22:17:18.459Z"
+   "checkedAt": "2026-12-28T06:36:33.180Z"
   },
   {
    "id": "commonwealth-masters",
@@ -84,7 +84,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-27T22:17:18.459Z"
+   "checkedAt": "2026-12-28T06:36:33.180Z"
   },
   {
    "id": "commonwealth-phd",
@@ -109,7 +109,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-27T22:17:18.459Z"
+   "checkedAt": "2026-12-28T06:36:33.180Z"
   },
   {
    "id": "mastercard-foundation-scholars",
@@ -135,7 +135,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-27T22:17:18.459Z"
+   "checkedAt": "2026-12-28T06:36:33.180Z"
   },
   {
    "id": "daad-epos",
@@ -160,8 +160,8 @@
    "kind": "curated",
    "source": "Official page",
    "addedAt": "2026-10-03",
-   "linkStatus": "unreachable",
-   "checkedAt": "2026-12-27T22:17:18.459Z"
+   "linkStatus": "blocked",
+   "checkedAt": "2026-12-28T06:36:33.180Z"
   },
   {
    "id": "fulbright-foreign-student",
@@ -187,7 +187,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-27T22:17:18.459Z"
+   "checkedAt": "2026-12-28T06:36:33.180Z"
   },
   {
    "id": "gates-cambridge",
@@ -213,7 +213,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-27T22:17:18.459Z"
+   "checkedAt": "2026-12-28T06:36:33.180Z"
   },
   {
    "id": "clarendon-oxford",
@@ -239,7 +239,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-27T22:17:18.459Z"
+   "checkedAt": "2026-12-28T06:36:33.180Z"
   },
   {
    "id": "rotary-peace",
@@ -265,7 +265,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-27T22:17:18.459Z"
+   "checkedAt": "2026-12-28T06:36:33.180Z"
   },
   {
    "id": "jjwbgsp",
@@ -290,7 +290,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-27T22:17:18.459Z"
+   "checkedAt": "2026-12-28T06:36:33.180Z"
   },
   {
    "id": "si-global-professionals",
@@ -316,7 +316,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-27T22:17:18.459Z"
+   "checkedAt": "2026-12-28T06:36:33.180Z"
   },
   {
    "id": "australia-awards-africa",
@@ -341,7 +341,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-12-27T22:17:18.459Z"
+   "checkedAt": "2026-12-28T06:36:33.180Z"
   },
   {
    "id": "erasmus-mundus",
@@ -366,7 +366,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-27T22:17:18.459Z"
+   "checkedAt": "2026-12-28T06:36:33.180Z"
   },
   {
    "id": "turkiye-burslari",
@@ -392,7 +392,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-27T22:17:18.459Z"
+   "checkedAt": "2026-12-28T06:36:33.180Z"
   },
   {
    "id": "csc-china",
@@ -418,7 +418,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-27T22:17:18.459Z"
+   "checkedAt": "2026-12-28T06:36:33.180Z"
   },
   {
    "id": "mandela-rhodes",
@@ -444,7 +444,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-27T22:17:18.459Z"
+   "checkedAt": "2026-12-28T06:36:33.180Z"
   },
   {
    "id": "lstm-nigeria",
@@ -470,7 +470,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-27T22:17:18.459Z"
+   "checkedAt": "2026-12-28T06:36:33.180Z"
   },
   {
    "id": "edctp-fellowships",
@@ -496,8 +496,8 @@
    "kind": "curated",
    "source": "Official page",
    "addedAt": "2026-10-03",
-   "linkStatus": "unreachable",
-   "checkedAt": "2026-12-27T22:17:18.459Z"
+   "linkStatus": "ok",
+   "checkedAt": "2026-12-28T06:36:33.180Z"
   },
   {
    "id": "fleming-fellowship",
@@ -523,7 +523,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-27T22:17:18.459Z"
+   "checkedAt": "2026-12-28T06:36:33.180Z"
   },
   {
    "id": "tdr-training",
@@ -550,7 +550,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-27T22:17:18.459Z"
+   "checkedAt": "2026-12-28T06:36:33.180Z"
   },
   {
    "id": "nlng-postgrad",
@@ -575,7 +575,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-12-27T22:17:18.459Z"
+   "checkedAt": "2026-12-28T06:36:33.180Z"
   },
   {
    "id": "tetfund-postgrad",
@@ -601,7 +601,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-27T22:17:18.459Z"
+   "checkedAt": "2026-12-28T06:36:33.180Z"
   },
   {
    "deadline": null,
@@ -625,7 +625,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-12-27T22:17:18.459Z"
+   "checkedAt": "2026-12-28T06:36:33.180Z"
   },
   {
    "deadline": null,
@@ -649,7 +649,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-27T22:17:18.459Z"
+   "checkedAt": "2026-12-28T06:36:33.180Z"
   },
   {
    "deadline": null,
@@ -673,7 +673,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-27T22:17:18.459Z"
+   "checkedAt": "2026-12-28T06:36:33.180Z"
   },
   {
    "deadline": null,
@@ -697,7 +697,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-27T22:17:18.459Z"
+   "checkedAt": "2026-12-28T06:36:33.180Z"
   },
   {
    "deadline": null,
@@ -721,7 +721,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-27T22:17:18.459Z"
+   "checkedAt": "2026-12-28T06:36:33.180Z"
   },
   {
    "deadline": null,
@@ -744,8 +744,8 @@
    "kind": "curated",
    "source": "Official page",
    "addedAt": "2026-10-03",
-   "linkStatus": "unreachable",
-   "checkedAt": "2026-12-27T22:17:18.459Z"
+   "linkStatus": "ok",
+   "checkedAt": "2026-12-28T06:36:33.180Z"
   },
   {
    "deadline": null,
@@ -771,7 +771,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-27T22:17:18.459Z"
+   "checkedAt": "2026-12-28T06:36:33.180Z"
   },
   {
    "deadline": null,
@@ -794,7 +794,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-27T22:17:18.459Z"
+   "checkedAt": "2026-12-28T06:36:33.180Z"
   },
   {
    "deadline": null,
@@ -818,7 +818,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-27T22:17:18.459Z"
+   "checkedAt": "2026-12-28T06:36:33.180Z"
   },
   {
    "deadline": null,
@@ -841,7 +841,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-12-27T22:17:18.459Z"
+   "checkedAt": "2026-12-28T06:36:33.180Z"
   },
   {
    "deadline": null,
@@ -865,7 +865,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-27T22:17:18.459Z"
+   "checkedAt": "2026-12-28T06:36:33.180Z"
   },
   {
    "deadline": null,
@@ -889,7 +889,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-27T22:17:18.459Z"
+   "checkedAt": "2026-12-28T06:36:33.180Z"
   },
   {
    "deadline": null,
@@ -913,7 +913,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-27T22:17:18.459Z"
+   "checkedAt": "2026-12-28T06:36:33.180Z"
   },
   {
    "deadline": null,
@@ -937,7 +937,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-27T22:17:18.459Z"
+   "checkedAt": "2026-12-28T06:36:33.180Z"
   },
   {
    "deadline": null,
@@ -961,7 +961,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-27T22:17:18.459Z"
+   "checkedAt": "2026-12-28T06:36:33.180Z"
   },
   {
    "deadline": null,
@@ -985,7 +985,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-27T22:17:18.459Z"
+   "checkedAt": "2026-12-28T06:36:33.180Z"
   },
   {
    "deadline": null,
@@ -1009,7 +1009,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-27T22:17:18.459Z"
+   "checkedAt": "2026-12-28T06:36:33.180Z"
   },
   {
    "deadline": null,
@@ -1033,7 +1033,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-27T22:17:18.459Z"
+   "checkedAt": "2026-12-28T06:36:33.180Z"
   },
   {
    "category": "funding",
@@ -2070,31 +2070,6 @@
    "score": 4,
    "source": "Opportunities for Youth",
    "addedAt": "2026-10-05"
-  },
-  {
-   "category": "funding",
-   "remote": false,
-   "id": "f-7c836ba79e7e",
-   "title": "USC PhD in Population, Health and Place 2027: Fully Funded Doctoral Program in Public Health, Demography and Spatial...",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/09/29/usc-phd-public-policy/",
-   "level": [
-    "phd",
-    "fellowship"
-   ],
-   "funding": "full",
-   "destination": "Varies",
-   "medical": "specific",
-   "deadline": null,
-   "window": "Deadline not stated in the listing. Open the link to confirm.",
-   "summary": "The University of Southern California (USC) Dornsife Population, Health and Place PhD program offers an interdisciplinary doctoral training opportunity for students interested in public health, population studies, sociology...",
-   "tags": [
-    "Check eligibility"
-   ],
-   "kind": "feed",
-   "score": 7,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-09-29"
   },
   {
    "category": "funding",
@@ -4200,6 +4175,56 @@
    "addedAt": "2026-12-16"
   },
   {
+   "category": "funding",
+   "remote": false,
+   "id": "f-d31edecfc206",
+   "title": "UNIDIR Graduate Professional Programme 2027: Two Paid Opportunities in Weapons of Mass Destruction Research, Disarmament...",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/11/30/unidir-graduate-professional-programme-2027-two-paid-opportunities-in-weapons-of-mass-destruction-research-disarmament-and-international-security-in-geneva/",
+   "level": [
+    "masters"
+   ],
+   "funding": "unknown",
+   "destination": "Switzerland",
+   "medical": "specific",
+   "deadline": "2026-12-04",
+   "window": "Deadline 2026-12-04",
+   "summary": "The United Nations Institute for Disarmament Research (UNIDIR) is inviting applications for two Graduate Professional positions within its Weapons of Mass Destruction (WMD) Programme in Geneva, Switzerland . This six-month...",
+   "tags": [
+    "Check eligibility"
+   ],
+   "kind": "feed",
+   "score": 2,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-11-30"
+  },
+  {
+   "category": "funding",
+   "remote": false,
+   "id": "f-0840cafb927a",
+   "title": "Ohio State University Summer Research Opportunities Program (SROP) 2027: $6,000 Stipend, Free On-Campus Housing, Travel...",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/11/27/ohio-state-university-summer-research-opportunities-program-srop-2027-6000-stipend-free-on-campus-housing-travel-support-and-graduate-research-opportunities-for-undergraduate-students/",
+   "level": [
+    "masters",
+    "phd",
+    "fellowship"
+   ],
+   "funding": "unknown",
+   "destination": "United States",
+   "medical": "specific",
+   "deadline": "2027-02-10",
+   "window": "Deadline 2027-02-10",
+   "summary": "The Ohio State University (OSU) Summer Research Opportunities Program (SROP) 2027 presents an exciting opportunity for undergraduate students across the United States to gain valuable research experience, work alongside...",
+   "tags": [
+    "Check eligibility"
+   ],
+   "kind": "feed",
+   "score": 2,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-11-27"
+  },
+  {
    "id": "f-8e1a07150b04",
    "title": "The British Council GREAT Scholarships 2027-28: Fully Funded Study in the UK",
    "provider": "Listed on Opportunities for Youth",
@@ -5579,56 +5604,6 @@
    "score": 3,
    "source": "Opportunities for Youth",
    "addedAt": "2026-12-17"
-  },
-  {
-   "id": "f-d31edecfc206",
-   "title": "UNIDIR Graduate Professional Programme 2027: Two Paid Opportunities in Weapons of Mass Destruction Research, Disarmament...",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/11/30/unidir-graduate-professional-programme-2027-two-paid-opportunities-in-weapons-of-mass-destruction-research-disarmament-and-international-security-in-geneva/",
-   "category": "funding",
-   "level": [
-    "masters"
-   ],
-   "funding": "unknown",
-   "destination": "Switzerland",
-   "remote": false,
-   "medical": "specific",
-   "deadline": "2026-12-04",
-   "window": "Deadline 2026-12-04",
-   "summary": "The United Nations Institute for Disarmament Research (UNIDIR) is inviting applications for two Graduate Professional positions within its Weapons of Mass Destruction (WMD) Programme in Geneva, Switzerland . This six-month...",
-   "tags": [
-    "Check eligibility"
-   ],
-   "kind": "feed",
-   "score": 2,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-11-30"
-  },
-  {
-   "id": "f-0840cafb927a",
-   "title": "Ohio State University Summer Research Opportunities Program (SROP) 2027: $6,000 Stipend, Free On-Campus Housing, Travel...",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/11/27/ohio-state-university-summer-research-opportunities-program-srop-2027-6000-stipend-free-on-campus-housing-travel-support-and-graduate-research-opportunities-for-undergraduate-students/",
-   "category": "funding",
-   "level": [
-    "masters",
-    "phd",
-    "fellowship"
-   ],
-   "funding": "unknown",
-   "destination": "United States",
-   "remote": false,
-   "medical": "specific",
-   "deadline": "2027-02-10",
-   "window": "Deadline 2027-02-10",
-   "summary": "The Ohio State University (OSU) Summer Research Opportunities Program (SROP) 2027 presents an exciting opportunity for undergraduate students across the United States to gain valuable research experience, work alongside...",
-   "tags": [
-    "Check eligibility"
-   ],
-   "kind": "feed",
-   "score": 2,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-11-27"
   },
   {
    "id": "f-adebb095fe50",
