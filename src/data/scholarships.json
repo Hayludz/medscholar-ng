@@ -1,36 +1,36 @@
 {
  "meta": {
-  "generatedAt": "2026-12-29T07:10:55.291Z",
-  "total": 268,
+  "generatedAt": "2026-12-29T20:00:56.741Z",
+  "total": 269,
   "curated": 40,
   "sources": [
    {
     "name": "Opportunities for Africans",
     "ok": true,
     "scanned": 480,
-    "matched": 160,
+    "matched": 163,
     "failed": 0
    },
    {
     "name": "Opportunity Desk",
     "ok": true,
-    "scanned": 282,
-    "matched": 94,
-    "failed": 12
+    "scanned": 292,
+    "matched": 93,
+    "failed": 11
    },
    {
     "name": "Opportunities for Youth",
     "ok": true,
     "scanned": 379,
-    "matched": 168,
+    "matched": 160,
     "failed": 0
    },
    {
     "name": "Funds for NGOs",
-    "ok": true,
-    "scanned": 25,
+    "ok": false,
+    "scanned": 0,
     "matched": 0,
-    "failed": 0
+    "failed": 1
    }
   ]
  },
@@ -59,7 +59,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-29T07:08:58.769Z"
+   "checkedAt": "2026-12-29T19:58:37.205Z"
   },
   {
    "id": "commonwealth-masters",
@@ -84,7 +84,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-29T07:08:58.769Z"
+   "checkedAt": "2026-12-29T19:58:37.205Z"
   },
   {
    "id": "commonwealth-phd",
@@ -109,7 +109,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-29T07:08:58.769Z"
+   "checkedAt": "2026-12-29T19:58:37.205Z"
   },
   {
    "id": "mastercard-foundation-scholars",
@@ -135,7 +135,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-29T07:08:58.769Z"
+   "checkedAt": "2026-12-29T19:58:37.205Z"
   },
   {
    "id": "daad-epos",
@@ -160,8 +160,8 @@
    "kind": "curated",
    "source": "Official page",
    "addedAt": "2026-10-03",
-   "linkStatus": "ok",
-   "checkedAt": "2026-12-29T07:08:58.769Z"
+   "linkStatus": "unreachable",
+   "checkedAt": "2026-12-29T19:58:37.205Z"
   },
   {
    "id": "fulbright-foreign-student",
@@ -187,7 +187,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-29T07:08:58.769Z"
+   "checkedAt": "2026-12-29T19:58:37.205Z"
   },
   {
    "id": "gates-cambridge",
@@ -213,7 +213,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-29T07:08:58.769Z"
+   "checkedAt": "2026-12-29T19:58:37.205Z"
   },
   {
    "id": "clarendon-oxford",
@@ -239,7 +239,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-29T07:08:58.769Z"
+   "checkedAt": "2026-12-29T19:58:37.205Z"
   },
   {
    "id": "rotary-peace",
@@ -265,7 +265,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-29T07:08:58.769Z"
+   "checkedAt": "2026-12-29T19:58:37.205Z"
   },
   {
    "id": "jjwbgsp",
@@ -290,7 +290,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-29T07:08:58.769Z"
+   "checkedAt": "2026-12-29T19:58:37.205Z"
   },
   {
    "id": "si-global-professionals",
@@ -316,7 +316,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-29T07:08:58.769Z"
+   "checkedAt": "2026-12-29T19:58:37.205Z"
   },
   {
    "id": "australia-awards-africa",
@@ -341,7 +341,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-12-29T07:08:58.769Z"
+   "checkedAt": "2026-12-29T19:58:37.205Z"
   },
   {
    "id": "erasmus-mundus",
@@ -366,7 +366,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-29T07:08:58.769Z"
+   "checkedAt": "2026-12-29T19:58:37.205Z"
   },
   {
    "id": "turkiye-burslari",
@@ -392,7 +392,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-29T07:08:58.769Z"
+   "checkedAt": "2026-12-29T19:58:37.205Z"
   },
   {
    "id": "csc-china",
@@ -418,7 +418,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-29T07:08:58.769Z"
+   "checkedAt": "2026-12-29T19:58:37.205Z"
   },
   {
    "id": "mandela-rhodes",
@@ -444,7 +444,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-29T07:08:58.769Z"
+   "checkedAt": "2026-12-29T19:58:37.205Z"
   },
   {
    "id": "lstm-nigeria",
@@ -470,7 +470,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-29T07:08:58.769Z"
+   "checkedAt": "2026-12-29T19:58:37.205Z"
   },
   {
    "id": "edctp-fellowships",
@@ -496,8 +496,8 @@
    "kind": "curated",
    "source": "Official page",
    "addedAt": "2026-10-03",
-   "linkStatus": "ok",
-   "checkedAt": "2026-12-29T07:08:58.769Z"
+   "linkStatus": "unreachable",
+   "checkedAt": "2026-12-29T19:58:37.205Z"
   },
   {
    "id": "fleming-fellowship",
@@ -523,7 +523,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-29T07:08:58.769Z"
+   "checkedAt": "2026-12-29T19:58:37.205Z"
   },
   {
    "id": "tdr-training",
@@ -550,7 +550,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-29T07:08:58.769Z"
+   "checkedAt": "2026-12-29T19:58:37.205Z"
   },
   {
    "id": "nlng-postgrad",
@@ -575,7 +575,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-12-29T07:08:58.769Z"
+   "checkedAt": "2026-12-29T19:58:37.205Z"
   },
   {
    "id": "tetfund-postgrad",
@@ -601,7 +601,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-29T07:08:58.769Z"
+   "checkedAt": "2026-12-29T19:58:37.205Z"
   },
   {
    "deadline": null,
@@ -625,7 +625,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-12-29T07:08:58.769Z"
+   "checkedAt": "2026-12-29T19:58:37.205Z"
   },
   {
    "deadline": null,
@@ -649,7 +649,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-29T07:08:58.769Z"
+   "checkedAt": "2026-12-29T19:58:37.205Z"
   },
   {
    "deadline": null,
@@ -673,7 +673,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-29T07:08:58.769Z"
+   "checkedAt": "2026-12-29T19:58:37.205Z"
   },
   {
    "deadline": null,
@@ -697,7 +697,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-29T07:08:58.769Z"
+   "checkedAt": "2026-12-29T19:58:37.205Z"
   },
   {
    "deadline": null,
@@ -721,7 +721,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-29T07:08:58.769Z"
+   "checkedAt": "2026-12-29T19:58:37.205Z"
   },
   {
    "deadline": null,
@@ -744,8 +744,8 @@
    "kind": "curated",
    "source": "Official page",
    "addedAt": "2026-10-03",
-   "linkStatus": "ok",
-   "checkedAt": "2026-12-29T07:08:58.769Z"
+   "linkStatus": "unreachable",
+   "checkedAt": "2026-12-29T19:58:37.205Z"
   },
   {
    "deadline": null,
@@ -771,7 +771,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-29T07:08:58.769Z"
+   "checkedAt": "2026-12-29T19:58:37.205Z"
   },
   {
    "deadline": null,
@@ -794,7 +794,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-29T07:08:58.769Z"
+   "checkedAt": "2026-12-29T19:58:37.205Z"
   },
   {
    "deadline": null,
@@ -818,7 +818,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-29T07:08:58.769Z"
+   "checkedAt": "2026-12-29T19:58:37.205Z"
   },
   {
    "deadline": null,
@@ -841,7 +841,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-12-29T07:08:58.769Z"
+   "checkedAt": "2026-12-29T19:58:37.205Z"
   },
   {
    "deadline": null,
@@ -865,7 +865,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-29T07:08:58.769Z"
+   "checkedAt": "2026-12-29T19:58:37.205Z"
   },
   {
    "deadline": null,
@@ -889,7 +889,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-29T07:08:58.769Z"
+   "checkedAt": "2026-12-29T19:58:37.205Z"
   },
   {
    "deadline": null,
@@ -913,7 +913,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-29T07:08:58.769Z"
+   "checkedAt": "2026-12-29T19:58:37.205Z"
   },
   {
    "deadline": null,
@@ -937,7 +937,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-29T07:08:58.769Z"
+   "checkedAt": "2026-12-29T19:58:37.205Z"
   },
   {
    "deadline": null,
@@ -961,7 +961,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-29T07:08:58.769Z"
+   "checkedAt": "2026-12-29T19:58:37.205Z"
   },
   {
    "deadline": null,
@@ -985,7 +985,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-29T07:08:58.769Z"
+   "checkedAt": "2026-12-29T19:58:37.205Z"
   },
   {
    "deadline": null,
@@ -1009,7 +1009,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-29T07:08:58.769Z"
+   "checkedAt": "2026-12-29T19:58:37.205Z"
   },
   {
    "deadline": null,
@@ -1033,7 +1033,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-29T07:08:58.769Z"
+   "checkedAt": "2026-12-29T19:58:37.205Z"
   },
   {
    "category": "funding",
@@ -4200,17 +4200,17 @@
    "addedAt": "2026-12-17"
   },
   {
+   "category": "funding",
+   "remote": false,
    "id": "f-8e1a07150b04",
    "title": "The British Council GREAT Scholarships 2027-28: Fully Funded Study in the UK",
    "provider": "Listed on Opportunities for Youth",
    "url": "https://opportunitiesforyouth.org/2026/12/27/the-british-council-great-scholarships-2025-26-fully-funded-study-in-the-uk/",
-   "category": "funding",
    "level": [
     "masters"
    ],
    "funding": "full",
    "destination": "United Kingdom",
-   "remote": false,
    "medical": "open",
    "deadline": null,
    "window": "Deadline not stated in the listing. Open the link to confirm.",
@@ -4222,6 +4222,82 @@
    "score": 5,
    "source": "Opportunities for Youth",
    "addedAt": "2026-12-27"
+  },
+  {
+   "category": "funding",
+   "remote": false,
+   "id": "f-e6dacff4fb4a",
+   "title": "Oxford University Announces Fully Funded PhD Scholarship in Global Governance and Human Security for 2027/2028 – Covers...",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/11/30/oxford-university-announces-fully-funded-phd-scholarship-in-global-governance-and-human-security-for-2027-2028-covers-tuition-fees-and-living-costs/",
+   "level": [
+    "masters",
+    "phd"
+   ],
+   "funding": "full",
+   "destination": "United Kingdom",
+   "medical": "specific",
+   "deadline": "2027-01-07",
+   "window": "Deadline 2027-01-07",
+   "summary": "The University of Oxford, through Nuffield College, has announced an exciting fully funded doctoral scholarship opportunity for the 2027/2028 academic year. The PhD/DPhil Scholarship in Global Governance and Human Security in the...",
+   "tags": [
+    "Open to Africans"
+   ],
+   "kind": "feed",
+   "score": 7,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-11-30"
+  },
+  {
+   "category": "funding",
+   "remote": false,
+   "id": "f-c44ffd4a4792",
+   "title": "2027 University College Cork (UCC) Futures Scholars Programme: Fully Funded PhD Scholarships in Ireland for...",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/11/07/2027-university-college-cork-ucc-futures-scholars-programme-fully-funded-phd-scholarships-in-ireland-for-international-students-e25000-annual-stipend/",
+   "level": [
+    "masters",
+    "phd",
+    "fellowship",
+    "research"
+   ],
+   "funding": "full",
+   "destination": "Varies",
+   "medical": "specific",
+   "deadline": "2026-12-11",
+   "window": "Deadline 2026-12-11",
+   "summary": "Overview of the UCC Futures Scholars Programme 2027 The UCC Futures Scholars Programme (GoI) is the flagship institutional doctoral scholarship programme of University College Cork, Ireland. Supported through the Research Ireland...",
+   "tags": [
+    "Open to Africans"
+   ],
+   "kind": "feed",
+   "score": 4,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-11-07"
+  },
+  {
+   "category": "funding",
+   "remote": false,
+   "id": "f-003bace15e09",
+   "title": "TechLeaders 2027: Fully Funded 7-Week Professional Exchange Programme in the USA for Emerging Technology Professionals –...",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/12/10/techleaders-2027-fully-funded-7-week-professional-exchange-programme-in-the-usa-for-emerging-technology-professionals-applications-now-open/",
+   "level": [
+    "masters"
+   ],
+   "funding": "full",
+   "destination": "United States",
+   "medical": "specific",
+   "deadline": "2027-02-02",
+   "window": "Deadline 2027-02-02",
+   "summary": "Technology professionals looking to strengthen their expertise, develop leadership skills and build international professional networks have an exciting opportunity through the TechLeaders: Critical Emerging Technologies Exchange...",
+   "tags": [
+    "Open to Africans"
+   ],
+   "kind": "feed",
+   "score": 7,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-12-10"
   },
   {
    "id": "f-d418b4976892",
@@ -4462,6 +4538,30 @@
    "score": 6,
    "source": "Opportunities for Africans",
    "addedAt": "2026-11-11"
+  },
+  {
+   "id": "f-453be18fba53",
+   "title": "Allan Gray Graduate Analyst Programme 2028 for final‑year South African students.",
+   "provider": "Listed on Opportunities for Africans",
+   "url": "https://www.opportunitiesforafricans.com/allan-gray-graduate-analyst-programme-2028-for-final-year-south-african-students/",
+   "category": "funding",
+   "level": [
+    "masters"
+   ],
+   "funding": "unknown",
+   "destination": "South Africa",
+   "remote": false,
+   "medical": "open",
+   "deadline": "2027-03-12",
+   "window": "Deadline 2027-03-12",
+   "summary": "Application Deadline: 12 March 2027 Applications are now open for the 2028 Allan Gray Graduate Analyst Programme. GAP is a rotational programme that is designed to deepen your analytical strength, The post Allan Gray Graduate...",
+   "tags": [
+    "Open to Africans"
+   ],
+   "kind": "feed",
+   "score": 2,
+   "source": "Opportunities for Africans",
+   "addedAt": "2026-12-29"
   },
   {
    "id": "f-fa7c25ac97c2",
@@ -5358,31 +5458,6 @@
    "addedAt": "2026-12-01"
   },
   {
-   "id": "f-e6dacff4fb4a",
-   "title": "Oxford University Announces Fully Funded PhD Scholarship in Global Governance and Human Security for 2027/2028 – Covers...",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/11/30/oxford-university-announces-fully-funded-phd-scholarship-in-global-governance-and-human-security-for-2027-2028-covers-tuition-fees-and-living-costs/",
-   "category": "funding",
-   "level": [
-    "masters",
-    "phd"
-   ],
-   "funding": "full",
-   "destination": "United Kingdom",
-   "remote": false,
-   "medical": "specific",
-   "deadline": "2027-01-07",
-   "window": "Deadline 2027-01-07",
-   "summary": "The University of Oxford, through Nuffield College, has announced an exciting fully funded doctoral scholarship opportunity for the 2027/2028 academic year. The PhD/DPhil Scholarship in Global Governance and Human Security in the...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 7,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-11-30"
-  },
-  {
    "id": "f-e74cea8c4ebc",
    "title": "EMILDAI 2027–2029 Scholarships: Study for a Master’s Degree in Europe with a Fully Funded Erasmus Mundus Scholarship...",
    "provider": "Listed on Opportunities for Youth",
@@ -5505,33 +5580,6 @@
    "score": 2,
    "source": "Opportunities for Youth",
    "addedAt": "2026-12-01"
-  },
-  {
-   "id": "f-c44ffd4a4792",
-   "title": "2027 University College Cork (UCC) Futures Scholars Programme: Fully Funded PhD Scholarships in Ireland for...",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/11/07/2027-university-college-cork-ucc-futures-scholars-programme-fully-funded-phd-scholarships-in-ireland-for-international-students-e25000-annual-stipend/",
-   "category": "funding",
-   "level": [
-    "masters",
-    "phd",
-    "fellowship",
-    "research"
-   ],
-   "funding": "full",
-   "destination": "Varies",
-   "remote": false,
-   "medical": "specific",
-   "deadline": "2026-12-11",
-   "window": "Deadline 2026-12-11",
-   "summary": "Overview of the UCC Futures Scholars Programme 2027 The UCC Futures Scholars Programme (GoI) is the flagship institutional doctoral scholarship programme of University College Cork, Ireland. Supported through the Research Ireland...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 4,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-11-07"
   },
   {
    "id": "f-7267b33134f4",
@@ -6085,30 +6133,6 @@
    "score": 7,
    "source": "Opportunities for Youth",
    "addedAt": "2026-12-21"
-  },
-  {
-   "id": "f-003bace15e09",
-   "title": "TechLeaders 2027: Fully Funded 7-Week Professional Exchange Programme in the USA for Emerging Technology Professionals –...",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/12/10/techleaders-2027-fully-funded-7-week-professional-exchange-programme-in-the-usa-for-emerging-technology-professionals-applications-now-open/",
-   "category": "funding",
-   "level": [
-    "masters"
-   ],
-   "funding": "full",
-   "destination": "United States",
-   "remote": false,
-   "medical": "specific",
-   "deadline": "2027-02-02",
-   "window": "Deadline 2027-02-02",
-   "summary": "Technology professionals looking to strengthen their expertise, develop leadership skills and build international professional networks have an exciting opportunity through the TechLeaders: Critical Emerging Technologies Exchange...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 7,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-12-10"
   },
   {
    "id": "f-c49fd3d30843",
