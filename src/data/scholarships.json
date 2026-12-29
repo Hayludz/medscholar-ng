@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generatedAt": "2026-12-28T22:31:19.117Z",
+  "generatedAt": "2026-12-29T07:10:55.291Z",
   "total": 268,
   "curated": 40,
   "sources": [
@@ -22,7 +22,7 @@
     "name": "Opportunities for Youth",
     "ok": true,
     "scanned": 379,
-    "matched": 169,
+    "matched": 168,
     "failed": 0
    },
    {
@@ -59,7 +59,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-28T22:29:14.451Z"
+   "checkedAt": "2026-12-29T07:08:58.769Z"
   },
   {
    "id": "commonwealth-masters",
@@ -84,7 +84,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-28T22:29:14.451Z"
+   "checkedAt": "2026-12-29T07:08:58.769Z"
   },
   {
    "id": "commonwealth-phd",
@@ -109,7 +109,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-28T22:29:14.451Z"
+   "checkedAt": "2026-12-29T07:08:58.769Z"
   },
   {
    "id": "mastercard-foundation-scholars",
@@ -135,7 +135,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-28T22:29:14.451Z"
+   "checkedAt": "2026-12-29T07:08:58.769Z"
   },
   {
    "id": "daad-epos",
@@ -161,7 +161,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-28T22:29:14.451Z"
+   "checkedAt": "2026-12-29T07:08:58.769Z"
   },
   {
    "id": "fulbright-foreign-student",
@@ -187,7 +187,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-28T22:29:14.451Z"
+   "checkedAt": "2026-12-29T07:08:58.769Z"
   },
   {
    "id": "gates-cambridge",
@@ -213,7 +213,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-28T22:29:14.451Z"
+   "checkedAt": "2026-12-29T07:08:58.769Z"
   },
   {
    "id": "clarendon-oxford",
@@ -239,7 +239,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-28T22:29:14.451Z"
+   "checkedAt": "2026-12-29T07:08:58.769Z"
   },
   {
    "id": "rotary-peace",
@@ -265,7 +265,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-28T22:29:14.451Z"
+   "checkedAt": "2026-12-29T07:08:58.769Z"
   },
   {
    "id": "jjwbgsp",
@@ -290,7 +290,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-28T22:29:14.451Z"
+   "checkedAt": "2026-12-29T07:08:58.769Z"
   },
   {
    "id": "si-global-professionals",
@@ -316,7 +316,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-28T22:29:14.451Z"
+   "checkedAt": "2026-12-29T07:08:58.769Z"
   },
   {
    "id": "australia-awards-africa",
@@ -341,7 +341,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-12-28T22:29:14.451Z"
+   "checkedAt": "2026-12-29T07:08:58.769Z"
   },
   {
    "id": "erasmus-mundus",
@@ -366,7 +366,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-28T22:29:14.451Z"
+   "checkedAt": "2026-12-29T07:08:58.769Z"
   },
   {
    "id": "turkiye-burslari",
@@ -392,7 +392,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-28T22:29:14.451Z"
+   "checkedAt": "2026-12-29T07:08:58.769Z"
   },
   {
    "id": "csc-china",
@@ -418,7 +418,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-28T22:29:14.451Z"
+   "checkedAt": "2026-12-29T07:08:58.769Z"
   },
   {
    "id": "mandela-rhodes",
@@ -444,7 +444,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-28T22:29:14.451Z"
+   "checkedAt": "2026-12-29T07:08:58.769Z"
   },
   {
    "id": "lstm-nigeria",
@@ -470,7 +470,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-28T22:29:14.451Z"
+   "checkedAt": "2026-12-29T07:08:58.769Z"
   },
   {
    "id": "edctp-fellowships",
@@ -497,7 +497,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-28T22:29:14.451Z"
+   "checkedAt": "2026-12-29T07:08:58.769Z"
   },
   {
    "id": "fleming-fellowship",
@@ -523,7 +523,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-28T22:29:14.451Z"
+   "checkedAt": "2026-12-29T07:08:58.769Z"
   },
   {
    "id": "tdr-training",
@@ -550,7 +550,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-28T22:29:14.451Z"
+   "checkedAt": "2026-12-29T07:08:58.769Z"
   },
   {
    "id": "nlng-postgrad",
@@ -575,7 +575,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-12-28T22:29:14.451Z"
+   "checkedAt": "2026-12-29T07:08:58.769Z"
   },
   {
    "id": "tetfund-postgrad",
@@ -601,7 +601,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-28T22:29:14.451Z"
+   "checkedAt": "2026-12-29T07:08:58.769Z"
   },
   {
    "deadline": null,
@@ -625,7 +625,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-12-28T22:29:14.451Z"
+   "checkedAt": "2026-12-29T07:08:58.769Z"
   },
   {
    "deadline": null,
@@ -649,7 +649,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-28T22:29:14.451Z"
+   "checkedAt": "2026-12-29T07:08:58.769Z"
   },
   {
    "deadline": null,
@@ -673,7 +673,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-28T22:29:14.451Z"
+   "checkedAt": "2026-12-29T07:08:58.769Z"
   },
   {
    "deadline": null,
@@ -697,7 +697,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-28T22:29:14.451Z"
+   "checkedAt": "2026-12-29T07:08:58.769Z"
   },
   {
    "deadline": null,
@@ -721,7 +721,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-28T22:29:14.451Z"
+   "checkedAt": "2026-12-29T07:08:58.769Z"
   },
   {
    "deadline": null,
@@ -745,7 +745,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-28T22:29:14.451Z"
+   "checkedAt": "2026-12-29T07:08:58.769Z"
   },
   {
    "deadline": null,
@@ -771,7 +771,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-28T22:29:14.451Z"
+   "checkedAt": "2026-12-29T07:08:58.769Z"
   },
   {
    "deadline": null,
@@ -794,7 +794,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-28T22:29:14.451Z"
+   "checkedAt": "2026-12-29T07:08:58.769Z"
   },
   {
    "deadline": null,
@@ -818,7 +818,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-28T22:29:14.451Z"
+   "checkedAt": "2026-12-29T07:08:58.769Z"
   },
   {
    "deadline": null,
@@ -841,7 +841,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-12-28T22:29:14.451Z"
+   "checkedAt": "2026-12-29T07:08:58.769Z"
   },
   {
    "deadline": null,
@@ -865,7 +865,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-28T22:29:14.451Z"
+   "checkedAt": "2026-12-29T07:08:58.769Z"
   },
   {
    "deadline": null,
@@ -889,7 +889,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-28T22:29:14.451Z"
+   "checkedAt": "2026-12-29T07:08:58.769Z"
   },
   {
    "deadline": null,
@@ -913,7 +913,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-28T22:29:14.451Z"
+   "checkedAt": "2026-12-29T07:08:58.769Z"
   },
   {
    "deadline": null,
@@ -937,7 +937,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-28T22:29:14.451Z"
+   "checkedAt": "2026-12-29T07:08:58.769Z"
   },
   {
    "deadline": null,
@@ -961,7 +961,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-28T22:29:14.451Z"
+   "checkedAt": "2026-12-29T07:08:58.769Z"
   },
   {
    "deadline": null,
@@ -985,7 +985,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-28T22:29:14.451Z"
+   "checkedAt": "2026-12-29T07:08:58.769Z"
   },
   {
    "deadline": null,
@@ -1009,7 +1009,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-28T22:29:14.451Z"
+   "checkedAt": "2026-12-29T07:08:58.769Z"
   },
   {
    "deadline": null,
@@ -1033,7 +1033,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-28T22:29:14.451Z"
+   "checkedAt": "2026-12-29T07:08:58.769Z"
   },
   {
    "category": "funding",
@@ -4175,6 +4175,31 @@
    "addedAt": "2026-12-16"
   },
   {
+   "category": "funding",
+   "remote": false,
+   "id": "f-2a8314f47d30",
+   "title": "United Nations Graduate Study Programme 2027 in Geneva, Switzerland: Apply for the 65th UN Summer Programme on...",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/12/17/united-nations-graduate-study-programme-2027-in-geneva-switzerland-apply-for-the-65th-un-summer-programme-on-multilateralism-and-artificial-intelligence/",
+   "level": [
+    "masters",
+    "phd"
+   ],
+   "funding": "full",
+   "destination": "Switzerland",
+   "medical": "specific",
+   "deadline": "2027-02-28",
+   "window": "Deadline 2027-02-28",
+   "summary": "The United Nations Office at Geneva (UN Geneva) is inviting applications for its 65th Graduate Study Programme (GSP) 2027 , an intensive two-week international summer seminar designed for graduate students interested in the work...",
+   "tags": [
+    "Check eligibility"
+   ],
+   "kind": "feed",
+   "score": 3,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-12-17"
+  },
+  {
    "id": "f-8e1a07150b04",
    "title": "The British Council GREAT Scholarships 2027-28: Fully Funded Study in the UK",
    "provider": "Listed on Opportunities for Youth",
@@ -5553,31 +5578,6 @@
    "score": 6,
    "source": "Opportunities for Youth",
    "addedAt": "2026-12-19"
-  },
-  {
-   "id": "f-2a8314f47d30",
-   "title": "United Nations Graduate Study Programme 2027 in Geneva, Switzerland: Apply for the 65th UN Summer Programme on...",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/12/17/united-nations-graduate-study-programme-2027-in-geneva-switzerland-apply-for-the-65th-un-summer-programme-on-multilateralism-and-artificial-intelligence/",
-   "category": "funding",
-   "level": [
-    "masters",
-    "phd"
-   ],
-   "funding": "full",
-   "destination": "Switzerland",
-   "remote": false,
-   "medical": "specific",
-   "deadline": "2027-02-28",
-   "window": "Deadline 2027-02-28",
-   "summary": "The United Nations Office at Geneva (UN Geneva) is inviting applications for its 65th Graduate Study Programme (GSP) 2027 , an intensive two-week international summer seminar designed for graduate students interested in the work...",
-   "tags": [
-    "Check eligibility"
-   ],
-   "kind": "feed",
-   "score": 3,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-12-17"
   },
   {
    "id": "f-d31edecfc206",
