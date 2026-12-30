@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generatedAt": "2026-12-29T20:00:56.741Z",
-  "total": 269,
+  "generatedAt": "2026-12-30T06:32:17.056Z",
+  "total": 261,
   "curated": 40,
   "sources": [
    {
@@ -22,15 +22,15 @@
     "name": "Opportunities for Youth",
     "ok": true,
     "scanned": 379,
-    "matched": 160,
+    "matched": 166,
     "failed": 0
    },
    {
     "name": "Funds for NGOs",
-    "ok": false,
-    "scanned": 0,
+    "ok": true,
+    "scanned": 25,
     "matched": 0,
-    "failed": 1
+    "failed": 0
    }
   ]
  },
@@ -59,7 +59,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-29T19:58:37.205Z"
+   "checkedAt": "2026-12-30T06:30:13.388Z"
   },
   {
    "id": "commonwealth-masters",
@@ -84,7 +84,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-29T19:58:37.205Z"
+   "checkedAt": "2026-12-30T06:30:13.388Z"
   },
   {
    "id": "commonwealth-phd",
@@ -109,7 +109,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-29T19:58:37.205Z"
+   "checkedAt": "2026-12-30T06:30:13.388Z"
   },
   {
    "id": "mastercard-foundation-scholars",
@@ -135,7 +135,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-29T19:58:37.205Z"
+   "checkedAt": "2026-12-30T06:30:13.388Z"
   },
   {
    "id": "daad-epos",
@@ -161,7 +161,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-12-29T19:58:37.205Z"
+   "checkedAt": "2026-12-30T06:30:13.388Z"
   },
   {
    "id": "fulbright-foreign-student",
@@ -187,7 +187,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-29T19:58:37.205Z"
+   "checkedAt": "2026-12-30T06:30:13.388Z"
   },
   {
    "id": "gates-cambridge",
@@ -213,7 +213,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-29T19:58:37.205Z"
+   "checkedAt": "2026-12-30T06:30:13.388Z"
   },
   {
    "id": "clarendon-oxford",
@@ -239,7 +239,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-29T19:58:37.205Z"
+   "checkedAt": "2026-12-30T06:30:13.388Z"
   },
   {
    "id": "rotary-peace",
@@ -265,7 +265,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-29T19:58:37.205Z"
+   "checkedAt": "2026-12-30T06:30:13.388Z"
   },
   {
    "id": "jjwbgsp",
@@ -290,7 +290,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-29T19:58:37.205Z"
+   "checkedAt": "2026-12-30T06:30:13.388Z"
   },
   {
    "id": "si-global-professionals",
@@ -316,7 +316,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-29T19:58:37.205Z"
+   "checkedAt": "2026-12-30T06:30:13.388Z"
   },
   {
    "id": "australia-awards-africa",
@@ -341,7 +341,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-12-29T19:58:37.205Z"
+   "checkedAt": "2026-12-30T06:30:13.388Z"
   },
   {
    "id": "erasmus-mundus",
@@ -366,7 +366,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-29T19:58:37.205Z"
+   "checkedAt": "2026-12-30T06:30:13.388Z"
   },
   {
    "id": "turkiye-burslari",
@@ -392,7 +392,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-29T19:58:37.205Z"
+   "checkedAt": "2026-12-30T06:30:13.388Z"
   },
   {
    "id": "csc-china",
@@ -418,7 +418,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-29T19:58:37.205Z"
+   "checkedAt": "2026-12-30T06:30:13.388Z"
   },
   {
    "id": "mandela-rhodes",
@@ -444,7 +444,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-29T19:58:37.205Z"
+   "checkedAt": "2026-12-30T06:30:13.388Z"
   },
   {
    "id": "lstm-nigeria",
@@ -470,7 +470,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-29T19:58:37.205Z"
+   "checkedAt": "2026-12-30T06:30:13.388Z"
   },
   {
    "id": "edctp-fellowships",
@@ -497,7 +497,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-12-29T19:58:37.205Z"
+   "checkedAt": "2026-12-30T06:30:13.388Z"
   },
   {
    "id": "fleming-fellowship",
@@ -523,7 +523,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-29T19:58:37.205Z"
+   "checkedAt": "2026-12-30T06:30:13.388Z"
   },
   {
    "id": "tdr-training",
@@ -550,7 +550,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-29T19:58:37.205Z"
+   "checkedAt": "2026-12-30T06:30:13.388Z"
   },
   {
    "id": "nlng-postgrad",
@@ -575,7 +575,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-12-29T19:58:37.205Z"
+   "checkedAt": "2026-12-30T06:30:13.388Z"
   },
   {
    "id": "tetfund-postgrad",
@@ -601,7 +601,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-29T19:58:37.205Z"
+   "checkedAt": "2026-12-30T06:30:13.388Z"
   },
   {
    "deadline": null,
@@ -625,7 +625,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-12-29T19:58:37.205Z"
+   "checkedAt": "2026-12-30T06:30:13.388Z"
   },
   {
    "deadline": null,
@@ -649,7 +649,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-29T19:58:37.205Z"
+   "checkedAt": "2026-12-30T06:30:13.388Z"
   },
   {
    "deadline": null,
@@ -673,7 +673,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-29T19:58:37.205Z"
+   "checkedAt": "2026-12-30T06:30:13.388Z"
   },
   {
    "deadline": null,
@@ -697,7 +697,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-29T19:58:37.205Z"
+   "checkedAt": "2026-12-30T06:30:13.388Z"
   },
   {
    "deadline": null,
@@ -721,7 +721,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-29T19:58:37.205Z"
+   "checkedAt": "2026-12-30T06:30:13.388Z"
   },
   {
    "deadline": null,
@@ -745,7 +745,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-12-29T19:58:37.205Z"
+   "checkedAt": "2026-12-30T06:30:13.388Z"
   },
   {
    "deadline": null,
@@ -771,7 +771,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-29T19:58:37.205Z"
+   "checkedAt": "2026-12-30T06:30:13.388Z"
   },
   {
    "deadline": null,
@@ -794,7 +794,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-29T19:58:37.205Z"
+   "checkedAt": "2026-12-30T06:30:13.388Z"
   },
   {
    "deadline": null,
@@ -818,7 +818,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-29T19:58:37.205Z"
+   "checkedAt": "2026-12-30T06:30:13.388Z"
   },
   {
    "deadline": null,
@@ -841,7 +841,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-12-29T19:58:37.205Z"
+   "checkedAt": "2026-12-30T06:30:13.388Z"
   },
   {
    "deadline": null,
@@ -865,7 +865,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-29T19:58:37.205Z"
+   "checkedAt": "2026-12-30T06:30:13.388Z"
   },
   {
    "deadline": null,
@@ -889,7 +889,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-29T19:58:37.205Z"
+   "checkedAt": "2026-12-30T06:30:13.388Z"
   },
   {
    "deadline": null,
@@ -913,7 +913,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-29T19:58:37.205Z"
+   "checkedAt": "2026-12-30T06:30:13.388Z"
   },
   {
    "deadline": null,
@@ -937,7 +937,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-29T19:58:37.205Z"
+   "checkedAt": "2026-12-30T06:30:13.388Z"
   },
   {
    "deadline": null,
@@ -961,7 +961,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-29T19:58:37.205Z"
+   "checkedAt": "2026-12-30T06:30:13.388Z"
   },
   {
    "deadline": null,
@@ -985,7 +985,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-29T19:58:37.205Z"
+   "checkedAt": "2026-12-30T06:30:13.388Z"
   },
   {
    "deadline": null,
@@ -1009,7 +1009,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-29T19:58:37.205Z"
+   "checkedAt": "2026-12-30T06:30:13.388Z"
   },
   {
    "deadline": null,
@@ -1033,7 +1033,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-29T19:58:37.205Z"
+   "checkedAt": "2026-12-30T06:30:13.388Z"
   },
   {
    "category": "funding",
@@ -1087,57 +1087,6 @@
   {
    "category": "funding",
    "remote": false,
-   "id": "f-d6e89e20a4ff",
-   "title": "University of Luxembourg YADIAS Doctoral Fellowship 2027: Fully Funded 4-Year PhD Opportunity for International Students",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/09/29/university-of-luxembourg-yadias-doctoral-fellowship-2027/",
-   "level": [
-    "masters",
-    "phd",
-    "fellowship"
-   ],
-   "funding": "full",
-   "destination": "Varies",
-   "medical": "specific",
-   "deadline": "2026-11-30",
-   "window": "Deadline 2026-11-30",
-   "summary": "The University of Luxembourg YADIAS Doctoral Fellowship 2027 is now open to qualified researchers interested in pursuing a doctoral degree through an international, interdisciplinary and research-focused programme in Luxembourg...",
-   "tags": [
-    "Check eligibility"
-   ],
-   "kind": "feed",
-   "score": 7,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-09-29"
-  },
-  {
-   "category": "funding",
-   "remote": false,
-   "id": "f-c36f92fdda78",
-   "title": "CGIAR++ PhD Scholarship 2026: Call for Applications for 10 PhD Candidates at German Universities",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/09/20/cgiar-phd-scholarship-2026-call-for-applications-for-10-phd-candidates-at-german-universities/",
-   "level": [
-    "masters",
-    "phd"
-   ],
-   "funding": "unknown",
-   "destination": "Germany",
-   "medical": "specific",
-   "deadline": "2026-11-30",
-   "window": "Deadline 2026-11-30",
-   "summary": "The CGIAR++ PhD Scholarship 2026 is now accepting applications from qualified candidates interested in pursuing doctoral research in agricultural sciences and related interdisciplinary fields at a German university. The...",
-   "tags": [
-    "Check eligibility"
-   ],
-   "kind": "feed",
-   "score": 2,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-09-20"
-  },
-  {
-   "category": "funding",
-   "remote": false,
    "id": "f-a1e0d6075b95",
    "title": "University of Cambridge Biosciences DTP PhD Programme 2027: Fully Funded PhD Scholarship for International Students",
    "provider": "Listed on Opportunities for Youth",
@@ -1183,30 +1132,6 @@
    "score": 7,
    "source": "Opportunities for Youth",
    "addedAt": "2026-09-15"
-  },
-  {
-   "category": "research",
-   "remote": true,
-   "id": "f-4d1c05d98f2b",
-   "title": "KHK CURE Fellowships 2027/2028 in Germany: Funded Research Fellowships Offering Up to €7,200 Per Month",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/09/14/khk-cure-fellowships-2027-2028-in-germany-funded-research-fellowships-offering-up-to-e7200-per-month/",
-   "level": [
-    "fellowship"
-   ],
-   "funding": "full",
-   "destination": "Remote",
-   "medical": "specific",
-   "deadline": "2026-11-30",
-   "window": "Deadline 2026-11-30",
-   "summary": "Applications are now open for the 2027/2028 Käte Hamburger Centre for Cultural Practices of Reparation (KHK CURE) Fellowship Programme at Saarland University in Germany . The internationally oriented programme will offer up to 12...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 3,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-09-14"
   },
   {
    "category": "funding",
@@ -1704,31 +1629,6 @@
   {
    "category": "funding",
    "remote": false,
-   "id": "f-590fb0aa0b19",
-   "title": "Besample Dissertation Grant 2026–27: Apply for Cross-Cultural PhD Research Support in 20 Countries",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/10/26/besample-dissertation-grant-2026-27-apply-for-cross-cultural-phd-research-support-in-20-countries/",
-   "level": [
-    "phd",
-    "fellowship"
-   ],
-   "funding": "unknown",
-   "destination": "Varies",
-   "medical": "specific",
-   "deadline": "2026-11-30",
-   "window": "Deadline 2026-11-30",
-   "summary": "Introduction: An Opportunity for PhD Researchers to Conduct Cross-Cultural Research Are you a PhD student looking for an opportunity to strengthen your dissertation research, collect data across different countries and cultures...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 6,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-10-26"
-  },
-  {
-   "category": "funding",
-   "remote": false,
    "id": "f-76e5768360ba",
    "title": "Joint Japan/World Bank Graduate Scholarship Program 2027: Fully Funded Master’s Scholarships for Developing Country...",
    "provider": "Listed on Opportunities for Youth",
@@ -1972,30 +1872,6 @@
    "score": 5,
    "source": "Opportunities for Youth",
    "addedAt": "2026-11-02"
-  },
-  {
-   "category": "funding",
-   "remote": false,
-   "id": "f-ef621be5aa01",
-   "title": "Apply for the SRHR Applied Research Centre Funding 2026: Up to £12 Million for Global Sexual and Reproductive Health...",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/10/13/apply-for-the-srhr-applied-research-centre-funding-2026-up-to-12-million-for-global-sexual-and-reproductive-health-research/",
-   "level": [
-    "research"
-   ],
-   "funding": "unknown",
-   "destination": "United Kingdom",
-   "medical": "specific",
-   "deadline": "2026-11-30",
-   "window": "Deadline 2026-11-30",
-   "summary": "Introduction The Global Research and Technology Development (GRTD) Research Commissioning Centre (RCC), co-led by 3ie and the University of Birmingham, has announced an international call for Expressions of Interest (EOIs) to...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 6,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-10-13"
   },
   {
    "category": "funding",
@@ -3049,30 +2925,6 @@
   {
    "category": "funding",
    "remote": false,
-   "id": "f-c8dd8f0af28c",
-   "title": "The Chapel Hill Denham’s Management Development Programme (MDP) 2027 for young Nigerian graduates",
-   "provider": "Listed on Opportunities for Africans",
-   "url": "https://www.opportunitiesforafricans.com/the-chapel-hill-denhams-management-development-programme-mdp-2027/",
-   "level": [
-    "masters"
-   ],
-   "funding": "unknown",
-   "destination": "Varies",
-   "medical": "open",
-   "deadline": "2026-11-30",
-   "window": "Deadline 2026-11-30",
-   "summary": "Application Deadline: 30 November 2026. Applications are now open for the 2027 Chapel Hill Denham’s Management Development Programme. The Chapel Hill Denham’ Management Development Programme is designed to equip graduates The post...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 5,
-   "source": "Opportunities for Africans",
-   "addedAt": "2026-10-05"
-  },
-  {
-   "category": "funding",
-   "remote": false,
    "id": "f-99d98a123ab6",
    "title": "The Nordic Africa Institute Claude Ake Visiting Chair Scholarship 2027 for African Researchers.",
    "provider": "Listed on Opportunities for Africans",
@@ -3117,30 +2969,6 @@
    "score": 7,
    "source": "Opportunities for Youth",
    "addedAt": "2026-12-01"
-  },
-  {
-   "category": "funding",
-   "remote": false,
-   "id": "f-8f3785a1b026",
-   "title": "ETH Zurich Excellence Scholarship (ESOP) 2027–2028 in Switzerland: Fully Funded Master’s Scholarship for International...",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/11/09/eth-zurich-excellence-scholarship-esop-2027-2028-in-switzerland-fully-funded-masters-scholarship-for-international-students-chf-13500-per-semester/",
-   "level": [
-    "masters"
-   ],
-   "funding": "full",
-   "destination": "Switzerland",
-   "medical": "open",
-   "deadline": "2026-11-30",
-   "window": "Deadline 2026-11-30",
-   "summary": "Are you an outstanding undergraduate student aspiring to pursue a fully funded Master's degree at one of the world's leading universities? The ETH Zurich Excellence Scholarship & Opportunity Programme (ESOP) 2027–2028 offers an...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 3,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-11-09"
   },
   {
    "category": "funding",
@@ -4072,30 +3900,6 @@
    "score": 3,
    "source": "Opportunities for Africans",
    "addedAt": "2026-10-16"
-  },
-  {
-   "category": "funding",
-   "remote": false,
-   "id": "f-5c260952edad",
-   "title": "Master of Global Challenges 2027 in the Netherlands with Scholarships of Up to €6,200 for East African Professionals",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/11/25/master-of-global-challenges-2027-in-the-netherlands-with-scholarships-of-up-to-e6200-for-east-african-professionals/",
-   "level": [
-    "masters"
-   ],
-   "funding": "unknown",
-   "destination": "Netherlands",
-   "medical": "specific",
-   "deadline": "2026-11-30",
-   "window": "Deadline 2026-11-30",
-   "summary": "The Master of Global Challenges 2027 offers an exciting opportunity for professionals working in international development to advance their academic qualifications, strengthen their leadership capabilities and develop practical...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 3,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-11-25"
   },
   {
    "category": "funding",
@@ -5093,30 +4897,6 @@
    "addedAt": "2026-08-11"
   },
   {
-   "id": "f-308d14ca7956",
-   "title": "Global Youth Mental Health Research Fellowship 2027",
-   "provider": "Listed on Opportunity Desk",
-   "url": "https://opportunitydesk.org/2026/11/11/global-youth-mental-health-research-fellowship-2027/",
-   "category": "research",
-   "level": [
-    "fellowship"
-   ],
-   "funding": "unknown",
-   "destination": "Varies",
-   "remote": false,
-   "medical": "specific",
-   "deadline": "2026-11-30",
-   "window": "Deadline 2026-11-30",
-   "summary": "Deadline: November 30, 2026 Applications are open for the Global Youth Mental Health Research Fellowship 2027. This fellowship is aimed at identifying emerging leaders in child and adolescent mental health in Pakistan. It provides...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 4,
-   "source": "Opportunity Desk",
-   "addedAt": "2026-11-11"
-  },
-  {
    "id": "f-619d5d0e2ed9",
    "title": "OpenAlex Global Health Research Funding Opportunity 2027: Earn $25,000 USD to Conduct a Worldwide Health Research...",
    "provider": "Listed on Opportunities for Youth",
@@ -6063,6 +5843,30 @@
    "score": 7,
    "source": "Opportunities for Youth",
    "addedAt": "2026-12-07"
+  },
+  {
+   "id": "f-ee21a791d1cb",
+   "title": "2027 Health Justice Fellowship in California, USA: Fully Stipend-Supported Opportunity for College Students Interested...",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/12/30/2027-health-justice-fellowship-in-california-usa-fully-stipend-supported-opportunity-for-college-students-interested-in-public-health-healthcare-policy-and-community-leadership/",
+   "category": "research",
+   "level": [
+    "fellowship"
+   ],
+   "funding": "full",
+   "destination": "Remote",
+   "remote": true,
+   "medical": "specific",
+   "deadline": "2026-12-31",
+   "window": "Deadline 2026-12-31",
+   "summary": "The 2027 Health Justice Fellowship (HJF) , organised by the Latino Coalition for a Healthy California (LCHC), presents an opportunity for eligible college and pre-med students to develop leadership skills, gain practical knowledge...",
+   "tags": [
+    "Open to Africans"
+   ],
+   "kind": "feed",
+   "score": 6,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-12-30"
   },
   {
    "id": "f-66e74728d8af",
