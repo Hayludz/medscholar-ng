@@ -1,14 +1,14 @@
 {
  "meta": {
-  "generatedAt": "2026-12-31T06:25:25.350Z",
-  "total": 249,
+  "generatedAt": "2026-12-31T19:53:14.629Z",
+  "total": 252,
   "curated": 40,
   "sources": [
    {
     "name": "Opportunities for Africans",
     "ok": true,
     "scanned": 480,
-    "matched": 160,
+    "matched": 159,
     "failed": 0
    },
    {
@@ -22,7 +22,7 @@
     "name": "Opportunities for Youth",
     "ok": true,
     "scanned": 379,
-    "matched": 157,
+    "matched": 155,
     "failed": 0
    },
    {
@@ -59,7 +59,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-31T06:23:44.378Z"
+   "checkedAt": "2026-12-31T19:51:28.725Z"
   },
   {
    "id": "commonwealth-masters",
@@ -84,7 +84,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-31T06:23:44.378Z"
+   "checkedAt": "2026-12-31T19:51:28.725Z"
   },
   {
    "id": "commonwealth-phd",
@@ -109,7 +109,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-31T06:23:44.378Z"
+   "checkedAt": "2026-12-31T19:51:28.725Z"
   },
   {
    "id": "mastercard-foundation-scholars",
@@ -135,7 +135,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-31T06:23:44.378Z"
+   "checkedAt": "2026-12-31T19:51:28.725Z"
   },
   {
    "id": "daad-epos",
@@ -161,7 +161,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-31T06:23:44.378Z"
+   "checkedAt": "2026-12-31T19:51:28.725Z"
   },
   {
    "id": "fulbright-foreign-student",
@@ -187,7 +187,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-31T06:23:44.378Z"
+   "checkedAt": "2026-12-31T19:51:28.725Z"
   },
   {
    "id": "gates-cambridge",
@@ -213,7 +213,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-31T06:23:44.378Z"
+   "checkedAt": "2026-12-31T19:51:28.725Z"
   },
   {
    "id": "clarendon-oxford",
@@ -239,7 +239,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-31T06:23:44.378Z"
+   "checkedAt": "2026-12-31T19:51:28.725Z"
   },
   {
    "id": "rotary-peace",
@@ -265,7 +265,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-31T06:23:44.378Z"
+   "checkedAt": "2026-12-31T19:51:28.725Z"
   },
   {
    "id": "jjwbgsp",
@@ -290,7 +290,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-31T06:23:44.378Z"
+   "checkedAt": "2026-12-31T19:51:28.725Z"
   },
   {
    "id": "si-global-professionals",
@@ -316,7 +316,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-31T06:23:44.378Z"
+   "checkedAt": "2026-12-31T19:51:28.725Z"
   },
   {
    "id": "australia-awards-africa",
@@ -341,7 +341,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-12-31T06:23:44.378Z"
+   "checkedAt": "2026-12-31T19:51:28.725Z"
   },
   {
    "id": "erasmus-mundus",
@@ -366,7 +366,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-31T06:23:44.378Z"
+   "checkedAt": "2026-12-31T19:51:28.725Z"
   },
   {
    "id": "turkiye-burslari",
@@ -392,7 +392,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-31T06:23:44.378Z"
+   "checkedAt": "2026-12-31T19:51:28.725Z"
   },
   {
    "id": "csc-china",
@@ -418,7 +418,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-31T06:23:44.378Z"
+   "checkedAt": "2026-12-31T19:51:28.725Z"
   },
   {
    "id": "mandela-rhodes",
@@ -444,7 +444,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-31T06:23:44.378Z"
+   "checkedAt": "2026-12-31T19:51:28.725Z"
   },
   {
    "id": "lstm-nigeria",
@@ -470,7 +470,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-31T06:23:44.378Z"
+   "checkedAt": "2026-12-31T19:51:28.725Z"
   },
   {
    "id": "edctp-fellowships",
@@ -497,7 +497,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-31T06:23:44.378Z"
+   "checkedAt": "2026-12-31T19:51:28.725Z"
   },
   {
    "id": "fleming-fellowship",
@@ -523,7 +523,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-31T06:23:44.378Z"
+   "checkedAt": "2026-12-31T19:51:28.725Z"
   },
   {
    "id": "tdr-training",
@@ -550,7 +550,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-31T06:23:44.378Z"
+   "checkedAt": "2026-12-31T19:51:28.725Z"
   },
   {
    "id": "nlng-postgrad",
@@ -575,7 +575,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-12-31T06:23:44.378Z"
+   "checkedAt": "2026-12-31T19:51:28.725Z"
   },
   {
    "id": "tetfund-postgrad",
@@ -601,7 +601,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-31T06:23:44.378Z"
+   "checkedAt": "2026-12-31T19:51:28.725Z"
   },
   {
    "deadline": null,
@@ -625,7 +625,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-12-31T06:23:44.378Z"
+   "checkedAt": "2026-12-31T19:51:28.725Z"
   },
   {
    "deadline": null,
@@ -649,7 +649,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-31T06:23:44.378Z"
+   "checkedAt": "2026-12-31T19:51:28.725Z"
   },
   {
    "deadline": null,
@@ -673,7 +673,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-31T06:23:44.378Z"
+   "checkedAt": "2026-12-31T19:51:28.725Z"
   },
   {
    "deadline": null,
@@ -697,7 +697,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-31T06:23:44.378Z"
+   "checkedAt": "2026-12-31T19:51:28.725Z"
   },
   {
    "deadline": null,
@@ -721,7 +721,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-31T06:23:44.378Z"
+   "checkedAt": "2026-12-31T19:51:28.725Z"
   },
   {
    "deadline": null,
@@ -745,7 +745,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-31T06:23:44.378Z"
+   "checkedAt": "2026-12-31T19:51:28.725Z"
   },
   {
    "deadline": null,
@@ -771,7 +771,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-31T06:23:44.378Z"
+   "checkedAt": "2026-12-31T19:51:28.725Z"
   },
   {
    "deadline": null,
@@ -794,7 +794,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-31T06:23:44.378Z"
+   "checkedAt": "2026-12-31T19:51:28.725Z"
   },
   {
    "deadline": null,
@@ -818,7 +818,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-31T06:23:44.378Z"
+   "checkedAt": "2026-12-31T19:51:28.725Z"
   },
   {
    "deadline": null,
@@ -841,7 +841,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-12-31T06:23:44.378Z"
+   "checkedAt": "2026-12-31T19:51:28.725Z"
   },
   {
    "deadline": null,
@@ -865,7 +865,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-31T06:23:44.378Z"
+   "checkedAt": "2026-12-31T19:51:28.725Z"
   },
   {
    "deadline": null,
@@ -889,7 +889,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-31T06:23:44.378Z"
+   "checkedAt": "2026-12-31T19:51:28.725Z"
   },
   {
    "deadline": null,
@@ -913,7 +913,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-31T06:23:44.378Z"
+   "checkedAt": "2026-12-31T19:51:28.725Z"
   },
   {
    "deadline": null,
@@ -937,7 +937,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-31T06:23:44.378Z"
+   "checkedAt": "2026-12-31T19:51:28.725Z"
   },
   {
    "deadline": null,
@@ -961,7 +961,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-31T06:23:44.378Z"
+   "checkedAt": "2026-12-31T19:51:28.725Z"
   },
   {
    "deadline": null,
@@ -985,7 +985,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-31T06:23:44.378Z"
+   "checkedAt": "2026-12-31T19:51:28.725Z"
   },
   {
    "deadline": null,
@@ -1009,7 +1009,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-31T06:23:44.378Z"
+   "checkedAt": "2026-12-31T19:51:28.725Z"
   },
   {
    "deadline": null,
@@ -1033,7 +1033,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-31T06:23:44.378Z"
+   "checkedAt": "2026-12-31T19:51:28.725Z"
   },
   {
    "category": "funding",
@@ -3890,6 +3890,55 @@
    "addedAt": "2026-10-27"
   },
   {
+   "category": "funding",
+   "remote": false,
+   "id": "f-14e6d5bf265d",
+   "title": "Fully Funded PhD Studentship in Public Leadership and Social Enterprise at The Open University, UK – 2027/2028",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/12/23/fully-funded-phd-studentship-in-public-leadership-and-social-enterprise-at-the-open-university-uk-2027-2028/",
+   "level": [
+    "masters",
+    "phd"
+   ],
+   "funding": "full",
+   "destination": "United Kingdom",
+   "medical": "specific",
+   "deadline": "2027-01-31",
+   "window": "Deadline 2027-01-31",
+   "summary": "Are you an aspiring researcher interested in public leadership, social entrepreneurship, inclusion, entrepreneurial identity, and the role of business in addressing social inequalities? The Open University in the United Kingdom is...",
+   "tags": [
+    "Check eligibility"
+   ],
+   "kind": "feed",
+   "score": 3,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-12-23"
+  },
+  {
+   "category": "funding",
+   "remote": false,
+   "id": "f-6ca6e3d23316",
+   "title": "Intra-Africa Academic Mobility Scheme 2026: €24.75 Million EU Funding Call for African Universities and Higher Education...",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/12/01/intra-africa-academic-mobility-scheme-2026-e24-75-million-eu-funding-call-for-african-universities-and-higher-education-partnerships/",
+   "level": [
+    "masters"
+   ],
+   "funding": "unknown",
+   "destination": "Varies",
+   "medical": "open",
+   "deadline": "2027-02-02",
+   "window": "Deadline 2027-02-02",
+   "summary": "The European Union’s Intra-Africa Academic Mobility Scheme is a major initiative designed to strengthen higher education, skills development and academic cooperation across the African continent. Under the 2026 call for proposals...",
+   "tags": [
+    "Open to Africans"
+   ],
+   "kind": "feed",
+   "score": 2,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-12-01"
+  },
+  {
    "id": "f-d418b4976892",
    "title": "The International Monetary Fund (IMF) Research Analyst Program (RAP) 2027 for young professionals",
    "provider": "Listed on Opportunities for Africans",
@@ -4757,31 +4806,6 @@
    "addedAt": "2026-12-10"
   },
   {
-   "id": "f-14e6d5bf265d",
-   "title": "Fully Funded PhD Studentship in Public Leadership and Social Enterprise at The Open University, UK – 2027/2028",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/12/23/fully-funded-phd-studentship-in-public-leadership-and-social-enterprise-at-the-open-university-uk-2027-2028/",
-   "category": "funding",
-   "level": [
-    "masters",
-    "phd"
-   ],
-   "funding": "full",
-   "destination": "United Kingdom",
-   "remote": false,
-   "medical": "specific",
-   "deadline": "2027-01-31",
-   "window": "Deadline 2027-01-31",
-   "summary": "Are you an aspiring researcher interested in public leadership, social entrepreneurship, inclusion, entrepreneurial identity, and the role of business in addressing social inequalities? The Open University in the United Kingdom is...",
-   "tags": [
-    "Check eligibility"
-   ],
-   "kind": "feed",
-   "score": 3,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-12-23"
-  },
-  {
    "id": "f-512543da5ac4",
    "title": "WHO Academy Offers 400+ Free Online Courses for Health Workers Worldwide in More Than 20 Languages",
    "provider": "Listed on Opportunities for Youth",
@@ -4875,6 +4899,30 @@
    "score": 6,
    "source": "Opportunities for Youth",
    "addedAt": "2026-10-08"
+  },
+  {
+   "id": "f-e74cea8c4ebc",
+   "title": "EMILDAI 2027–2029 Scholarships: Study for a Master’s Degree in Europe with a Fully Funded Erasmus Mundus Scholarship...",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/12/23/emildai-2027-2029-scholarships-study-for-a-masters-degree-in-europe-with-a-fully-funded-erasmus-mundus-scholarship-worth-e1400-monthly/",
+   "category": "funding",
+   "level": [
+    "masters"
+   ],
+   "funding": "full",
+   "destination": "Varies",
+   "remote": false,
+   "medical": "open",
+   "deadline": "2027-01-17",
+   "window": "Deadline 2027-01-17",
+   "summary": "Are you an ambitious graduate looking to pursue an international master's degree in Europe, develop advanced expertise in digital technologies, data governance or cybersecurity, and gain exposure to different European academic...",
+   "tags": [
+    "Open to Africans"
+   ],
+   "kind": "feed",
+   "score": 3,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-12-23"
   },
   {
    "id": "f-c82111f65ce2",
@@ -4976,52 +5024,29 @@
    "addedAt": "2026-12-06"
   },
   {
-   "id": "f-6ca6e3d23316",
-   "title": "Intra-Africa Academic Mobility Scheme 2026: €24.75 Million EU Funding Call for African Universities and Higher Education...",
+   "id": "f-5dbb558fb66e",
+   "title": "Émile Boutmy Scholarship 2027 at Sciences Po, France: Financial Support for International Undergraduate and Master's...",
    "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/12/01/intra-africa-academic-mobility-scheme-2026-e24-75-million-eu-funding-call-for-african-universities-and-higher-education-partnerships/",
+   "url": "https://opportunitiesforyouth.org/2026/12/31/emile-boutmy-scholarship-2027-at-sciences-po-france-financial-support-for-international-undergraduate-and-masters-students/",
    "category": "funding",
    "level": [
-    "masters"
-   ],
-   "funding": "unknown",
-   "destination": "Varies",
-   "remote": false,
-   "medical": "open",
-   "deadline": "2027-02-02",
-   "window": "Deadline 2027-02-02",
-   "summary": "The European Union’s Intra-Africa Academic Mobility Scheme is a major initiative designed to strengthen higher education, skills development and academic cooperation across the African continent. Under the 2026 call for proposals...",
-   "tags": [
-    "Open to Africans"
-   ],
-   "kind": "feed",
-   "score": 2,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-12-01"
-  },
-  {
-   "id": "f-e74cea8c4ebc",
-   "title": "EMILDAI 2027–2029 Scholarships: Study for a Master’s Degree in Europe with a Fully Funded Erasmus Mundus Scholarship...",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/12/23/emildai-2027-2029-scholarships-study-for-a-masters-degree-in-europe-with-a-fully-funded-erasmus-mundus-scholarship-worth-e1400-monthly/",
-   "category": "funding",
-   "level": [
-    "masters"
+    "masters",
+    "phd"
    ],
    "funding": "full",
    "destination": "Varies",
    "remote": false,
    "medical": "open",
-   "deadline": "2027-01-17",
-   "window": "Deadline 2027-01-17",
-   "summary": "Are you an ambitious graduate looking to pursue an international master's degree in Europe, develop advanced expertise in digital technologies, data governance or cybersecurity, and gain exposure to different European academic...",
+   "deadline": "2027-01-13",
+   "window": "Deadline 2027-01-13",
+   "summary": "International students looking to study in France may be eligible for the Émile Boutmy Scholarship at Sciences Po , a merit-based scholarship created to attract outstanding students from outside the European Union. Named after...",
    "tags": [
     "Open to Africans"
    ],
    "kind": "feed",
    "score": 3,
    "source": "Opportunities for Youth",
-   "addedAt": "2026-12-23"
+   "addedAt": "2026-12-31"
   },
   {
    "id": "f-a3b4f5df15ff",
@@ -5098,6 +5123,30 @@
    "score": 2,
    "source": "Opportunities for Youth",
    "addedAt": "2026-12-01"
+  },
+  {
+   "id": "f-ce7b74d3fe36",
+   "title": "Ashinaga Africa Initiative (AAI): Fully Funded International Leadership and University Scholarship Programme for Young...",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/12/31/ashinaga-africa-initiative-aai-fully-funded-international-leadership-and-university-scholarship-programme-for-young-africans/",
+   "category": "funding",
+   "level": [
+    "masters"
+   ],
+   "funding": "full",
+   "destination": "United States",
+   "remote": false,
+   "medical": "open",
+   "deadline": "2027-01-05",
+   "window": "Deadline 2027-01-05",
+   "summary": "The Ashinaga Africa Initiative (AAI) is an international leadership and educational support programme designed to develop the next generation of African leaders. Established by the Ashinaga Foundation, the initiative provides...",
+   "tags": [
+    "Open to Africans"
+   ],
+   "kind": "feed",
+   "score": 3,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-12-31"
   },
   {
    "id": "f-7267b33134f4",
@@ -5533,6 +5582,32 @@
    "score": 7,
    "source": "Opportunities for Youth",
    "addedAt": "2026-12-07"
+  },
+  {
+   "id": "f-6276654d4331",
+   "title": "IESE Business School: Explore World-Class MBA, Master’s, PhD and Executive Education Programmes Across Five Global...",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/12/31/iese-business-school-explore-world-class-mba-masters-phd-and-executive-education-programmes-across-five-global-campuses/",
+   "category": "funding",
+   "level": [
+    "masters",
+    "phd",
+    "fellowship"
+   ],
+   "funding": "full",
+   "destination": "Varies",
+   "remote": false,
+   "medical": "specific",
+   "deadline": null,
+   "window": "Deadline not stated in the listing. Open the link to confirm.",
+   "summary": "Are you looking to advance your career, develop your leadership capabilities, strengthen your business knowledge or pursue postgraduate education at an internationally recognised business school? IESE Business School offers a wide...",
+   "tags": [
+    "Check eligibility"
+   ],
+   "kind": "feed",
+   "score": 3,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-12-31"
   },
   {
    "id": "f-ee21a791d1cb",
