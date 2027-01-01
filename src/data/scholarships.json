@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generatedAt": "2026-12-31T19:53:14.629Z",
-  "total": 252,
+  "generatedAt": "2027-01-01T06:58:35.104Z",
+  "total": 250,
   "curated": 40,
   "sources": [
    {
@@ -22,7 +22,7 @@
     "name": "Opportunities for Youth",
     "ok": true,
     "scanned": 379,
-    "matched": 155,
+    "matched": 153,
     "failed": 0
    },
    {
@@ -59,7 +59,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-31T19:51:28.725Z"
+   "checkedAt": "2027-01-01T06:56:51.439Z"
   },
   {
    "id": "commonwealth-masters",
@@ -84,7 +84,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-31T19:51:28.725Z"
+   "checkedAt": "2027-01-01T06:56:51.439Z"
   },
   {
    "id": "commonwealth-phd",
@@ -109,7 +109,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-31T19:51:28.725Z"
+   "checkedAt": "2027-01-01T06:56:51.439Z"
   },
   {
    "id": "mastercard-foundation-scholars",
@@ -135,7 +135,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-31T19:51:28.725Z"
+   "checkedAt": "2027-01-01T06:56:51.439Z"
   },
   {
    "id": "daad-epos",
@@ -160,8 +160,8 @@
    "kind": "curated",
    "source": "Official page",
    "addedAt": "2026-10-03",
-   "linkStatus": "blocked",
-   "checkedAt": "2026-12-31T19:51:28.725Z"
+   "linkStatus": "ok",
+   "checkedAt": "2027-01-01T06:56:51.439Z"
   },
   {
    "id": "fulbright-foreign-student",
@@ -187,7 +187,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-31T19:51:28.725Z"
+   "checkedAt": "2027-01-01T06:56:51.439Z"
   },
   {
    "id": "gates-cambridge",
@@ -213,7 +213,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-31T19:51:28.725Z"
+   "checkedAt": "2027-01-01T06:56:51.439Z"
   },
   {
    "id": "clarendon-oxford",
@@ -239,7 +239,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-31T19:51:28.725Z"
+   "checkedAt": "2027-01-01T06:56:51.439Z"
   },
   {
    "id": "rotary-peace",
@@ -265,7 +265,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-31T19:51:28.725Z"
+   "checkedAt": "2027-01-01T06:56:51.439Z"
   },
   {
    "id": "jjwbgsp",
@@ -290,7 +290,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-31T19:51:28.725Z"
+   "checkedAt": "2027-01-01T06:56:51.439Z"
   },
   {
    "id": "si-global-professionals",
@@ -316,7 +316,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-31T19:51:28.725Z"
+   "checkedAt": "2027-01-01T06:56:51.439Z"
   },
   {
    "id": "australia-awards-africa",
@@ -341,7 +341,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-12-31T19:51:28.725Z"
+   "checkedAt": "2027-01-01T06:56:51.439Z"
   },
   {
    "id": "erasmus-mundus",
@@ -366,7 +366,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-31T19:51:28.725Z"
+   "checkedAt": "2027-01-01T06:56:51.439Z"
   },
   {
    "id": "turkiye-burslari",
@@ -392,7 +392,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-31T19:51:28.725Z"
+   "checkedAt": "2027-01-01T06:56:51.439Z"
   },
   {
    "id": "csc-china",
@@ -418,7 +418,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-31T19:51:28.725Z"
+   "checkedAt": "2027-01-01T06:56:51.439Z"
   },
   {
    "id": "mandela-rhodes",
@@ -444,7 +444,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-31T19:51:28.725Z"
+   "checkedAt": "2027-01-01T06:56:51.439Z"
   },
   {
    "id": "lstm-nigeria",
@@ -470,7 +470,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-31T19:51:28.725Z"
+   "checkedAt": "2027-01-01T06:56:51.439Z"
   },
   {
    "id": "edctp-fellowships",
@@ -497,7 +497,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-31T19:51:28.725Z"
+   "checkedAt": "2027-01-01T06:56:51.439Z"
   },
   {
    "id": "fleming-fellowship",
@@ -523,7 +523,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-31T19:51:28.725Z"
+   "checkedAt": "2027-01-01T06:56:51.439Z"
   },
   {
    "id": "tdr-training",
@@ -550,7 +550,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-31T19:51:28.725Z"
+   "checkedAt": "2027-01-01T06:56:51.439Z"
   },
   {
    "id": "nlng-postgrad",
@@ -575,7 +575,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-12-31T19:51:28.725Z"
+   "checkedAt": "2027-01-01T06:56:51.439Z"
   },
   {
    "id": "tetfund-postgrad",
@@ -601,7 +601,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-31T19:51:28.725Z"
+   "checkedAt": "2027-01-01T06:56:51.439Z"
   },
   {
    "deadline": null,
@@ -625,7 +625,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-12-31T19:51:28.725Z"
+   "checkedAt": "2027-01-01T06:56:51.439Z"
   },
   {
    "deadline": null,
@@ -649,7 +649,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-31T19:51:28.725Z"
+   "checkedAt": "2027-01-01T06:56:51.439Z"
   },
   {
    "deadline": null,
@@ -673,7 +673,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-31T19:51:28.725Z"
+   "checkedAt": "2027-01-01T06:56:51.439Z"
   },
   {
    "deadline": null,
@@ -697,7 +697,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-31T19:51:28.725Z"
+   "checkedAt": "2027-01-01T06:56:51.439Z"
   },
   {
    "deadline": null,
@@ -721,7 +721,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-31T19:51:28.725Z"
+   "checkedAt": "2027-01-01T06:56:51.439Z"
   },
   {
    "deadline": null,
@@ -745,7 +745,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-31T19:51:28.725Z"
+   "checkedAt": "2027-01-01T06:56:51.439Z"
   },
   {
    "deadline": null,
@@ -771,7 +771,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-31T19:51:28.725Z"
+   "checkedAt": "2027-01-01T06:56:51.439Z"
   },
   {
    "deadline": null,
@@ -794,7 +794,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2026-12-31T19:51:28.725Z"
+   "checkedAt": "2027-01-01T06:56:51.439Z"
   },
   {
    "deadline": null,
@@ -818,7 +818,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-31T19:51:28.725Z"
+   "checkedAt": "2027-01-01T06:56:51.439Z"
   },
   {
    "deadline": null,
@@ -841,7 +841,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2026-12-31T19:51:28.725Z"
+   "checkedAt": "2027-01-01T06:56:51.439Z"
   },
   {
    "deadline": null,
@@ -865,7 +865,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-31T19:51:28.725Z"
+   "checkedAt": "2027-01-01T06:56:51.439Z"
   },
   {
    "deadline": null,
@@ -889,7 +889,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-31T19:51:28.725Z"
+   "checkedAt": "2027-01-01T06:56:51.439Z"
   },
   {
    "deadline": null,
@@ -913,7 +913,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-31T19:51:28.725Z"
+   "checkedAt": "2027-01-01T06:56:51.439Z"
   },
   {
    "deadline": null,
@@ -937,7 +937,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-31T19:51:28.725Z"
+   "checkedAt": "2027-01-01T06:56:51.439Z"
   },
   {
    "deadline": null,
@@ -961,7 +961,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-31T19:51:28.725Z"
+   "checkedAt": "2027-01-01T06:56:51.439Z"
   },
   {
    "deadline": null,
@@ -985,7 +985,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-31T19:51:28.725Z"
+   "checkedAt": "2027-01-01T06:56:51.439Z"
   },
   {
    "deadline": null,
@@ -1009,7 +1009,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-31T19:51:28.725Z"
+   "checkedAt": "2027-01-01T06:56:51.439Z"
   },
   {
    "deadline": null,
@@ -1033,7 +1033,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2026-12-31T19:51:28.725Z"
+   "checkedAt": "2027-01-01T06:56:51.439Z"
   },
   {
    "category": "funding",
@@ -2226,30 +2226,6 @@
    "score": 3,
    "source": "Opportunities for Youth",
    "addedAt": "2026-11-09"
-  },
-  {
-   "category": "funding",
-   "remote": false,
-   "id": "f-2130216b8086",
-   "title": "Afield Nature Communities Fund 2026: Apply for Up to £60,000 to Lead a Two-Year Community-Led Nature Project in London",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/11/20/afield-nature-communities-fund-2026-apply-for-up-to-60000-to-lead-a-two-year-community-led-nature-project-in-london/",
-   "level": [
-    "fellowship"
-   ],
-   "funding": "unknown",
-   "destination": "United Kingdom",
-   "medical": "specific",
-   "deadline": "2026-12-02",
-   "window": "Deadline 2026-12-02",
-   "summary": "The Afield Nature Communities Fund 2026 is offering an exciting funding opportunity for individuals with creative ideas to transform local environments and strengthen the relationship between people and nature in London. Through...",
-   "tags": [
-    "Check eligibility"
-   ],
-   "kind": "feed",
-   "score": 1,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-11-20"
   },
   {
    "category": "funding",
@@ -5553,33 +5529,6 @@
    ],
    "kind": "feed",
    "score": 3,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-12-07"
-  },
-  {
-   "id": "f-adbfee004245",
-   "title": "University of Galway Government of Ireland PhD Scholarships 2027: Fully Funded Doctoral Scholarships in Ireland with...",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/12/07/university-of-galway-government-of-ireland-phd-scholarships-2027-fully-funded-doctoral-scholarships-in-ireland-with-e25000-annual-stipend-full-tuition-fee-waiver-and-research-funding/",
-   "category": "funding",
-   "level": [
-    "masters",
-    "phd",
-    "fellowship",
-    "research"
-   ],
-   "funding": "full",
-   "destination": "Varies",
-   "remote": false,
-   "medical": "specific",
-   "deadline": "2026-12-02",
-   "window": "Deadline 2026-12-02",
-   "summary": "The University of Galway Government of Ireland Scholarships 2027 offer an exceptional opportunity for outstanding domestic and international graduates to pursue a fully funded PhD in Ireland. Funded through the Research Ireland...",
-   "tags": [
-    "Check eligibility"
-   ],
-   "kind": "feed",
-   "score": 7,
    "source": "Opportunities for Youth",
    "addedAt": "2026-12-07"
   },
