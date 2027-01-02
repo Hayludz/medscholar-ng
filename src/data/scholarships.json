@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generatedAt": "2027-01-01T19:54:49.409Z",
+  "generatedAt": "2027-01-02T06:20:20.650Z",
   "total": 250,
   "curated": 40,
   "sources": [
@@ -8,7 +8,7 @@
     "name": "Opportunities for Africans",
     "ok": true,
     "scanned": 480,
-    "matched": 159,
+    "matched": 158,
     "failed": 0
    },
    {
@@ -21,9 +21,9 @@
    {
     "name": "Opportunities for Youth",
     "ok": true,
-    "scanned": 379,
-    "matched": 149,
-    "failed": 0
+    "scanned": 369,
+    "matched": 146,
+    "failed": 1
    },
    {
     "name": "Funds for NGOs",
@@ -59,7 +59,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2027-01-01T19:52:59.150Z"
+   "checkedAt": "2027-01-02T06:18:38.071Z"
   },
   {
    "id": "commonwealth-masters",
@@ -84,7 +84,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2027-01-01T19:52:59.150Z"
+   "checkedAt": "2027-01-02T06:18:38.071Z"
   },
   {
    "id": "commonwealth-phd",
@@ -109,7 +109,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2027-01-01T19:52:59.150Z"
+   "checkedAt": "2027-01-02T06:18:38.071Z"
   },
   {
    "id": "mastercard-foundation-scholars",
@@ -135,7 +135,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2027-01-01T19:52:59.150Z"
+   "checkedAt": "2027-01-02T06:18:38.071Z"
   },
   {
    "id": "daad-epos",
@@ -160,8 +160,8 @@
    "kind": "curated",
    "source": "Official page",
    "addedAt": "2026-10-03",
-   "linkStatus": "blocked",
-   "checkedAt": "2027-01-01T19:52:59.150Z"
+   "linkStatus": "unreachable",
+   "checkedAt": "2027-01-02T06:18:38.071Z"
   },
   {
    "id": "fulbright-foreign-student",
@@ -187,7 +187,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2027-01-01T19:52:59.150Z"
+   "checkedAt": "2027-01-02T06:18:38.071Z"
   },
   {
    "id": "gates-cambridge",
@@ -213,7 +213,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2027-01-01T19:52:59.150Z"
+   "checkedAt": "2027-01-02T06:18:38.071Z"
   },
   {
    "id": "clarendon-oxford",
@@ -239,7 +239,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2027-01-01T19:52:59.150Z"
+   "checkedAt": "2027-01-02T06:18:38.071Z"
   },
   {
    "id": "rotary-peace",
@@ -265,7 +265,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2027-01-01T19:52:59.150Z"
+   "checkedAt": "2027-01-02T06:18:38.071Z"
   },
   {
    "id": "jjwbgsp",
@@ -290,7 +290,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2027-01-01T19:52:59.150Z"
+   "checkedAt": "2027-01-02T06:18:38.071Z"
   },
   {
    "id": "si-global-professionals",
@@ -316,7 +316,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2027-01-01T19:52:59.150Z"
+   "checkedAt": "2027-01-02T06:18:38.071Z"
   },
   {
    "id": "australia-awards-africa",
@@ -341,7 +341,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2027-01-01T19:52:59.150Z"
+   "checkedAt": "2027-01-02T06:18:38.071Z"
   },
   {
    "id": "erasmus-mundus",
@@ -366,7 +366,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2027-01-01T19:52:59.150Z"
+   "checkedAt": "2027-01-02T06:18:38.071Z"
   },
   {
    "id": "turkiye-burslari",
@@ -392,7 +392,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2027-01-01T19:52:59.150Z"
+   "checkedAt": "2027-01-02T06:18:38.071Z"
   },
   {
    "id": "csc-china",
@@ -418,7 +418,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2027-01-01T19:52:59.150Z"
+   "checkedAt": "2027-01-02T06:18:38.071Z"
   },
   {
    "id": "mandela-rhodes",
@@ -444,7 +444,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2027-01-01T19:52:59.150Z"
+   "checkedAt": "2027-01-02T06:18:38.071Z"
   },
   {
    "id": "lstm-nigeria",
@@ -470,7 +470,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2027-01-01T19:52:59.150Z"
+   "checkedAt": "2027-01-02T06:18:38.071Z"
   },
   {
    "id": "edctp-fellowships",
@@ -497,7 +497,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2027-01-01T19:52:59.150Z"
+   "checkedAt": "2027-01-02T06:18:38.071Z"
   },
   {
    "id": "fleming-fellowship",
@@ -523,7 +523,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2027-01-01T19:52:59.150Z"
+   "checkedAt": "2027-01-02T06:18:38.071Z"
   },
   {
    "id": "tdr-training",
@@ -550,7 +550,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2027-01-01T19:52:59.150Z"
+   "checkedAt": "2027-01-02T06:18:38.071Z"
   },
   {
    "id": "nlng-postgrad",
@@ -575,7 +575,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2027-01-01T19:52:59.150Z"
+   "checkedAt": "2027-01-02T06:18:38.071Z"
   },
   {
    "id": "tetfund-postgrad",
@@ -601,7 +601,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2027-01-01T19:52:59.150Z"
+   "checkedAt": "2027-01-02T06:18:38.071Z"
   },
   {
    "deadline": null,
@@ -625,7 +625,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2027-01-01T19:52:59.150Z"
+   "checkedAt": "2027-01-02T06:18:38.071Z"
   },
   {
    "deadline": null,
@@ -649,7 +649,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2027-01-01T19:52:59.150Z"
+   "checkedAt": "2027-01-02T06:18:38.071Z"
   },
   {
    "deadline": null,
@@ -673,7 +673,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2027-01-01T19:52:59.150Z"
+   "checkedAt": "2027-01-02T06:18:38.071Z"
   },
   {
    "deadline": null,
@@ -697,7 +697,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2027-01-01T19:52:59.150Z"
+   "checkedAt": "2027-01-02T06:18:38.071Z"
   },
   {
    "deadline": null,
@@ -721,7 +721,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2027-01-01T19:52:59.150Z"
+   "checkedAt": "2027-01-02T06:18:38.071Z"
   },
   {
    "deadline": null,
@@ -745,7 +745,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2027-01-01T19:52:59.150Z"
+   "checkedAt": "2027-01-02T06:18:38.071Z"
   },
   {
    "deadline": null,
@@ -771,7 +771,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2027-01-01T19:52:59.150Z"
+   "checkedAt": "2027-01-02T06:18:38.071Z"
   },
   {
    "deadline": null,
@@ -794,7 +794,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "blocked",
-   "checkedAt": "2027-01-01T19:52:59.150Z"
+   "checkedAt": "2027-01-02T06:18:38.071Z"
   },
   {
    "deadline": null,
@@ -818,7 +818,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2027-01-01T19:52:59.150Z"
+   "checkedAt": "2027-01-02T06:18:38.071Z"
   },
   {
    "deadline": null,
@@ -841,7 +841,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "unreachable",
-   "checkedAt": "2027-01-01T19:52:59.150Z"
+   "checkedAt": "2027-01-02T06:18:38.071Z"
   },
   {
    "deadline": null,
@@ -865,7 +865,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2027-01-01T19:52:59.150Z"
+   "checkedAt": "2027-01-02T06:18:38.071Z"
   },
   {
    "deadline": null,
@@ -889,7 +889,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2027-01-01T19:52:59.150Z"
+   "checkedAt": "2027-01-02T06:18:38.071Z"
   },
   {
    "deadline": null,
@@ -913,7 +913,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2027-01-01T19:52:59.150Z"
+   "checkedAt": "2027-01-02T06:18:38.071Z"
   },
   {
    "deadline": null,
@@ -937,7 +937,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2027-01-01T19:52:59.150Z"
+   "checkedAt": "2027-01-02T06:18:38.071Z"
   },
   {
    "deadline": null,
@@ -961,7 +961,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2027-01-01T19:52:59.150Z"
+   "checkedAt": "2027-01-02T06:18:38.071Z"
   },
   {
    "deadline": null,
@@ -985,7 +985,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2027-01-01T19:52:59.150Z"
+   "checkedAt": "2027-01-02T06:18:38.071Z"
   },
   {
    "deadline": null,
@@ -1009,7 +1009,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2027-01-01T19:52:59.150Z"
+   "checkedAt": "2027-01-02T06:18:38.071Z"
   },
   {
    "deadline": null,
@@ -1033,7 +1033,7 @@
    "source": "Official page",
    "addedAt": "2026-10-03",
    "linkStatus": "ok",
-   "checkedAt": "2027-01-01T19:52:59.150Z"
+   "checkedAt": "2027-01-02T06:18:38.071Z"
   },
   {
    "category": "funding",
@@ -3915,6 +3915,30 @@
    "addedAt": "2026-12-01"
   },
   {
+   "category": "funding",
+   "remote": false,
+   "id": "f-d31edecfc206",
+   "title": "UNIDIR Graduate Professional Programme 2027: Two Paid Opportunities in Weapons of Mass Destruction Research, Disarmament...",
+   "provider": "Listed on Opportunities for Youth",
+   "url": "https://opportunitiesforyouth.org/2026/11/30/unidir-graduate-professional-programme-2027-two-paid-opportunities-in-weapons-of-mass-destruction-research-disarmament-and-international-security-in-geneva/",
+   "level": [
+    "masters"
+   ],
+   "funding": "unknown",
+   "destination": "Switzerland",
+   "medical": "specific",
+   "deadline": "2026-12-04",
+   "window": "Deadline 2026-12-04",
+   "summary": "The United Nations Institute for Disarmament Research (UNIDIR) is inviting applications for two Graduate Professional positions within its Weapons of Mass Destruction (WMD) Programme in Geneva, Switzerland . This six-month...",
+   "tags": [
+    "Check eligibility"
+   ],
+   "kind": "feed",
+   "score": 2,
+   "source": "Opportunities for Youth",
+   "addedAt": "2026-11-30"
+  },
+  {
    "id": "f-d418b4976892",
    "title": "The International Monetary Fund (IMF) Research Analyst Program (RAP) 2027 for young professionals",
    "provider": "Listed on Opportunities for Africans",
@@ -5147,30 +5171,6 @@
    "score": 3,
    "source": "Opportunities for Youth",
    "addedAt": "2026-12-22"
-  },
-  {
-   "id": "f-d31edecfc206",
-   "title": "UNIDIR Graduate Professional Programme 2027: Two Paid Opportunities in Weapons of Mass Destruction Research, Disarmament...",
-   "provider": "Listed on Opportunities for Youth",
-   "url": "https://opportunitiesforyouth.org/2026/11/30/unidir-graduate-professional-programme-2027-two-paid-opportunities-in-weapons-of-mass-destruction-research-disarmament-and-international-security-in-geneva/",
-   "category": "funding",
-   "level": [
-    "masters"
-   ],
-   "funding": "unknown",
-   "destination": "Switzerland",
-   "remote": false,
-   "medical": "specific",
-   "deadline": "2026-12-04",
-   "window": "Deadline 2026-12-04",
-   "summary": "The United Nations Institute for Disarmament Research (UNIDIR) is inviting applications for two Graduate Professional positions within its Weapons of Mass Destruction (WMD) Programme in Geneva, Switzerland . This six-month...",
-   "tags": [
-    "Check eligibility"
-   ],
-   "kind": "feed",
-   "score": 2,
-   "source": "Opportunities for Youth",
-   "addedAt": "2026-11-30"
   },
   {
    "id": "f-0840cafb927a",
